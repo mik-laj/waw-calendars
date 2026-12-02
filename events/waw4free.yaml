@@ -1,5 +1,5 @@
 source: waw4free
-count: 6173
+count: 6208
 events:
 - uid: 22a45a72f99a1109@waw-calendars
   source: waw4free
@@ -4025,7 +4025,7 @@ events:
   description: null
   categories:
   - inne
-  fetched_at: '2026-12-02T17:00:18.994526+00:00'
+  fetched_at: '2026-12-02T23:00:17.598963+00:00'
 - uid: 926406c50c6ee366@waw-calendars
   source: waw4free
   title: NOC GROZY | pokaz kina niemego + DJ set na żywo
@@ -4797,7 +4797,7 @@ events:
   description: null
   categories:
   - targi, garażówka
-  fetched_at: '2026-12-02T17:00:18.995039+00:00'
+  fetched_at: '2026-12-02T23:00:17.599472+00:00'
 - uid: 514eb44a0047a17e@waw-calendars
   source: waw4free
   title: MIĘDZY NAMI MÓWIĄC I Festiwal I Anne Rabe, Katja Hoyer, Franziska Gänsler
@@ -5176,7 +5176,7 @@ events:
   description: null
   categories:
   - film
-  fetched_at: '2026-12-02T17:00:08.802581+00:00'
+  fetched_at: '2026-12-02T23:00:10.583788+00:00'
 - uid: 51285661a6287e0e@waw-calendars
   source: waw4free
   title: Glina i wyobraźnia-Wystawa zbiorowa rzeźby ceramicznej Pracowni Anny Wszyndybył
@@ -5250,7 +5250,7 @@ events:
   categories:
   - warsztaty
   - inne
-  fetched_at: '2026-12-02T17:00:08.803903+00:00'
+  fetched_at: '2026-12-02T23:00:10.585143+00:00'
 - uid: 0e97562ad0d73451@waw-calendars
   source: waw4free
   title: Darmowy warsztat naprawczy
@@ -5263,7 +5263,7 @@ events:
   categories:
   - warsztaty
   - inne
-  fetched_at: '2026-12-02T17:00:08.803374+00:00'
+  fetched_at: '2026-12-02T23:00:10.584621+00:00'
 - uid: 25e8ada584f4dbde@waw-calendars
   source: waw4free
   title: „Świeć blaskiem z odblaskiem” 2026 - bezpłatne odblaski
@@ -5276,7 +5276,7 @@ events:
   categories:
   - dla dzieci
   - inne
-  fetched_at: '2026-12-02T17:00:08.246800+00:00'
+  fetched_at: '2026-12-02T23:00:10.066126+00:00'
 - uid: 10f57dd7800dc100@waw-calendars
   source: waw4free
   title: Przemysłowa potęga przedwojennej Warszawy | Wystawa w Fabryce Norblina
@@ -5289,410 +5289,18 @@ events:
   categories:
   - wystawa
   fetched_at: '2026-11-03T17:00:08.278330+00:00'
-- uid: 5e758ab636106a4d@waw-calendars
+- uid: 01e184365b4e63c6@waw-calendars
   source: waw4free
-  title: '"Ptaszanki, czyli ptasie rymowanki" - spotkanie dla dzieci z Marią Mazińską i Piotrem Tomaszewskim'
-  start: '2026-12-03'
-  end: '2026-12-03'
+  title: Szkolenie z zakresu ochrony ludności i obrony cywilnej
+  start: '2026-12-02'
+  end: '2026-12-12'
   all_day: true
-  location: null
-  url: https://waw4free.pl/wydarzenie-162179-ptaszanki-czyli-ptasie-rymowanki-spotkanie-dla-dzieci-z-maria-mazinska-i-piotrem-tomaszewskim
-  description: null
-  categories:
-  - dla dzieci
-  - dla młodzieży
-  - spotkanie
-  fetched_at: '2026-12-02T17:00:08.258087+00:00'
-- uid: 6431e6ea8ccfd820@waw-calendars
-  source: waw4free
-  title: A miało być, miało się zdarzyć, niemalże przepadło
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Śródmieście, Warszawa
-  url: https://waw4free.pl/wydarzenie-162512-a-mialo-byc-mialo-sie-zdarzyc-niemalze-przepadlo
-  description: null
-  categories:
-  - wystawa
-  fetched_at: '2026-12-02T17:00:08.262604+00:00'
-- uid: cac813287bccbb9f@waw-calendars
-  source: waw4free
-  title: Adaptacja w przedszkolu/żłobku
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Targówek, Warszawa
-  url: https://waw4free.pl/wydarzenie-162442-adaptacja-w-przedszkolu-zlobku
+  location: Ursynów, Warszawa
+  url: https://waw4free.pl/wydarzenie-162783-szkolenie-z-zakresu-ochrony-ludnosci-i-obrony-cywilnej
   description: null
   categories:
   - warsztaty
-  - wykład
-  fetched_at: '2026-12-02T17:00:08.248728+00:00'
-- uid: bdf07b020b7b518f@waw-calendars
-  source: waw4free
-  title: 'ARCHIWUM PODWÓREK | WYDARZENIA: Włóczęga po bazarach, podwórkach i zaułkach. Warszawa ukryta'
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Śródmieście, Warszawa
-  url: https://waw4free.pl/wydarzenie-162465-archiwum-podworek-wydarzenia-wloczega-po-bazarach-podworkach-i-zaulkach-warszawa-ukryta
-  description: null
-  categories:
-  - spotkanie
-  - wykład
-  fetched_at: '2026-12-02T17:00:08.261734+00:00'
-- uid: 613b4c181cb84e25@waw-calendars
-  source: waw4free
-  title: Bardzo Kulturalny Czwartek – koncert „Melodie pachnące świętami”
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Wola, Warszawa
-  url: https://waw4free.pl/wydarzenie-161799-bardzo-kulturalny-czwartek-koncert-melodie-pachnace-swietami
-  description: null
-  categories:
-  - koncert
-  fetched_at: '2026-12-02T17:00:08.259462+00:00'
-- uid: 09bb9fb9b2af0ebc@waw-calendars
-  source: waw4free
-  title: Bezpłatne zajęcia z badmintona dla mieszkańców Bemowa
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Bemowo, Warszawa
-  url: https://waw4free.pl/wydarzenie-162016-bezplatne-zajecia-z-badmintona-dla-mieszkancow-bemowa
-  description: null
-  categories:
-  - dla dzieci
-  - dla młodzieży
-  - warsztaty
-  fetched_at: '2026-12-02T17:00:08.265330+00:00'
-- uid: 08245ef0d2552a71@waw-calendars
-  source: waw4free
-  title: Bezpłatny kurs medytacji Sahadźa Joga
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Ochota, Warszawa
-  url: https://waw4free.pl/wydarzenie-152923-bezplatny-kurs-medytacji-sahadza-joga
-  description: null
-  categories:
-  - inne
-  fetched_at: '2026-12-02T17:00:08.258540+00:00'
-- uid: b9733ad230657e62@waw-calendars
-  source: waw4free
-  title: Czwartkowe oprowadzania po aktualnych wystawach Zachęty [godz. 12:15 i 17:30]
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Śródmieście, Warszawa
-  url: https://waw4free.pl/wydarzenie-138452-czwartkowe-oprowadzania-po-aktualnych-wystawach-zachety-godz-12-15-i-17-30
-  description: null
-  categories:
-  - wystawa
-  fetched_at: '2026-12-02T17:00:08.251843+00:00'
-- uid: 042c5e48026cad6f@waw-calendars
-  source: waw4free
-  title: Czwartkowe seanse filmowe dla seniorów w Wilanowie - "Amadeusz"
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Wilanów, Warszawa
-  url: https://waw4free.pl/wydarzenie-160709-czwartkowe-seanse-filmowe-dla-seniorow-w-wilanowie-amadeusz
-  description: null
-  categories:
-  - dla seniorów
-  - film
-  fetched_at: '2026-12-02T17:00:08.252852+00:00'
-- uid: a7f8cbb8e27cec3d@waw-calendars
-  source: waw4free
-  title: DNI OTWARTE musicalu - BEZPŁATNE ZAJĘCIA DLA DZIECI I MŁODZIEŻY W WIEKU 6-17 LAT
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Mokotów, Warszawa
-  url: https://waw4free.pl/wydarzenie-162372-dni-otwarte-musicalu-bezplatne-zajecia-dla-dzieci-i-mlodziezy-w-wieku-6-17-lat
-  description: null
-  categories:
-  - dla dzieci
-  - dla młodzieży
-  - warsztaty
-  fetched_at: '2026-12-02T17:00:08.252367+00:00'
-- uid: d8009983aa0f2f78@waw-calendars
-  source: waw4free
-  title: Dyskusja DLACZĘGO UCZUCIA WYGASAJĄ? JAK BÓG ZAPLANOWAŁ RELACJĘ?
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Śródmieście, Warszawa
-  url: https://waw4free.pl/wydarzenie-162729-dyskusja-dlaczego-uczucia-wygasaja-jak-bog-zaplanowal-relacje
-  description: null
-  categories:
-  - inne
-  fetched_at: '2026-12-02T17:00:08.267201+00:00'
-- uid: 0b649978e3d9ba2d@waw-calendars
-  source: waw4free
-  title: Forge cafe
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Praga-Południe, Warszawa
-  url: https://waw4free.pl/wydarzenie-162550-forge-cafe
-  description: null
-  categories:
-  - dla młodzieży
-  - spotkanie
-  - inne
-  fetched_at: '2026-12-02T17:00:08.255765+00:00'
-- uid: 2706ee6bdddef188@waw-calendars
-  source: waw4free
-  title: Gimnastyka usprawniająca stawy i kręgosłup, rozciągająca, modelująca sylwetkę
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Praga-Południe, Warszawa
-  url: https://waw4free.pl/wydarzenie-151243-gimnastyka-usprawniajaca-stawy-i-kregoslup-rozciagajaca-modelujaca-sylwetke
-  description: null
-  categories:
-  - dla seniorów
-  - sport
-  fetched_at: '2026-12-02T17:00:08.251183+00:00'
-- uid: e4b0af480da2aa87@waw-calendars
-  source: waw4free
-  title: IMPREZOWE CZWARTKI Z DJ-EM
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Praga-Północ, Warszawa
-  url: https://waw4free.pl/wydarzenie-157667-imprezowe-czwartki-z-dj-em
-  description: null
-  categories:
-  - impreza
-  fetched_at: '2026-12-02T17:00:08.267638+00:00'
-- uid: 2dd28b40841e7486@waw-calendars
-  source: waw4free
-  title: Kid Book Club
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Praga-Południe, Warszawa
-  url: https://waw4free.pl/wydarzenie-159387-kid-book-club
-  description: null
-  categories:
-  - dla dzieci
-  - dla młodzieży
-  - spotkanie
-  - po angielsku
-  fetched_at: '2026-12-02T17:00:08.257583+00:00'
-- uid: d997488e18fdd8aa@waw-calendars
-  source: waw4free
-  title: Klub Podróżnika "W 80 dni dookoła..." - Z Polski do Japonii – 27 miesięcy kamperem przez Azję
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: null
-  url: https://waw4free.pl/wydarzenie-162295-klub-podroznika-w-80-dni-dookola-z-polski-do-japonii-27-miesiecy-kamperem-przez-azje
-  description: null
-  categories:
-  - slajdowisko
-  - wykład
-  fetched_at: '2026-12-02T17:00:08.266260+00:00'
-- uid: e8532821f86ed057@waw-calendars
-  source: waw4free
-  title: Koncert serdeczny
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Praga-Południe, Warszawa
-  url: https://waw4free.pl/wydarzenie-162568-koncert-serdeczny
-  description: null
-  categories:
-  - koncert
-  fetched_at: '2026-12-02T17:00:08.263930+00:00'
-- uid: 6629149cd98adfbe@waw-calendars
-  source: waw4free
-  title: Międzypokoleniowa Sielecka Gwiazdka w Teatrze BAZA
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Mokotów, Warszawa
-  url: https://waw4free.pl/wydarzenie-162224-miedzypokoleniowa-sielecka-gwiazdka-w-teatrze-baza
-  description: null
-  categories:
-  - dla dzieci
-  - dla młodzieży
-  - dla seniorów
-  - impreza
-  - spotkanie
-  - teatr
-  fetched_at: '2026-12-02T17:00:08.254102+00:00'
-- uid: 429521c323fc9eb8@waw-calendars
-  source: waw4free
-  title: Ogólnopolska Scena Prezentacji Artystycznych Realizacji OSPAR 2026
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Ochota, Warszawa
-  url: https://waw4free.pl/wydarzenie-162554-ogolnopolska-scena-prezentacji-artystycznych-realizacji-ospar-2026
-  description: null
-  categories:
-  - impreza
-  - koncert
-  - targi, garażówka
-  - teatr
-  - inne
-  fetched_at: '2026-12-02T17:00:08.250220+00:00'
-- uid: 81638b991cca3b8e@waw-calendars
-  source: waw4free
-  title: Samoregulacja - jak wspierać dziecko w przeżywaniu złości
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Targówek, Warszawa
-  url: https://waw4free.pl/wydarzenie-162686-samoregulacja-jak-wspierac-dziecko-w-przezywaniu-zlosci
-  description: null
-  categories:
-  - warsztaty
-  - wykład
-  fetched_at: '2026-12-02T17:00:08.256241+00:00'
-- uid: e854108972401448@waw-calendars
-  source: waw4free
-  title: Seans dostępny | „Ewa chce spać”
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Mokotów, Warszawa
-  url: https://waw4free.pl/wydarzenie-162537-seans-dostepny-ewa-chce-spac
-  description: null
-  categories:
-  - film
-  fetched_at: '2026-12-02T17:00:08.263057+00:00'
-- uid: 621fc10c2dcb39f1@waw-calendars
-  source: waw4free
-  title: Spacery sensoryczne po Mokotowie
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Mokotów, Warszawa
-  url: https://waw4free.pl/wydarzenie-161483-spacery-sensoryczne-po-mokotowie
-  description: null
-  categories:
-  - dla seniorów
-  - spacer lub rower
-  fetched_at: '2026-12-02T17:00:08.250709+00:00'
-- uid: bbea46e09f09a6fc@waw-calendars
-  source: waw4free
-  title: Spotkania pasjonatów szydełka i drutów - MAL
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Praga-Południe, Warszawa
-  url: https://waw4free.pl/wydarzenie-155780-spotkania-pasjonatow-szydelka-i-drutow-mal
-  description: null
-  categories:
-  - spotkanie
-  fetched_at: '2026-12-02T17:00:08.257020+00:00'
-- uid: a470a02ce28b23a5@waw-calendars
-  source: waw4free
-  title: Spotkanie autorskie z Sonią Bohosiewicz
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Wola, Warszawa
-  url: https://waw4free.pl/wydarzenie-162368-spotkanie-autorskie-z-sonia-bohosiewicz
-  description: null
-  categories:
-  - spotkanie
-  - stand-up, kabaret, impro
-  fetched_at: '2026-12-02T17:00:08.260832+00:00'
-- uid: e01a1c842bb25943@waw-calendars
-  source: waw4free
-  title: 'Spotkanie podróżnicze: Krakowie kochany, już trochę poznany'
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Mokotów, Warszawa
-  url: https://waw4free.pl/wydarzenie-162618-spotkanie-podroznicze-krakowie-kochany-juz-troche-poznany
-  description: null
-  categories:
-  - slajdowisko
-  fetched_at: '2026-12-02T17:00:08.264841+00:00'
-- uid: 49585b1a18df1516@waw-calendars
-  source: waw4free
-  title: Sztuka Wspólnoty
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Śródmieście, Warszawa
-  url: https://waw4free.pl/wydarzenie-162607-sztuka-wspolnoty
-  description: null
-  categories:
-  - spotkanie
-  - inne
-  fetched_at: '2026-12-02T17:00:08.264383+00:00'
-- uid: 9f52465906707d9f@waw-calendars
-  source: waw4free
-  title: SĄSIEDZKI KLUB FILMOWY
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Wawer, Warszawa
-  url: https://waw4free.pl/wydarzenie-162370-sasiedzki-klub-filmowy
-  description: null
-  categories:
-  - film
-  fetched_at: '2026-12-02T17:00:08.261252+00:00'
-- uid: 37ee78b6dc0c0529@waw-calendars
-  source: waw4free
-  title: TeTryki & Gwardyja – koncert w Piwnej Beczce
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Mokotów, Warszawa
-  url: https://waw4free.pl/wydarzenie-162604-tetryki-gwardyja-koncert-w-piwnej-beczce
-  description: null
-  categories:
-  - koncert
-  fetched_at: '2026-12-02T17:00:08.268075+00:00'
-- uid: 9ff95ecca0b5977f@waw-calendars
-  source: waw4free
-  title: Towarzyski Quiz Podróżniczy
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Śródmieście, Warszawa
-  url: https://waw4free.pl/wydarzenie-161379-towarzyski-quiz-podrozniczy
-  description: null
-  categories:
-  - spotkanie
-  - inne
-  fetched_at: '2026-12-02T17:00:08.265808+00:00'
-- uid: b5767af3f9fb781f@waw-calendars
-  source: waw4free
-  title: Warsztat BleachArt 2-edycja
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Praga-Południe, Warszawa
-  url: https://waw4free.pl/wydarzenie-161976-warsztat-bleachart-2-edycja
-  description: null
-  categories:
-  - dla młodzieży
-  - warsztaty
-  fetched_at: '2026-12-02T17:00:08.253305+00:00'
-- uid: fdb16c3e69a2b293@waw-calendars
-  source: waw4free
-  title: Warsztaty rękodzielnicze I Warszawska Akademia Seniora
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Mokotów, Warszawa
-  url: https://waw4free.pl/wydarzenie-161216-warsztaty-rekodzielnicze-i-warszawska-akademia-seniora
-  description: null
-  categories:
-  - dla seniorów
-  - warsztaty
-  fetched_at: '2026-12-02T17:00:08.259019+00:00'
+  fetched_at: '2026-12-02T23:00:14.525092+00:00'
 - uid: b0b6a6f637434a1e@waw-calendars
   source: waw4free
   title: Winter WOWderland - zimowy instaspot
@@ -5704,33 +5312,7 @@ events:
   description: null
   categories:
   - inne
-  fetched_at: '2026-12-02T17:00:10.158675+00:00'
-- uid: 2302baf53ae3ba3f@waw-calendars
-  source: waw4free
-  title: Wykład "Tysiące kilometrów od wojny. Historia dzieci Pahiatua" oraz koncert zdolnych dzieci ze
-    szkoły muzycznej
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Śródmieście, Warszawa
-  url: https://waw4free.pl/wydarzenie-162282-wyklad-tysiace-kilometrow-od-wojny-historia-dzieci-pahiatua-oraz-koncert-zdolnych-dzieci-ze-szkoly-muzycznej
-  description: null
-  categories:
-  - koncert
-  - wykład
-  fetched_at: '2026-12-02T17:00:08.260355+00:00'
-- uid: 67a2d5a1a3832780@waw-calendars
-  source: waw4free
-  title: WYKŁAD OTWARTY „Między świątecznym stołem a wielką historią, rzecz o dziejach śledzia”
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Żoliborz, Warszawa
-  url: https://waw4free.pl/wydarzenie-162551-wyklad-otwarty-miedzy-swiatecznym-stolem-a-wielka-historia-rzecz-o-dziejach-sledzia
-  description: null
-  categories:
-  - wykład
-  fetched_at: '2026-12-02T17:00:08.263489+00:00'
+  fetched_at: '2026-12-02T23:00:11.572242+00:00'
 - uid: d5b46011deff13bf@waw-calendars
   source: waw4free
   title: Wystawa Natalii Rybki "Era Cieni"
@@ -5743,57 +5325,6 @@ events:
   categories:
   - wystawa
   fetched_at: '2026-11-05T17:00:06.676833+00:00'
-- uid: df5ff0bb7665cf3f@waw-calendars
-  source: waw4free
-  title: Zielnik. Portret z wosku | Warsztaty rzeźbiarskie dla dzieci w wieku 7-12
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Śródmieście, Warszawa
-  url: https://waw4free.pl/wydarzenie-162402-zielnik-portret-z-wosku-warsztaty-rzezbiarskie-dla-dzieci-w-wieku-7-12
-  description: null
-  categories:
-  - dla dzieci
-  - warsztaty
-  fetched_at: '2026-12-02T17:00:08.254609+00:00'
-- uid: 995f8d63ae20bd14@waw-calendars
-  source: waw4free
-  title: ZUMBA dla osób 60+ [godz. 10:00 i 11:00]
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Mokotów, Warszawa
-  url: https://waw4free.pl/wydarzenie-157564-zumba-dla-osob-60-godz-10-00-i-11-00
-  description: null
-  categories:
-  - dla seniorów
-  - sport
-  fetched_at: '2026-12-02T17:00:08.249187+00:00'
-- uid: 3c773f75ebb6786f@waw-calendars
-  source: waw4free
-  title: Złoto, srebro i drogie kamienie… – złotnictwo i jubilerstwo wczoraj i dziś
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Śródmieście, Warszawa
-  url: https://waw4free.pl/wydarzenie-162160-zloto-srebro-i-drogie-kamienie-zlotnictwo-i-jubilerstwo-wczoraj-i-dzis
-  description: null
-  categories:
-  - wykład
-  fetched_at: '2026-12-02T17:00:08.248241+00:00'
-- uid: 4794d410aa37555a@waw-calendars
-  source: waw4free
-  title: 'ŚMIECH NA HALI: DAJ SE - PANI AGATKA DO PANI MARTYNKI - spektakl improwizowany'
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Śródmieście, Warszawa
-  url: https://waw4free.pl/wydarzenie-162417-smiech-na-hali-daj-se-pani-agatka-do-pani-martynki-spektakl-improwizowany
-  description: null
-  categories:
-  - stand-up, kabaret, impro
-  - teatr
-  fetched_at: '2026-12-02T17:00:08.266765+00:00'
 - uid: 76c73233f69ac9ac@waw-calendars
   source: waw4free
   title: Świąteczne Targi w Fabryce Norblina!
@@ -5805,44 +5336,7 @@ events:
   description: null
   categories:
   - targi, garażówka
-  fetched_at: '2026-12-02T17:00:10.157996+00:00'
-- uid: aeb556d09bc9a865@waw-calendars
-  source: waw4free
-  title: „Mieliśmy w sobie płomień”. Dąbrowszczacy na Pradze – spotkanie z Jeremim Galdamezem Muñozem
-    i Rolandem San Sebastianem
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Praga-Północ, Warszawa
-  url: https://waw4free.pl/wydarzenie-162466-mielismy-w-sobie-plomien-dabrowszczacy-na-pradze-spotkanie-z-jeremim-galdamezem-mu-ozem-i-rolandem-san-sebastianem
-  description: null
-  categories:
-  - spotkanie
-  fetched_at: '2026-12-02T17:00:08.262162+00:00'
-- uid: 692bb6a519fdbbe4@waw-calendars
-  source: waw4free
-  title: „Moja historia" / spektakl taneczny Teatru tańca AFERA
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Mokotów, Warszawa
-  url: https://waw4free.pl/wydarzenie-162619-moja-historia-spektakl-taneczny-teatru-tanca-afera
-  description: null
-  categories:
-  - teatr
-  fetched_at: '2026-12-02T17:00:08.268507+00:00'
-- uid: 4ada91f6f507c08b@waw-calendars
-  source: waw4free
-  title: „Studia nad zwierzętami. Poza urojoną bezstronność" - premiera książki Dariusza Gzyry
-  start: '2026-12-03'
-  end: '2026-12-03'
-  all_day: true
-  location: Wola, Warszawa
-  url: https://waw4free.pl/wydarzenie-162291-studia-nad-zwierzetami-poza-urojona-bezstronnosc-premiera-ksiazki-dariusza-gzyry
-  description: null
-  categories:
-  - spotkanie
-  fetched_at: '2026-12-02T17:00:08.259904+00:00'
+  fetched_at: '2026-12-02T23:00:11.571588+00:00'
 - uid: 1ebee20d35b48e2b@waw-calendars
   source: waw4free
   title: Barbórkowe Folkogranie – koncert i folkowy jam session
@@ -5854,7 +5348,7 @@ events:
   description: null
   categories:
   - koncert
-  fetched_at: '2026-12-02T17:00:08.822768+00:00'
+  fetched_at: '2026-12-02T23:00:10.607085+00:00'
 - uid: f2bc0dc29e0ffac5@waw-calendars
   source: waw4free
   title: Czwarte spotkanie z teatrem obrzędowym
@@ -5867,7 +5361,7 @@ events:
   categories:
   - koncert
   - teatr
-  fetched_at: '2026-12-02T17:00:08.821445+00:00'
+  fetched_at: '2026-12-02T23:00:10.605669+00:00'
 - uid: 5b645e6cae23c3ba@waw-calendars
   source: waw4free
   title: Darmowe warsztaty roślinne w Rozkwitnie
@@ -5879,7 +5373,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:08.815213+00:00'
+  fetched_at: '2026-12-02T23:00:10.597681+00:00'
 - uid: c9b8378dd01dbaa7@waw-calendars
   source: waw4free
   title: Grinchowy Jarmark Świąteczny – rodzinne atrakcje i warsztaty w Wesołej
@@ -5897,7 +5391,7 @@ events:
   - spotkanie
   - targi, garażówka
   - inne
-  fetched_at: '2026-12-02T17:00:08.808357+00:00'
+  fetched_at: '2026-12-02T23:00:10.590841+00:00'
 - uid: 27e8edda9a2b00e4@waw-calendars
   source: waw4free
   title: Halina Mlynkova – The Best Of
@@ -5909,7 +5403,7 @@ events:
   description: null
   categories:
   - koncert
-  fetched_at: '2026-12-02T17:00:08.822312+00:00'
+  fetched_at: '2026-12-02T23:00:10.606615+00:00'
 - uid: 946d2beb69410e10@waw-calendars
   source: waw4free
   title: Iwona Buczkowska - Architektura Empatyczna
@@ -5921,7 +5415,7 @@ events:
   description: null
   categories:
   - wystawa
-  fetched_at: '2026-12-02T17:00:08.815695+00:00'
+  fetched_at: '2026-12-02T23:00:10.598183+00:00'
 - uid: 3fce59d78e18c935@waw-calendars
   source: waw4free
   title: Jarmark Bożonarodzeniowy na Szembeka
@@ -5934,7 +5428,7 @@ events:
   categories:
   - targi, garażówka
   - inne
-  fetched_at: '2026-12-02T17:00:10.159746+00:00'
+  fetched_at: '2026-12-02T23:00:11.572814+00:00'
 - uid: c64ac9a0b1614869@waw-calendars
   source: waw4free
   title: Jarmark Świąteczny Przedszkola i Szkoły Ziarno
@@ -5947,7 +5441,7 @@ events:
   categories:
   - impreza
   - targi, garażówka
-  fetched_at: '2026-12-02T17:00:10.160689+00:00'
+  fetched_at: '2026-12-02T23:00:11.573340+00:00'
 - uid: 069a8f23d55883ee@waw-calendars
   source: waw4free
   title: 'Jurajski Filmowy Piątek | Jurassic World: Dominion (2022) – reż. Colin Trevorrow'
@@ -5960,7 +5454,7 @@ events:
   categories:
   - film
   - wykład
-  fetched_at: '2026-12-02T17:00:08.813806+00:00'
+  fetched_at: '2026-12-02T23:00:10.596254+00:00'
 - uid: 31e94cbbcf17edb5@waw-calendars
   source: waw4free
   title: Kapitan i klinga – Sekrety dawnej szermierki Alfreda Huttona
@@ -5973,7 +5467,7 @@ events:
   categories:
   - warsztaty
   - wykład
-  fetched_at: '2026-12-02T17:00:08.820548+00:00'
+  fetched_at: '2026-12-02T23:00:10.604701+00:00'
 - uid: 56344b4163423e02@waw-calendars
   source: waw4free
   title: Koncert Mikromusic [godz. 17:00 i 19:00]
@@ -5985,7 +5479,7 @@ events:
   description: null
   categories:
   - koncert
-  fetched_at: '2026-12-02T17:00:08.812539+00:00'
+  fetched_at: '2026-12-02T23:00:10.595238+00:00'
 - uid: b6b3da912acec543@waw-calendars
   source: waw4free
   title: Kreatywny piątek! Eko ozdoby świąteczne z papieru
@@ -5997,7 +5491,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:08.809265+00:00'
+  fetched_at: '2026-12-02T23:00:10.591774+00:00'
 - uid: 90848f2c398aa2f5@waw-calendars
   source: waw4free
   title: Kulisy zbrodni. Spotkanie autorskie z Ludwikiem Lunarem
@@ -6009,7 +5503,7 @@ events:
   description: null
   categories:
   - spotkanie
-  fetched_at: '2026-12-02T17:00:08.818772+00:00'
+  fetched_at: '2026-12-02T23:00:10.601265+00:00'
 - uid: 6c690433e3ae928b@waw-calendars
   source: waw4free
   title: Magiczny Smak Wieczoru w restauracji Bliski Wschód
@@ -6021,7 +5515,7 @@ events:
   description: null
   categories:
   - inne
-  fetched_at: '2026-12-02T17:00:08.821887+00:00'
+  fetched_at: '2026-12-02T23:00:10.606160+00:00'
 - uid: 695add6c73fe2f89@waw-calendars
   source: waw4free
   title: Makrama - stwórz własne zawieszki
@@ -6034,7 +5528,7 @@ events:
   categories:
   - dla młodzieży
   - warsztaty
-  fetched_at: '2026-12-02T17:00:08.812103+00:00'
+  fetched_at: '2026-12-02T23:00:10.594707+00:00'
 - uid: ad5f9dfc5ce528af@waw-calendars
   source: waw4free
   title: Mariusz Śmiejek „GALAMSEY” | Spotkanie autorskie
@@ -6046,7 +5540,7 @@ events:
   description: null
   categories:
   - spotkanie
-  fetched_at: '2026-12-02T17:00:08.814775+00:00'
+  fetched_at: '2026-12-02T23:00:10.597199+00:00'
 - uid: e33aa0709943a5db@waw-calendars
   source: waw4free
   title: Muzeum Politechniki Warszawskiej i zabytkowe wnętrza budynków PW campusu gł. [spacer Praskiej Ferajny]
@@ -6058,7 +5552,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:08.807767+00:00'
+  fetched_at: '2026-12-02T23:00:10.590166+00:00'
 - uid: bce44ac4f78c7b83@waw-calendars
   source: waw4free
   title: Nawzajem - wystawa zbiorowa malarstwa i fotografii
@@ -6070,7 +5564,7 @@ events:
   description: null
   categories:
   - wystawa
-  fetched_at: '2026-12-02T17:00:08.817436+00:00'
+  fetched_at: '2026-12-02T23:00:10.599952+00:00'
 - uid: 692821a32d552bb2@waw-calendars
   source: waw4free
   title: Od sprzedaży lokalnej do międzynarodowej. Jak wykorzystać marketplace, cross-border i AI i docierać
@@ -6085,7 +5579,7 @@ events:
   - spotkanie
   - warsztaty
   - wykład
-  fetched_at: '2026-12-02T17:00:08.805378+00:00'
+  fetched_at: '2026-12-02T23:00:10.587187+00:00'
 - uid: c08b3312f059095e@waw-calendars
   source: waw4free
   title: Planszownia
@@ -6097,7 +5591,7 @@ events:
   description: null
   categories:
   - inne
-  fetched_at: '2026-12-02T17:00:08.817885+00:00'
+  fetched_at: '2026-12-02T23:00:10.600391+00:00'
 - uid: ed7c3b980a691f90@waw-calendars
   source: waw4free
   title: Podróżowanie i satysfakcja. Spotkanie autorskie z Jakubem Poradą
@@ -6109,7 +5603,7 @@ events:
   description: null
   categories:
   - spotkanie
-  fetched_at: '2026-12-02T17:00:08.818318+00:00'
+  fetched_at: '2026-12-02T23:00:10.600835+00:00'
 - uid: 2eaf970fa3282089@waw-calendars
   source: waw4free
   title: Poznajmy Zamek Królewski!
@@ -6121,7 +5615,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:08.806816+00:00'
+  fetched_at: '2026-12-02T23:00:10.589199+00:00'
 - uid: 14d5ab1534bba9b2@waw-calendars
   source: waw4free
   title: RE/PREZENTACJE | dołącz do projektu!
@@ -6133,7 +5627,7 @@ events:
   description: null
   categories:
   - inne
-  fetched_at: '2026-12-02T17:00:08.823195+00:00'
+  fetched_at: '2026-12-02T23:00:10.607529+00:00'
 - uid: a071e58470ae2a4f@waw-calendars
   source: waw4free
   title: Roślinne Mikołajki na Żoliborzu
@@ -6146,7 +5640,7 @@ events:
   categories:
   - targi, garażówka
   - wystawa
-  fetched_at: '2026-12-02T17:00:10.162325+00:00'
+  fetched_at: '2026-12-02T23:00:11.575009+00:00'
 - uid: 2f1cd5865eed9259@waw-calendars
   source: waw4free
   title: Rysujemy zwierzęta - spotkania w Nowej Palmiarni
@@ -6160,7 +5654,7 @@ events:
   - dla dzieci
   - dla młodzieży
   - warsztaty
-  fetched_at: '2026-12-02T17:00:08.805892+00:00'
+  fetched_at: '2026-12-02T23:00:10.587710+00:00'
 - uid: 29c507033f6d34d3@waw-calendars
   source: waw4free
   title: Samotność na emigracji. Spotkanie autorskie z Kariną Savaryną
@@ -6172,7 +5666,7 @@ events:
   description: null
   categories:
   - spotkanie
-  fetched_at: '2026-12-02T17:00:08.820988+00:00'
+  fetched_at: '2026-12-02T23:00:10.605159+00:00'
 - uid: b87730f5cafcb404@waw-calendars
   source: waw4free
   title: Spotkanie z twórcą z narodu Kri (Cree)
@@ -6184,7 +5678,7 @@ events:
   description: null
   categories:
   - spotkanie
-  fetched_at: '2026-12-02T17:00:08.817003+00:00'
+  fetched_at: '2026-12-02T23:00:10.599502+00:00'
 - uid: c9ad6f1829ac28c0@waw-calendars
   source: waw4free
   title: Treningi ogólnorozwojowe w Parku Kultury w Powsinie
@@ -6197,7 +5691,7 @@ events:
   categories:
   - sport
   - warsztaty
-  fetched_at: '2026-12-02T17:00:08.811192+00:00'
+  fetched_at: '2026-12-02T23:00:10.593786+00:00'
 - uid: 0e84ff5803388eae@waw-calendars
   source: waw4free
   title: Uroczyste otwarcie lodowiska na Rynku Starego Miasta
@@ -6210,7 +5704,7 @@ events:
   categories:
   - sport
   - inne
-  fetched_at: '2026-12-02T17:00:08.810245+00:00'
+  fetched_at: '2026-12-02T23:00:10.592793+00:00'
 - uid: eaa8f13119c8dc25@waw-calendars
   source: waw4free
   title: Vinyasa joga i relaksacja na Żoliborzu
@@ -6222,7 +5716,7 @@ events:
   description: null
   categories:
   - sport
-  fetched_at: '2026-12-02T17:00:08.819198+00:00'
+  fetched_at: '2026-12-02T23:00:10.601708+00:00'
 - uid: b0c302bee026150c@waw-calendars
   source: waw4free
   title: 'Warsztaty czytania faktów. Klimat: aktywizm i doomeryzm młodych'
@@ -6234,7 +5728,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:08.819638+00:00'
+  fetched_at: '2026-12-02T23:00:10.603446+00:00'
 - uid: 61790b1438e036d6@waw-calendars
   source: waw4free
   title: Warsztaty MALARSKO-DEKORATORSKIE - każdy piątek w Mediatece
@@ -6246,7 +5740,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:08.811631+00:00'
+  fetched_at: '2026-12-02T23:00:10.594215+00:00'
 - uid: d3cdb5a4e857a74a@waw-calendars
   source: waw4free
   title: Warsztaty sensoryczne dla dzieci w wieku 1-3 lat i opiekunów
@@ -6259,7 +5753,7 @@ events:
   categories:
   - dla dzieci
   - warsztaty
-  fetched_at: '2026-12-02T17:00:08.806348+00:00'
+  fetched_at: '2026-12-02T23:00:10.588230+00:00'
 - uid: 9829e29da356d25e@waw-calendars
   source: waw4free
   title: Warsztaty wokalne z Danutą Błażejczyk i Kasią Rodowicz
@@ -6271,7 +5765,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:09.518868+00:00'
+  fetched_at: '2026-12-02T23:00:11.071245+00:00'
 - uid: 0dfc32cbe64a19a5@waw-calendars
   source: waw4free
   title: Wernisaż rysunku i grafiki „Bank Wspomnień” | Maksym Ogiła
@@ -6283,7 +5777,7 @@ events:
   description: null
   categories:
   - wystawa
-  fetched_at: '2026-12-02T17:00:08.816134+00:00'
+  fetched_at: '2026-12-02T23:00:10.598621+00:00'
 - uid: ccee021bdbadad33@waw-calendars
   source: waw4free
   title: Wolskie warsztaty wokalne z Danutą Błażejczyk i Kasią Rodowicz
@@ -6296,6 +5790,19 @@ events:
   categories:
   - warsztaty
   fetched_at: '2026-11-26T17:00:14.197342+00:00'
+- uid: 987ce22427aa1e76@waw-calendars
+  source: waw4free
+  title: Zaspany Bączek | Warsztaty sensoryczne
+  start: '2026-12-04'
+  end: '2026-12-04'
+  all_day: true
+  location: Śródmieście, Warszawa
+  url: https://waw4free.pl/wydarzenie-162788-zaspany-baczek-warsztaty-sensoryczne
+  description: null
+  categories:
+  - dla dzieci
+  - warsztaty
+  fetched_at: '2026-12-02T23:00:10.588746+00:00'
 - uid: 228d79d31ae935b0@waw-calendars
   source: waw4free
   title: Zawody „Sprawnościowy Tor Przeszkód”
@@ -6309,7 +5816,7 @@ events:
   - dla dzieci
   - dla młodzieży
   - sport
-  fetched_at: '2026-12-02T17:00:08.814300+00:00'
+  fetched_at: '2026-12-02T23:00:10.596765+00:00'
 - uid: 515da76fcdaf7ffd@waw-calendars
   source: waw4free
   title: Zimowa iluminacja w Multimedialnym Parku Fontann w Warszawie - pokazy świateł z muzyką
@@ -6321,7 +5828,7 @@ events:
   description: null
   categories:
   - inne
-  fetched_at: '2026-12-02T17:00:10.161494+00:00'
+  fetched_at: '2026-12-02T23:00:11.574454+00:00'
 - uid: 626b675ce98c5cf6@waw-calendars
   source: waw4free
   title: ŚLADAMI MISTRZÓW / JACEK BRACIAK
@@ -6333,7 +5840,7 @@ events:
   description: null
   categories:
   - spotkanie
-  fetched_at: '2026-12-02T17:00:08.816569+00:00'
+  fetched_at: '2026-12-02T23:00:10.599061+00:00'
 - uid: 0940a6feb70061b0@waw-calendars
   source: waw4free
   title: „Ceramiczne przypinki rembertowskie”
@@ -6345,7 +5852,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:08.820079+00:00'
+  fetched_at: '2026-12-02T23:00:10.604180+00:00'
 - uid: 20ac0cf753e72aec@waw-calendars
   source: waw4free
   title: Akademia Elfów Świętego Mikołaja. Rodzinna gra miejska na Pradze Południe
@@ -6358,7 +5865,7 @@ events:
   categories:
   - dla dzieci
   - inne
-  fetched_at: '2026-12-02T17:00:09.552041+00:00'
+  fetched_at: '2026-12-02T23:00:11.109606+00:00'
 - uid: 8fc9e92ad811c99f@waw-calendars
   source: waw4free
   title: Akademia Naleśnika w Kto to zjadł?
@@ -6371,7 +5878,7 @@ events:
   categories:
   - dla dzieci
   - warsztaty
-  fetched_at: '2026-12-02T17:00:09.553500+00:00'
+  fetched_at: '2026-12-02T23:00:11.111498+00:00'
 - uid: 880d6f926b771e02@waw-calendars
   source: waw4free
   title: Akademia Pana Kleksa. Tajemnica Golarza Filipa
@@ -6384,7 +5891,7 @@ events:
   categories:
   - dla dzieci
   - film
-  fetched_at: '2026-12-02T17:00:09.555823+00:00'
+  fetched_at: '2026-12-02T23:00:11.115716+00:00'
 - uid: ba287e1e7139c5b1@waw-calendars
   source: waw4free
   title: Bajkowe Poranki w Murowance
@@ -6398,7 +5905,7 @@ events:
   - dla dzieci
   - film
   - warsztaty
-  fetched_at: '2026-12-02T17:00:09.538252+00:00'
+  fetched_at: '2026-12-02T23:00:11.090292+00:00'
 - uid: 7815a3176b49bb80@waw-calendars
   source: waw4free
   title: Bezpłatna kontrola pojazdów przed zimą
@@ -6410,7 +5917,7 @@ events:
   description: null
   categories:
   - inne
-  fetched_at: '2026-12-02T17:00:09.520833+00:00'
+  fetched_at: '2026-12-02T23:00:11.073426+00:00'
 - uid: 9c24ead845b68aa5@waw-calendars
   source: waw4free
   title: Bieg z Mikołajem
@@ -6425,7 +5932,7 @@ events:
   - dla młodzieży
   - dla seniorów
   - sport
-  fetched_at: '2026-12-02T17:00:09.521351+00:00'
+  fetched_at: '2026-12-02T23:00:11.074127+00:00'
 - uid: 194ee751321e84fa@waw-calendars
   source: waw4free
   title: BLASK. Rodzinne warsztaty chanukowo – fotograficzne
@@ -6438,7 +5945,7 @@ events:
   categories:
   - dla dzieci
   - warsztaty
-  fetched_at: '2026-12-02T17:00:09.557710+00:00'
+  fetched_at: '2026-12-02T23:00:11.118306+00:00'
 - uid: b424959bdc3ce7ca@waw-calendars
   source: waw4free
   title: BOKS DLA WSZYSTKICH w Śródmieściu
@@ -6451,7 +5958,7 @@ events:
   categories:
   - sport
   - warsztaty
-  fetched_at: '2026-12-02T17:00:09.548307+00:00'
+  fetched_at: '2026-12-02T23:00:11.103210+00:00'
 - uid: ad856b4f3c4302b8@waw-calendars
   source: waw4free
   title: Bój się i działaj - SPOTKANIE Z MAGDA LASSOTĄ
@@ -6463,7 +5970,19 @@ events:
   description: null
   categories:
   - slajdowisko
-  fetched_at: '2026-12-02T17:00:09.549179+00:00'
+  fetched_at: '2026-12-02T23:00:11.105209+00:00'
+- uid: b85b1f99c6464c09@waw-calendars
+  source: waw4free
+  title: Bój się i działaj | Spotkanie z Magdą Lassotą
+  start: '2026-12-05'
+  end: '2026-12-05'
+  all_day: true
+  location: Śródmieście, Warszawa
+  url: https://waw4free.pl/wydarzenie-162795-boj-sie-i-dzialaj-spotkanie-z-magda-lassota
+  description: null
+  categories:
+  - slajdowisko
+  fetched_at: '2026-12-02T23:00:11.108149+00:00'
 - uid: e25751afbb98facb@waw-calendars
   source: waw4free
   title: CHRISTMAS SQUISHY, czyli miękkie Święta w Galerii Północnej
@@ -6479,7 +5998,7 @@ events:
   - impreza
   - warsztaty
   - inne
-  fetched_at: '2026-12-02T17:00:10.166121+00:00'
+  fetched_at: '2026-12-02T23:00:11.577264+00:00'
 - uid: a59233e1c74c63a8@waw-calendars
   source: waw4free
   title: DARMOWA włoska kawa | WIELKIE OTWARCIE KAWAŁKA RZYMU NA UL. MIŃSKIEJ 12
@@ -6491,7 +6010,7 @@ events:
   description: null
   categories:
   - inne
-  fetched_at: '2026-12-02T17:00:09.544509+00:00'
+  fetched_at: '2026-12-02T23:00:11.098328+00:00'
 - uid: ac47562681d7bdcb@waw-calendars
   source: waw4free
   title: Darzenie. Niech się darzy! Mikołajkowe spotkanie dla mam i dzieci
@@ -6505,7 +6024,7 @@ events:
   - dla dzieci
   - targi, garażówka
   - warsztaty
-  fetched_at: '2026-12-02T17:00:09.550169+00:00'
+  fetched_at: '2026-12-02T23:00:11.106563+00:00'
 - uid: 52339b9841785d4a@waw-calendars
   source: waw4free
   title: Dzień Retro Audio-Video w Książnicy Pruszkowskiej! - wydarzenie międzypokoleniowe
@@ -6523,7 +6042,7 @@ events:
   - spotkanie
   - warsztaty
   - inne
-  fetched_at: '2026-12-02T17:00:09.536780+00:00'
+  fetched_at: '2026-12-02T23:00:11.088798+00:00'
 - uid: c28776f02524f558@waw-calendars
   source: waw4free
   title: Gimnastyka dla osób z niepełnosprawnościami
@@ -6535,7 +6054,19 @@ events:
   description: null
   categories:
   - sport
-  fetched_at: '2026-12-02T17:00:09.523902+00:00'
+  fetched_at: '2026-12-02T23:00:11.075368+00:00'
+- uid: 2d5c5839f6ca1b11@waw-calendars
+  source: waw4free
+  title: Grochowa słodycz w cieple Universamu i na bazarze - na płd. od ronda Wiatraczna [spacer Praskiej Ferajny]
+  start: '2026-12-05'
+  end: '2026-12-05'
+  all_day: true
+  location: Praga-Południe, Warszawa
+  url: https://waw4free.pl/wydarzenie-162769-grochowa-slodycz-w-cieple-universamu-i-na-bazarze-na-pld-od-ronda-wiatraczna-spacer-praskiej-ferajny
+  description: null
+  categories:
+  - spacer lub rower
+  fetched_at: '2026-12-02T23:00:11.087035+00:00'
 - uid: 201c018b9c7f4e86@waw-calendars
   source: waw4free
   title: Guided Walks in English
@@ -6548,7 +6079,7 @@ events:
   categories:
   - spacer lub rower
   - po angielsku
-  fetched_at: '2026-12-02T17:00:09.530643+00:00'
+  fetched_at: '2026-12-02T23:00:11.080864+00:00'
 - uid: ee1c6e23a9a3a9ec@waw-calendars
   source: waw4free
   title: Iluminacja choinki, koncert i wspólne kolędowanie w Zaułku Żabczyńskich
@@ -6562,7 +6093,7 @@ events:
   - koncert
   - spotkanie
   - inne
-  fetched_at: '2026-12-02T17:00:09.558209+00:00'
+  fetched_at: '2026-12-02T23:00:11.118838+00:00'
 - uid: 07a1826f39c1459c@waw-calendars
   source: waw4free
   title: Jakie sekrety kryje kościół pokamedulski – spacer z przewodnikiem
@@ -6574,7 +6105,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:09.535738+00:00'
+  fetched_at: '2026-12-02T23:00:11.086566+00:00'
 - uid: 9ed04ea6dd07e98f@waw-calendars
   source: waw4free
   title: JARMARK BOŻONARODZENIOWY I JÓZEFOWSKIE MIKOŁAJKI
@@ -6590,7 +6121,7 @@ events:
   - targi, garażówka
   - wystawa
   - inne
-  fetched_at: '2026-12-02T17:00:09.533291+00:00'
+  fetched_at: '2026-12-02T23:00:11.083666+00:00'
 - uid: 8c7e672984ab6148@waw-calendars
   source: waw4free
   title: Jarmark Świąteczny w Bogatej Chacie
@@ -6605,7 +6136,7 @@ events:
   - dla młodzieży
   - impreza
   - targi, garażówka
-  fetched_at: '2026-12-02T17:00:10.167569+00:00'
+  fetched_at: '2026-12-02T23:00:11.578467+00:00'
 - uid: a74f55eb6c1a55e8@waw-calendars
   source: waw4free
   title: Józef Piłsudski nad Adriatykiem. Opowieść Jana Skłodowskiego | wykład i promocja książki
@@ -6618,7 +6149,7 @@ events:
   categories:
   - spotkanie
   - wykład
-  fetched_at: '2026-12-02T17:00:09.543626+00:00'
+  fetched_at: '2026-12-02T23:00:11.096269+00:00'
 - uid: c6de23f7b69145e0@waw-calendars
   source: waw4free
   title: Koncert Golec uOrkiestra
@@ -6630,7 +6161,7 @@ events:
   description: null
   categories:
   - koncert
-  fetched_at: '2026-12-02T17:00:09.515528+00:00'
+  fetched_at: '2026-12-02T23:00:11.067061+00:00'
 - uid: 1bc51a83064ddfdf@waw-calendars
   source: waw4free
   title: Koncert i potańcówka z zespołem Wowakin
@@ -6643,7 +6174,7 @@ events:
   categories:
   - impreza
   - koncert
-  fetched_at: '2026-12-02T17:00:09.560540+00:00'
+  fetched_at: '2026-12-02T23:00:11.123081+00:00'
 - uid: a847652c5289baad@waw-calendars
   source: waw4free
   title: Koncert Sylwii Biernat "Zimowa folkolęda"
@@ -6655,7 +6186,7 @@ events:
   description: null
   categories:
   - koncert
-  fetched_at: '2026-12-02T17:00:09.559087+00:00'
+  fetched_at: '2026-12-02T23:00:11.120902+00:00'
 - uid: 20dd8a504996896f@waw-calendars
   source: waw4free
   title: Koncert Świąteczny w Bibliotece Multimedialnej
@@ -6668,7 +6199,19 @@ events:
   categories:
   - dla dzieci
   - koncert
-  fetched_at: '2026-12-02T17:00:09.534192+00:00'
+  fetched_at: '2026-12-02T23:00:11.084799+00:00'
+- uid: 0803f89df6eb063d@waw-calendars
+  source: waw4free
+  title: Maraton Zumby
+  start: '2026-12-05'
+  end: '2026-12-05'
+  all_day: true
+  location: Śródmieście, Warszawa
+  url: https://waw4free.pl/wydarzenie-162775-maraton-zumby
+  description: null
+  categories:
+  - sport
+  fetched_at: '2026-12-02T23:00:11.121827+00:00'
 - uid: da3543df26252686@waw-calendars
   source: waw4free
   title: Małe rzeczy, wielkie możliwości - organizery z recyclingu [godz. 10:00, 12:00, 14:00]
@@ -6680,7 +6223,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:09.530168+00:00'
+  fetched_at: '2026-12-02T23:00:11.080382+00:00'
 - uid: 03642e82ce55537d@waw-calendars
   source: waw4free
   title: 'Małpoludy: Come Back Tour + Nonsens 2.0 – koncert w Piwnej Beczce'
@@ -6692,7 +6235,7 @@ events:
   description: null
   categories:
   - koncert
-  fetched_at: '2026-12-02T17:00:09.560990+00:00'
+  fetched_at: '2026-12-02T23:00:11.123525+00:00'
 - uid: 63cb3f6079cf3639@waw-calendars
   source: waw4free
   title: Mały Mikołaj – lokalne targi świąteczne na Willowej
@@ -6704,7 +6247,7 @@ events:
   description: null
   categories:
   - targi, garażówka
-  fetched_at: '2026-12-02T17:00:10.168095+00:00'
+  fetched_at: '2026-12-02T23:00:11.578965+00:00'
 - uid: e73380d0e5becbad@waw-calendars
   source: waw4free
   title: Miasteczko Świętego Mikołaja
@@ -6718,7 +6261,7 @@ events:
   - dla dzieci
   - dla młodzieży
   - warsztaty
-  fetched_at: '2026-12-02T17:00:09.535279+00:00'
+  fetched_at: '2026-12-02T23:00:11.085894+00:00'
 - uid: 3901dcc330ead65b@waw-calendars
   source: waw4free
   title: Mikołajki i Jarmark Świąteczny na Bielanach
@@ -6733,7 +6276,7 @@ events:
   - targi, garażówka
   - warsztaty
   - inne
-  fetched_at: '2026-12-02T17:00:10.166978+00:00'
+  fetched_at: '2026-12-02T23:00:11.577878+00:00'
 - uid: 8b10faa1ad34b44b@waw-calendars
   source: waw4free
   title: Mikołajki na sportowo w Dzielnicy Bemowo!
@@ -6745,7 +6288,7 @@ events:
   description: null
   categories:
   - sport
-  fetched_at: '2026-12-02T17:00:09.529292+00:00'
+  fetched_at: '2026-12-02T23:00:11.079482+00:00'
 - uid: d4d2ff460104485c@waw-calendars
   source: waw4free
   title: Mikołajkowy brunch z warsztatem IKIGAI dla liderek
@@ -6758,7 +6301,7 @@ events:
   categories:
   - spotkanie
   - warsztaty
-  fetched_at: '2026-12-02T17:00:09.540953+00:00'
+  fetched_at: '2026-12-02T23:00:11.093173+00:00'
 - uid: b979f6651584feec@waw-calendars
   source: waw4free
   title: Mikołajkowy warsztat ceramiczny
@@ -6770,7 +6313,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:09.533738+00:00'
+  fetched_at: '2026-12-02T23:00:11.084302+00:00'
 - uid: 6347fbb7be7b5b24@waw-calendars
   source: waw4free
   title: Mikołajkową Dyskoteka Dorosłego Człowieka (dla osób 35+)
@@ -6783,7 +6326,7 @@ events:
   categories:
   - impreza
   - spotkanie
-  fetched_at: '2026-12-02T17:00:09.561463+00:00'
+  fetched_at: '2026-12-02T23:00:11.124002+00:00'
 - uid: 5a550315c5cab4d5@waw-calendars
   source: waw4free
   title: MiniTextileArt - Zapis Obecności
@@ -6795,7 +6338,7 @@ events:
   description: null
   categories:
   - wystawa
-  fetched_at: '2026-12-02T17:00:09.559564+00:00'
+  fetched_at: '2026-12-02T23:00:11.121383+00:00'
 - uid: 4653bfe60ab7f602@waw-calendars
   source: waw4free
   title: Muzyczny spektakl  „Apetyt na czereśnie” z okazji 40 Teatru Za Dalekiego
@@ -6808,7 +6351,7 @@ events:
   categories:
   - koncert
   - teatr
-  fetched_at: '2026-12-02T17:00:09.553968+00:00'
+  fetched_at: '2026-12-02T23:00:11.112905+00:00'
 - uid: a171ff2a5b298a7e@waw-calendars
   source: waw4free
   title: Na tropie tajemnic Starego Miasta
@@ -6820,7 +6363,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:09.537754+00:00'
+  fetched_at: '2026-12-02T23:00:11.089804+00:00'
 - uid: b309057a70b49cf5@waw-calendars
   source: waw4free
   title: Nordic walking -wspólny spacer dla seniorów
@@ -6834,7 +6377,19 @@ events:
   - dla seniorów
   - spacer lub rower
   - sport
-  fetched_at: '2026-12-02T17:00:09.526934+00:00'
+  fetched_at: '2026-12-02T23:00:11.076436+00:00'
+- uid: 70e8925b6d7caa69@waw-calendars
+  source: waw4free
+  title: Nowa iluminacja! Świetlne dekoracje bożonarodzeniowe - co znaczą, co opowiadają?  [spacer Praskiej Ferajny]
+  start: '2026-12-05'
+  end: '2026-12-05'
+  all_day: true
+  location: Śródmieście, Warszawa
+  url: https://waw4free.pl/wydarzenie-162778-nowa-iluminacja-swietlne-dekoracje-bozonarodzeniowe-co-znacza-co-opowiadaja-spacer-praskiej-ferajny
+  description: null
+  categories:
+  - spacer lub rower
+  fetched_at: '2026-12-02T23:00:11.119563+00:00'
 - uid: d96212f867d8251d@waw-calendars
   source: waw4free
   title: 'NURT: Niepełnosprawność w performansie i poezji'
@@ -6848,7 +6403,7 @@ events:
   - sport
   - warsztaty
   - inne
-  fetched_at: '2026-12-02T17:00:09.552543+00:00'
+  fetched_at: '2026-12-02T23:00:11.110251+00:00'
 - uid: 4bdaaf43509fa930@waw-calendars
   source: waw4free
   title: 'Operomanija: Operowa obsesja czy praca organiczna?'
@@ -6861,7 +6416,7 @@ events:
   categories:
   - spotkanie
   - inne
-  fetched_at: '2026-12-02T17:00:09.554876+00:00'
+  fetched_at: '2026-12-02T23:00:11.113843+00:00'
 - uid: 6b55a177e7ad596f@waw-calendars
   source: waw4free
   title: Opowieści świątecznej treści. Przedświąteczny spacer w blasku świątecznej iluminacji po Krakowskim
@@ -6874,7 +6429,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:09.557240+00:00'
+  fetched_at: '2026-12-02T23:00:11.117778+00:00'
 - uid: 88df15a3c0ea510f@waw-calendars
   source: waw4free
   title: Oprowadzanie po wystawie „Przyjechali koleją żelazną – historie we wsi Grochowie"
@@ -6887,7 +6442,7 @@ events:
   categories:
   - wykład
   - wystawa
-  fetched_at: '2026-12-02T17:00:09.545448+00:00'
+  fetched_at: '2026-12-02T23:00:11.099558+00:00'
 - uid: 3f412526ae2fe9c4@waw-calendars
   source: waw4free
   title: Orientalny Bazar Świąteczny 2026
@@ -6899,7 +6454,7 @@ events:
   description: null
   categories:
   - targi, garażówka
-  fetched_at: '2026-12-02T17:00:10.163131+00:00'
+  fetched_at: '2026-12-02T23:00:11.575508+00:00'
 - uid: 61b56c7efdd29302@waw-calendars
   source: waw4free
   title: POL-ENG Super Quiz Warsaw (PUB QUIZ)
@@ -6912,7 +6467,7 @@ events:
   categories:
   - inne
   - po angielsku
-  fetched_at: '2026-12-02T17:00:09.515039+00:00'
+  fetched_at: '2026-12-02T23:00:11.066394+00:00'
 - uid: 9693a175bdb0f281@waw-calendars
   source: waw4free
   title: POMAGAMY MIKOŁAJOWI! • Dobroczynna Akcja Domu Kultury Śródmieście
@@ -6926,7 +6481,7 @@ events:
   - koncert
   - targi, garażówka
   - warsztaty
-  fetched_at: '2026-12-02T17:00:09.549667+00:00'
+  fetched_at: '2026-12-02T23:00:11.106057+00:00'
 - uid: 4d124df46c80ab8b@waw-calendars
   source: waw4free
   title: Prześwietlone wspomnienia. Warsztat z archiwami domowymi
@@ -6938,7 +6493,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:09.542290+00:00'
+  fetched_at: '2026-12-02T23:00:11.094738+00:00'
 - uid: 71d46697ec21936d@waw-calendars
   source: waw4free
   title: 'Recital: Danuta Błażejczyk i Kasia Rodowicz'
@@ -6950,7 +6505,7 @@ events:
   description: null
   categories:
   - koncert
-  fetched_at: '2026-12-02T17:00:09.558651+00:00'
+  fetched_at: '2026-12-02T23:00:11.120447+00:00'
 - uid: 303fc682cf7ba18f@waw-calendars
   source: waw4free
   title: Rodzinna Matematyka - dla dzieci w wieku 6-9 lat wraz z rodzicami/opiekunami
@@ -6963,7 +6518,7 @@ events:
   categories:
   - dla dzieci
   - warsztaty
-  fetched_at: '2026-12-02T17:00:09.544977+00:00'
+  fetched_at: '2026-12-02T23:00:11.099076+00:00'
 - uid: a6c481fdd0869957@waw-calendars
   source: waw4free
   title: Rodzinne Mikołajki z Dzielnicą Wilanów
@@ -6978,7 +6533,7 @@ events:
   - impreza
   - sport
   - warsztaty
-  fetched_at: '2026-12-02T17:00:09.546952+00:00'
+  fetched_at: '2026-12-02T23:00:11.101465+00:00'
 - uid: 63cd43dfae0d1eb1@waw-calendars
   source: waw4free
   title: Ryjówka przeznaczenia, reż. Magdalena Dąbrowska
@@ -6991,7 +6546,7 @@ events:
   categories:
   - dla dzieci
   - teatr
-  fetched_at: '2026-12-02T17:00:09.531152+00:00'
+  fetched_at: '2026-12-02T23:00:11.081373+00:00'
 - uid: fdeaca2888d5c52e@waw-calendars
   source: waw4free
   title: Skrzydlata Dzielnica Wisła | Spacer ornitologiczny
@@ -7003,7 +6558,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:09.548753+00:00'
+  fetched_at: '2026-12-02T23:00:11.104198+00:00'
 - uid: 5a16922a2fa9d07c@waw-calendars
   source: waw4free
   title: Sobótki z Bajką czytaną i malowaną - Warsztaty
@@ -7016,7 +6571,7 @@ events:
   categories:
   - dla dzieci
   - warsztaty
-  fetched_at: '2026-12-02T17:00:09.555332+00:00'
+  fetched_at: '2026-12-02T23:00:11.114301+00:00'
 - uid: 5f240390273c3d47@waw-calendars
   source: waw4free
   title: Spacer po Wilnie. Warszawskim Wilnie
@@ -7028,7 +6583,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:09.544072+00:00'
+  fetched_at: '2026-12-02T23:00:11.097241+00:00'
 - uid: a8ec10808a6a8c1b@waw-calendars
   source: waw4free
   title: Spacer śladami Konstantego I. Gałczyńskiego
@@ -7040,7 +6595,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:09.541868+00:00'
+  fetched_at: '2026-12-02T23:00:11.094279+00:00'
 - uid: 0bc728ea7ef6d961@waw-calendars
   source: waw4free
   title: Spektakl dla dzieci "Wstydek - Bajtek i drewniane ludki" - Teatr Echa
@@ -7053,7 +6608,7 @@ events:
   categories:
   - dla dzieci
   - teatr
-  fetched_at: '2026-12-02T17:00:09.553023+00:00'
+  fetched_at: '2026-12-02T23:00:11.111014+00:00'
 - uid: de8399790751a034@waw-calendars
   source: waw4free
   title: 'Spektrum kultury: podstawy fotografii. Warsztaty fotograficzne dostępne dla osób neuroatypowych'
@@ -7065,7 +6620,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:09.542736+00:00'
+  fetched_at: '2026-12-02T23:00:11.095182+00:00'
 - uid: 90e3ce1e2cb1dd8c@waw-calendars
   source: waw4free
   title: 'Spotkanie kulturalne #wKamieniu | Tajemniczy ogród'
@@ -7077,7 +6632,7 @@ events:
   description: null
   categories:
   - teatr
-  fetched_at: '2026-12-02T17:00:09.536168+00:00'
+  fetched_at: '2026-12-02T23:00:11.087949+00:00'
 - uid: b9c898dccf2cc87d@waw-calendars
   source: waw4free
   title: 'Spotkanie z pielęgniarką: bezpieczny senior – jak zapobiegać urazom'
@@ -7091,7 +6646,7 @@ events:
   - dla seniorów
   - spotkanie
   - warsztaty
-  fetched_at: '2026-12-02T17:00:09.546433+00:00'
+  fetched_at: '2026-12-02T23:00:11.100908+00:00'
 - uid: 4b640456ef119502@waw-calendars
   source: waw4free
   title: Szachy w kawiarni Przystań
@@ -7104,7 +6659,7 @@ events:
   categories:
   - sport
   - inne
-  fetched_at: '2026-12-02T17:00:09.551569+00:00'
+  fetched_at: '2026-12-02T23:00:11.109134+00:00'
 - uid: a1683d35d60f01eb@waw-calendars
   source: waw4free
   title: Szlakiem słodkiej Warszawy
@@ -7116,7 +6671,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:09.543170+00:00'
+  fetched_at: '2026-12-02T23:00:11.095784+00:00'
 - uid: b6f27c32185c7423@waw-calendars
   source: waw4free
   title: Tai-chi dla zdrowia - wspólne ćwiczenia dla seniorów
@@ -7129,7 +6684,7 @@ events:
   categories:
   - dla seniorów
   - sport
-  fetched_at: '2026-12-02T17:00:09.522552+00:00'
+  fetched_at: '2026-12-02T23:00:11.074908+00:00'
 - uid: 8a7615a1ab8be6df@waw-calendars
   source: waw4free
   title: Targi Emocji
@@ -7141,7 +6696,7 @@ events:
   description: null
   categories:
   - targi, garażówka
-  fetched_at: '2026-12-02T17:00:09.529739+00:00'
+  fetched_at: '2026-12-02T23:00:11.079933+00:00'
 - uid: e4099872b1122919@waw-calendars
   source: waw4free
   title: 'Targi Glam Vintage #23'
@@ -7153,7 +6708,7 @@ events:
   description: null
   categories:
   - targi, garażówka
-  fetched_at: '2026-12-02T17:00:10.164948+00:00'
+  fetched_at: '2026-12-02T23:00:11.576505+00:00'
 - uid: 6d8afe8e812416da@waw-calendars
   source: waw4free
   title: 'Targi Jestem Slow #Prezenty!'
@@ -7165,7 +6720,19 @@ events:
   description: null
   categories:
   - targi, garażówka
-  fetched_at: '2026-12-02T17:00:10.164026+00:00'
+  fetched_at: '2026-12-02T23:00:11.576007+00:00'
+- uid: c8ec2d2e83606559@waw-calendars
+  source: waw4free
+  title: Targowej ciepłe bramy, schody i podwórka - kamienice i nie tylko [spacer Praskiej Ferajny]
+  start: '2026-12-05'
+  end: '2026-12-05'
+  all_day: true
+  location: Praga-Północ, Warszawa
+  url: https://waw4free.pl/wydarzenie-162768-targowej-cieple-bramy-schody-i-podworka-kamienice-i-nie-tylko-spacer-praskiej-ferajny
+  description: null
+  categories:
+  - spacer lub rower
+  fetched_at: '2026-12-02T23:00:11.107621+00:00'
 - uid: d6efd1cd3d25502f@waw-calendars
   source: waw4free
   title: The Flag Party - International Connections
@@ -7179,7 +6746,19 @@ events:
   - impreza
   - spotkanie
   - po angielsku
-  fetched_at: '2026-12-02T17:00:09.560066+00:00'
+  fetched_at: '2026-12-02T23:00:11.122594+00:00'
+- uid: 4f106881444f1d1e@waw-calendars
+  source: waw4free
+  title: UNIWERSYTET WARSZAWSKI – KAMPUS GŁÓWNY HISTORIA, LUDZIE, WYDARZENIA
+  start: '2026-12-05'
+  end: '2026-12-05'
+  all_day: true
+  location: Śródmieście, Warszawa
+  url: https://waw4free.pl/wydarzenie-162789-uniwersytet-warszawski-kampus-glowny-historia-ludzie-wydarzenia
+  description: null
+  categories:
+  - spacer lub rower
+  fetched_at: '2026-12-02T23:00:11.087488+00:00'
 - uid: 880c56637a132917@waw-calendars
   source: waw4free
   title: Ursynowski Nordic Walking 2026 | Grupy sobotnie
@@ -7193,7 +6772,7 @@ events:
   - spacer lub rower
   - sport
   - warsztaty
-  fetched_at: '2026-12-02T17:00:09.545943+00:00'
+  fetched_at: '2026-12-02T23:00:11.100060+00:00'
 - uid: 2ccbac8a14123c69@waw-calendars
   source: waw4free
   title: WARSZTATY RODZINNE I GORDONKI
@@ -7208,7 +6787,7 @@ events:
   - koncert
   - sport
   - warsztaty
-  fetched_at: '2026-12-02T17:00:09.527960+00:00'
+  fetched_at: '2026-12-02T23:00:11.077631+00:00'
 - uid: 896fa4a36619470a@waw-calendars
   source: waw4free
   title: Warsztaty tworzenia wianków świątecznych
@@ -7220,7 +6799,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:09.538686+00:00'
+  fetched_at: '2026-12-02T23:00:11.090744+00:00'
 - uid: 68dd52c4ff83ca98@waw-calendars
   source: waw4free
   title: Warsztaty z grą "Budżet Obywatelski" na Białołęce
@@ -7234,7 +6813,7 @@ events:
   - spotkanie
   - warsztaty
   - inne
-  fetched_at: '2026-12-02T17:00:09.551104+00:00'
+  fetched_at: '2026-12-02T23:00:11.108660+00:00'
 - uid: 9c89b4251af045c4@waw-calendars
   source: waw4free
   title: Warsztaty „Moje Finanse” dla młodzieży 14-18 lat
@@ -7247,7 +6826,7 @@ events:
   categories:
   - dla młodzieży
   - warsztaty
-  fetched_at: '2026-12-02T17:00:09.547860+00:00'
+  fetched_at: '2026-12-02T23:00:11.102406+00:00'
 - uid: d373a37b109df428@waw-calendars
   source: waw4free
   title: Wernisaż wystawy plenerowej „Roman Maciejewski. Pierwszy wójt gminy Sulejówek”
@@ -7259,7 +6838,19 @@ events:
   description: null
   categories:
   - wystawa
-  fetched_at: '2026-12-02T17:00:09.550599+00:00'
+  fetched_at: '2026-12-02T23:00:11.107002+00:00'
+- uid: a2b1787d10deca2a@waw-calendars
+  source: waw4free
+  title: Wernisaż wystawy pokonkursowej "Mała rzecz, wielka radość -  papierowa zabawka na choinkę"
+  start: '2026-12-05'
+  end: '2026-12-05'
+  all_day: true
+  location: Śródmieście, Warszawa
+  url: https://waw4free.pl/wydarzenie-162776-wernisaz-wystawy-pokonkursowej-mala-rzecz-wielka-radosc-papierowa-zabawka-na-choinke
+  description: null
+  categories:
+  - wystawa
+  fetched_at: '2026-12-02T23:00:11.111951+00:00'
 - uid: 78e05241c79a53de@waw-calendars
   source: waw4free
   title: Zabawa Mikołajkowa dla dzieci
@@ -7273,7 +6864,7 @@ events:
   - dla dzieci
   - impreza
   - inne
-  fetched_at: '2026-12-02T17:00:09.537297+00:00'
+  fetched_at: '2026-12-02T23:00:11.089329+00:00'
 - uid: 1c1c7c32ad2fc6ca@waw-calendars
   source: waw4free
   title: Zajęcia z tenisa stołowego [godz. 10:00 seniorzy, 13:00 dzieci i młodzież]
@@ -7289,7 +6880,7 @@ events:
   - dla seniorów
   - sport
   - warsztaty
-  fetched_at: '2026-12-02T17:00:09.525898+00:00'
+  fetched_at: '2026-12-02T23:00:11.075932+00:00'
 - uid: a7fc8d75ec963ab3@waw-calendars
   source: waw4free
   title: Zanim nastał streaming. Era kaset wideo
@@ -7301,7 +6892,7 @@ events:
   description: null
   categories:
   - wykład
-  fetched_at: '2026-12-02T17:00:09.554391+00:00'
+  fetched_at: '2026-12-02T23:00:11.113364+00:00'
 - uid: a1685a5598175ad9@waw-calendars
   source: waw4free
   title: Zbiórka krwi - Krwiobus w Północnej!
@@ -7313,7 +6904,7 @@ events:
   description: null
   categories:
   - inne
-  fetched_at: '2026-12-02T17:00:09.528867+00:00'
+  fetched_at: '2026-12-02T23:00:11.079017+00:00'
 - uid: 11b6d03ad6462b22@waw-calendars
   source: waw4free
   title: Zrób sobie prezent! Warsztaty świąteczne
@@ -7328,7 +6919,7 @@ events:
   - dla młodzieży
   - dla seniorów
   - warsztaty
-  fetched_at: '2026-12-02T17:00:09.532753+00:00'
+  fetched_at: '2026-12-02T23:00:11.083095+00:00'
 - uid: f6041051a670a821@waw-calendars
   source: waw4free
   title: Łazienki Królewskie – rezydencja ostatniego króla Polski
@@ -7340,7 +6931,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:09.547384+00:00'
+  fetched_at: '2026-12-02T23:00:11.101930+00:00'
 - uid: df4b930c1b0d8790@waw-calendars
   source: waw4free
   title: Śladem warszawskiej prostytucji
@@ -7352,7 +6943,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:09.556258+00:00'
+  fetched_at: '2026-12-02T23:00:11.116576+00:00'
 - uid: cabf01dd9537b6ce@waw-calendars
   source: waw4free
   title: Świąteczne spotkanie sąsiedzkie na Wierzbnie
@@ -7367,7 +6958,7 @@ events:
   - impreza
   - spotkanie
   - warsztaty
-  fetched_at: '2026-12-02T17:00:09.556805+00:00'
+  fetched_at: '2026-12-02T23:00:11.117291+00:00'
 - uid: 3aecd070ab12dcd7@waw-calendars
   source: waw4free
   title: Świąteczny Kiermasz Bożonarodzeniowy
@@ -7387,7 +6978,7 @@ events:
   - teatr
   - warsztaty
   - inne
-  fetched_at: '2026-12-02T17:00:09.540484+00:00'
+  fetched_at: '2026-12-02T23:00:11.092698+00:00'
 - uid: 5b743bc6b9ac053d@waw-calendars
   source: waw4free
   title: Święta od kuchni. Kulinarne warsztaty dla dzieci [godz. 10:00 i 13:00]
@@ -7400,7 +6991,7 @@ events:
   categories:
   - dla dzieci
   - warsztaty
-  fetched_at: '2026-12-02T17:00:09.528426+00:00'
+  fetched_at: '2026-12-02T23:00:11.078221+00:00'
 - uid: dfb20b771796d189@waw-calendars
   source: waw4free
   title: '#We2BeSTUDIO ep. 60 10xDJ | UNDERBRIDGE ROBI DOBRO | 9 godzinny STREAM CHARYTATYWNY'
@@ -7413,7 +7004,7 @@ events:
   categories:
   - impreza
   - inne
-  fetched_at: '2026-12-02T17:00:10.186843+00:00'
+  fetched_at: '2026-12-02T23:00:11.598625+00:00'
 - uid: 3405e6ba580999f5@waw-calendars
   source: waw4free
   title: 1317 kilometrów o własnych siłach przez Nową Zelandię
@@ -7425,7 +7016,7 @@ events:
   description: null
   categories:
   - slajdowisko
-  fetched_at: '2026-12-02T17:00:10.197270+00:00'
+  fetched_at: '2026-12-02T23:00:11.606332+00:00'
 - uid: 22b33bb743fc0946@waw-calendars
   source: waw4free
   title: Akademia Elfów Świętego Mikołaja. Rodzinna gra miejska w Wawrze
@@ -7438,7 +7029,7 @@ events:
   categories:
   - dla dzieci
   - inne
-  fetched_at: '2026-12-02T17:00:10.189099+00:00'
+  fetched_at: '2026-12-02T23:00:11.600699+00:00'
 - uid: 96cd7503ace10fff@waw-calendars
   source: waw4free
   title: Astronomy on Tap Warsaw Anniversary
@@ -7452,7 +7043,7 @@ events:
   - spotkanie
   - wykład
   - po angielsku
-  fetched_at: '2026-12-02T17:00:10.202761+00:00'
+  fetched_at: '2026-12-02T23:00:11.609409+00:00'
 - uid: 66cd885a0e80c5ac@waw-calendars
   source: waw4free
   title: Bezpłatna mikołajkowa linia tramwajowa MM
@@ -7465,7 +7056,7 @@ events:
   categories:
   - dla dzieci
   - inne
-  fetched_at: '2026-12-02T17:00:10.171337+00:00'
+  fetched_at: '2026-12-02T23:00:11.582168+00:00'
 - uid: 9bde3b338d5460b6@waw-calendars
   source: waw4free
   title: Bezpłatne zajęcia zumby na Wilanowie
@@ -7478,7 +7069,7 @@ events:
   categories:
   - sport
   - warsztaty
-  fetched_at: '2026-12-02T17:00:10.204475+00:00'
+  fetched_at: '2026-12-02T23:00:11.610579+00:00'
 - uid: 161cea48baa6726c@waw-calendars
   source: waw4free
   title: Bezpłatny spacer dla samotnych / samodzielnych mam z Mokotowa - Jeziorko Czerniakowskie
@@ -7490,7 +7081,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:10.176982+00:00'
+  fetched_at: '2026-12-02T23:00:11.588916+00:00'
 - uid: 01b52c809f011cb6@waw-calendars
   source: waw4free
   title: Cabaret Poetry Slam
@@ -7503,7 +7094,7 @@ events:
   categories:
   - inne
   - po angielsku
-  fetched_at: '2026-12-02T17:00:10.201826+00:00'
+  fetched_at: '2026-12-02T23:00:11.608905+00:00'
 - uid: b815df353cdbc1b3@waw-calendars
   source: waw4free
   title: Chyłka // Remigiusz Mróz - konfrontacja prozy z miastem - spacer
@@ -7515,7 +7106,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:10.183882+00:00'
+  fetched_at: '2026-12-02T23:00:11.595301+00:00'
 - uid: 7e317f8c8c9f8183@waw-calendars
   source: waw4free
   title: Coś dobrego rośnie | wege pierogi - warsztaty kulinarne
@@ -7527,7 +7118,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:10.173713+00:00'
+  fetched_at: '2026-12-02T23:00:11.585170+00:00'
 - uid: f38373f296262c1f@waw-calendars
   source: waw4free
   title: DRUGIE PARZENIE, DRUGA SZANSA!
@@ -7540,7 +7131,7 @@ events:
   categories:
   - spotkanie
   - warsztaty
-  fetched_at: '2026-12-02T17:00:10.198192+00:00'
+  fetched_at: '2026-12-02T23:00:11.606821+00:00'
 - uid: b93c78608c767eee@waw-calendars
   source: waw4free
   title: Historanki z Reksiem Łyżwiarzem
@@ -7554,7 +7145,7 @@ events:
   - dla dzieci
   - film
   - warsztaty
-  fetched_at: '2026-12-02T17:00:10.171859+00:00'
+  fetched_at: '2026-12-02T23:00:11.583148+00:00'
 - uid: 72c9b55212cf230c@waw-calendars
   source: waw4free
   title: Jarmark Świąteczny w Centrum Łowicka
@@ -7567,7 +7158,7 @@ events:
   categories:
   - targi, garażówka
   - warsztaty
-  fetched_at: '2026-12-02T17:00:10.185823+00:00'
+  fetched_at: '2026-12-02T23:00:11.597386+00:00'
 - uid: 488a50db024e830d@waw-calendars
   source: waw4free
   title: Kolonia Profesorska
@@ -7579,7 +7170,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:10.174610+00:00'
+  fetched_at: '2026-12-02T23:00:11.586239+00:00'
 - uid: a86933f068441286@waw-calendars
   source: waw4free
   title: Koncert DOMINIQUE HUNZIKER
@@ -7591,7 +7182,7 @@ events:
   description: null
   categories:
   - koncert
-  fetched_at: '2026-12-02T17:00:10.200918+00:00'
+  fetched_at: '2026-12-02T23:00:11.608420+00:00'
 - uid: da551162a543555a@waw-calendars
   source: waw4free
   title: Kraina świętego Mikołaja w Centrum Handlowym Auchan Piaseczno
@@ -7606,7 +7197,7 @@ events:
   - spotkanie
   - warsztaty
   - inne
-  fetched_at: '2026-12-02T17:00:10.181221+00:00'
+  fetched_at: '2026-12-02T23:00:11.592587+00:00'
 - uid: 6d14bdb6374ba0fb@waw-calendars
   source: waw4free
   title: Kryminalne opoieści dawnej Warszawy
@@ -7630,7 +7221,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:10.196373+00:00'
+  fetched_at: '2026-12-02T23:00:11.605349+00:00'
 - uid: e0bbf59d092d3c8e@waw-calendars
   source: waw4free
   title: Legendy Warszawskie. Spacer rodzinny z prezentami dla dzieci
@@ -7643,7 +7234,7 @@ events:
   categories:
   - dla dzieci
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:10.177911+00:00'
+  fetched_at: '2026-12-02T23:00:11.589911+00:00'
 - uid: 7d0f914d2c7a7a09@waw-calendars
   source: waw4free
   title: Mecz Polonia Warszawa – Podbeskidzie Bielsko-Biała
@@ -7655,7 +7246,7 @@ events:
   description: null
   categories:
   - sport
-  fetched_at: '2026-12-02T17:00:10.182890+00:00'
+  fetched_at: '2026-12-02T23:00:11.594377+00:00'
 - uid: bedf07c08b0a1967@waw-calendars
   source: waw4free
   title: Miasteczko Świętego Mikołaja
@@ -7671,7 +7262,7 @@ events:
   - spotkanie
   - warsztaty
   - inne
-  fetched_at: '2026-12-02T17:00:10.192101+00:00'
+  fetched_at: '2026-12-02T23:00:11.601273+00:00'
 - uid: 0ab367ad93bf66fc@waw-calendars
   source: waw4free
   title: Miasteczko Świętego Mikołaja
@@ -7685,7 +7276,7 @@ events:
   - dla dzieci
   - dla młodzieży
   - warsztaty
-  fetched_at: '2026-12-02T17:00:10.187327+00:00'
+  fetched_at: '2026-12-02T23:00:11.599166+00:00'
 - uid: f426f278d2526bae@waw-calendars
   source: waw4free
   title: Miasteczko Świętego Mikołaja | Dom Kultury ŚWIT, Arthouse Kołowa
@@ -7713,7 +7304,7 @@ events:
   - dla dzieci
   - impreza
   - spotkanie
-  fetched_at: '2026-12-02T17:00:10.184369+00:00'
+  fetched_at: '2026-12-02T23:00:11.595947+00:00'
 - uid: 0f87ecbcabfed77e@waw-calendars
   source: waw4free
   title: Mikołajki na Ochocie. Czas na O!Choinkę 2026
@@ -7730,7 +7321,7 @@ events:
   - targi, garażówka
   - warsztaty
   - inne
-  fetched_at: '2026-12-02T17:00:10.155962+00:00'
+  fetched_at: '2026-12-02T23:00:11.569073+00:00'
 - uid: 05bf4fdf691f1576@waw-calendars
   source: waw4free
   title: Mikołajki na Woli – warsztaty robienia strachów i trzy koncerty w Dwóch Kołach
@@ -7744,7 +7335,7 @@ events:
   - impreza
   - koncert
   - warsztaty
-  fetched_at: '2026-12-02T17:00:10.192674+00:00'
+  fetched_at: '2026-12-02T23:00:11.601797+00:00'
 - uid: dc287cbd2acb89a9@waw-calendars
   source: waw4free
   title: Mikołajki u Piłsudskich | świąteczne aktywności dla rodzin
@@ -7757,7 +7348,7 @@ events:
   categories:
   - dla dzieci
   - warsztaty
-  fetched_at: '2026-12-02T17:00:10.183365+00:00'
+  fetched_at: '2026-12-02T23:00:11.594849+00:00'
 - uid: d67370f239fab653@waw-calendars
   source: waw4free
   title: Mikołajki w Hard Rock Cafe
@@ -7770,7 +7361,7 @@ events:
   categories:
   - dla dzieci
   - inne
-  fetched_at: '2026-12-02T17:00:10.194578+00:00'
+  fetched_at: '2026-12-02T23:00:11.603204+00:00'
 - uid: c72bbe31b7b9c160@waw-calendars
   source: waw4free
   title: Mikołajki w Nowym Teatrze
@@ -7788,7 +7379,7 @@ events:
   - targi, garażówka
   - warsztaty
   - inne
-  fetched_at: '2026-12-02T17:00:10.182373+00:00'
+  fetched_at: '2026-12-02T23:00:11.593914+00:00'
 - uid: 42fdb30563847477@waw-calendars
   source: waw4free
   title: Mikołajkowa Wyprzedaż Garażowa  w Fundacji Senior w Koronie
@@ -7800,7 +7391,7 @@ events:
   description: null
   categories:
   - targi, garażówka
-  fetched_at: '2026-12-02T17:00:10.174159+00:00'
+  fetched_at: '2026-12-02T23:00:11.585619+00:00'
 - uid: bcd581bbfb1bb8c4@waw-calendars
   source: waw4free
   title: Mikołajkowe Zawody Pływackie z Hasten
@@ -7813,7 +7404,7 @@ events:
   categories:
   - dla dzieci
   - sport
-  fetched_at: '2026-12-02T17:00:10.193581+00:00'
+  fetched_at: '2026-12-02T23:00:11.602254+00:00'
 - uid: 14a442742629b02c@waw-calendars
   source: waw4free
   title: Mikołajkowe świętowanie w wodzie dla Seniorów
@@ -7826,7 +7417,7 @@ events:
   categories:
   - dla seniorów
   - sport
-  fetched_at: '2026-12-02T17:00:10.180073+00:00'
+  fetched_at: '2026-12-02T23:00:11.591603+00:00'
 - uid: b693515e119741f2@waw-calendars
   source: waw4free
   title: Mikołajkowe „Klocki i Figurki” na Ursynowie
@@ -7840,7 +7431,7 @@ events:
   - dla dzieci
   - warsztaty
   - inne
-  fetched_at: '2026-12-02T17:00:10.175106+00:00'
+  fetched_at: '2026-12-02T23:00:11.586815+00:00'
 - uid: 10b13560149169dc@waw-calendars
   source: waw4free
   title: Niedzielne Poranki - kino dla najmłodszych - „Vincent. Legenda oceanu”
@@ -7853,7 +7444,7 @@ events:
   categories:
   - dla dzieci
   - film
-  fetched_at: '2026-12-02T17:00:10.170380+00:00'
+  fetched_at: '2026-12-02T23:00:11.581061+00:00'
 - uid: 2597fec9b7265f44@waw-calendars
   source: waw4free
   title: Niedzielne Spotkanie Sparingowe
@@ -7867,7 +7458,7 @@ events:
   - sport
   - warsztaty
   - inne
-  fetched_at: '2026-12-02T17:00:10.169058+00:00'
+  fetched_at: '2026-12-02T23:00:11.580118+00:00'
 - uid: c0e738b83abd2b24@waw-calendars
   source: waw4free
   title: 'Nowa książka dla Dzieci: Wyobraź sobie książkę Małgorzata Swędrowska, Dominika Czerniak-Chojnacka'
@@ -7881,7 +7472,7 @@ events:
   - dla dzieci
   - spotkanie
   - warsztaty
-  fetched_at: '2026-12-02T17:00:10.181758+00:00'
+  fetched_at: '2026-12-02T23:00:11.593083+00:00'
 - uid: 424fbdf07eec7b37@waw-calendars
   source: waw4free
   title: OM Chanting - joga dźwięku nad Jeziorkiem Czerniakowskim
@@ -7893,7 +7484,7 @@ events:
   description: null
   categories:
   - inne
-  fetched_at: '2026-12-02T17:00:10.176537+00:00'
+  fetched_at: '2026-12-02T23:00:11.588237+00:00'
 - uid: 9706aaeee6b376cc@waw-calendars
   source: waw4free
   title: Piaseczyńskie Targi Modeli Samochodowych w skali
@@ -7905,7 +7496,7 @@ events:
   description: null
   categories:
   - targi, garażówka
-  fetched_at: '2026-12-02T17:00:10.168549+00:00'
+  fetched_at: '2026-12-02T23:00:11.579591+00:00'
 - uid: 520165b722c7ed24@waw-calendars
   source: waw4free
   title: Piernikowa misja Mikołaja. Warsztaty edukacyjne
@@ -7917,7 +7508,19 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:10.175561+00:00'
+  fetched_at: '2026-12-02T23:00:11.587272+00:00'
+- uid: 0647eb907869099a@waw-calendars
+  source: waw4free
+  title: 'Pl. Unii Lubelskiej z innej strony: wnętrze kościoła luterańskiego, koszary, straż [spacer Praskiej Ferajny]'
+  start: '2026-12-06'
+  end: '2026-12-06'
+  all_day: true
+  location: Mokotów, Warszawa
+  url: https://waw4free.pl/wydarzenie-162770-pl-unii-lubelskiej-z-innej-strony-wnetrze-kosciola-luteranskiego-koszary-straz-spacer-praskiej-ferajny
+  description: null
+  categories:
+  - spacer lub rower
+  fetched_at: '2026-12-02T23:00:11.582631+00:00'
 - uid: f1a917177030992b@waw-calendars
   source: waw4free
   title: RODZINNA NIEDZIELA | SPOTKANIE ZE ŚWIĘTYM MIKOŁAJEM, Zumba i warsztaty
@@ -7933,7 +7536,7 @@ events:
   - spotkanie
   - warsztaty
   - inne
-  fetched_at: '2026-12-02T17:00:10.179428+00:00'
+  fetched_at: '2026-12-02T23:00:11.591116+00:00'
 - uid: 3f1612e3b1a7fc51@waw-calendars
   source: waw4free
   title: RODZINNE WARSZTATY ARCHITEKTONICZNE pt. „Świąteczne miasteczko”
@@ -7946,7 +7549,7 @@ events:
   categories:
   - dla dzieci
   - warsztaty
-  fetched_at: '2026-12-02T17:00:10.185337+00:00'
+  fetched_at: '2026-12-02T23:00:11.596910+00:00'
 - uid: a3254254efcde220@waw-calendars
   source: waw4free
   title: Rodzinne warsztaty świąteczne
@@ -7962,7 +7565,7 @@ events:
   - impreza
   - warsztaty
   - inne
-  fetched_at: '2026-12-02T17:00:10.186363+00:00'
+  fetched_at: '2026-12-02T23:00:11.598134+00:00'
 - uid: 701cd65cdf00d81f@waw-calendars
   source: waw4free
   title: Spacer po absurdach PRL-u
@@ -7974,7 +7577,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:10.188247+00:00'
+  fetched_at: '2026-12-02T23:00:11.600076+00:00'
 - uid: 16a07321315192c4@waw-calendars
   source: waw4free
   title: Spektakl "Gość Oczekiwany" w Teatrze Oratorium
@@ -7986,7 +7589,7 @@ events:
   description: null
   categories:
   - teatr
-  fetched_at: '2026-12-02T17:00:10.203588+00:00'
+  fetched_at: '2026-12-02T23:00:11.610084+00:00'
 - uid: 6ea2793b47a05992@waw-calendars
   source: waw4free
   title: Spotkanie Wigilijne | Warszawska Akademia Seniora
@@ -8000,7 +7603,7 @@ events:
   - dla seniorów
   - impreza
   - spotkanie
-  fetched_at: '2026-12-02T17:00:10.200036+00:00'
+  fetched_at: '2026-12-02T23:00:11.607961+00:00'
 - uid: 8dd31233c3a5de35@waw-calendars
   source: waw4free
   title: 'Spotkanie z zespołem: Dariusz Radziwiłł, syn Witolda, Święto pieśni'
@@ -8013,7 +7616,7 @@ events:
   categories:
   - spotkanie
   - teatr
-  fetched_at: '2026-12-02T17:00:10.205402+00:00'
+  fetched_at: '2026-12-02T23:00:11.611054+00:00'
 - uid: ad0e5d5774c7dd2b@waw-calendars
   source: waw4free
   title: SUP MIkołajki spływ i ognisko
@@ -8026,7 +7629,7 @@ events:
   categories:
   - sport
   - inne
-  fetched_at: '2026-12-02T17:00:10.172806+00:00'
+  fetched_at: '2026-12-02T23:00:11.584218+00:00'
 - uid: 8e244c83c1eca3c3@waw-calendars
   source: waw4free
   title: Szkółka Morsowa Dzielnicy Wisła 2026
@@ -8039,7 +7642,7 @@ events:
   categories:
   - sport
   - warsztaty
-  fetched_at: '2026-12-02T17:00:10.173267+00:00'
+  fetched_at: '2026-12-02T23:00:11.584707+00:00'
 - uid: 5619a06084ade2e7@waw-calendars
   source: waw4free
   title: Trening Biegowy z 12tri.pl
@@ -8051,7 +7654,7 @@ events:
   description: null
   categories:
   - sport
-  fetched_at: '2026-12-02T17:00:10.169895+00:00'
+  fetched_at: '2026-12-02T23:00:11.580580+00:00'
 - uid: 88684dadb761e81d@waw-calendars
   source: waw4free
   title: Ursynowski Nordic Walking 2026 | Grupy niedzielne
@@ -8065,7 +7668,7 @@ events:
   - spacer lub rower
   - sport
   - warsztaty
-  fetched_at: '2026-12-02T17:00:10.176060+00:00'
+  fetched_at: '2026-12-02T23:00:11.587790+00:00'
 - uid: 101a417e17645f1b@waw-calendars
   source: waw4free
   title: Warszawska Piernikowa Kraina
@@ -8078,7 +7681,7 @@ events:
   categories:
   - dla dzieci
   - warsztaty
-  fetched_at: '2026-12-02T17:00:10.195501+00:00'
+  fetched_at: '2026-12-02T23:00:11.604262+00:00'
 - uid: bc9833caca61185b@waw-calendars
   source: waw4free
   title: Warsztaty rzeźbiarskie dla dzieci w spektrum autyzmu w wieku 7-12
@@ -8091,7 +7694,7 @@ events:
   categories:
   - dla dzieci
   - warsztaty
-  fetched_at: '2026-12-02T17:00:10.184858+00:00'
+  fetched_at: '2026-12-02T23:00:11.596432+00:00'
 - uid: d41640c13f02e11d@waw-calendars
   source: waw4free
   title: Wiedźmin
@@ -8103,7 +7706,7 @@ events:
   description: null
   categories:
   - film
-  fetched_at: '2026-12-02T17:00:10.199054+00:00'
+  fetched_at: '2026-12-02T23:00:11.607428+00:00'
 - uid: eb8b76f9b927469c@waw-calendars
   source: waw4free
   title: Zaginione pałace, wielkie fortuny i tajny wywiad. Spacer w okolicach Ogrodu Saskiego.
@@ -8115,7 +7718,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:10.177431+00:00'
+  fetched_at: '2026-12-02T23:00:11.589424+00:00'
 - uid: 52ab414472d9c702@waw-calendars
   source: waw4free
   title: Zimowy Spacer Literacki po Łazienkach
@@ -8127,7 +7730,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:10.180629+00:00'
+  fetched_at: '2026-12-02T23:00:11.592061+00:00'
 - uid: 728cd17fa6e5aa18@waw-calendars
   source: waw4free
   title: ZOSTAJE W OBIEGU | POP-UP MODY CYRKULARNEJ
@@ -8140,7 +7743,7 @@ events:
   categories:
   - targi, garażówka
   - wykład
-  fetched_at: '2026-12-02T17:00:10.172319+00:00'
+  fetched_at: '2026-12-02T23:00:11.583630+00:00'
 - uid: fd0b60f631973b2c@waw-calendars
   source: waw4free
   title: Świąteczna gorączka - spektakl dla dzieci [godz. 10:00 i 12:00]
@@ -8153,7 +7756,7 @@ events:
   categories:
   - dla dzieci
   - teatr
-  fetched_at: '2026-12-02T17:00:10.170871+00:00'
+  fetched_at: '2026-12-02T23:00:11.581668+00:00'
 - uid: 45e3f02e7d71a818@waw-calendars
   source: waw4free
   title: Świąteczny kiermasz ceramiki
@@ -8165,7 +7768,7 @@ events:
   description: null
   categories:
   - targi, garażówka
-  fetched_at: '2026-12-02T17:00:10.178517+00:00'
+  fetched_at: '2026-12-02T23:00:11.590352+00:00'
 - uid: ebc355c129918bcb@waw-calendars
   source: waw4free
   title: '„Jerzy Skolimowski – reżyser, malarz” wystawa obrazów Jerzego Skolimowskiego kurator: Marcin
@@ -8190,7 +7793,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:10.187805+00:00'
+  fetched_at: '2026-12-02T23:00:11.599618+00:00'
 - uid: 32a225f2ae4a259d@waw-calendars
   source: waw4free
   title: Bezpiecznie w ciele – joga somatyczna
@@ -8203,7 +7806,7 @@ events:
   categories:
   - sport
   - warsztaty
-  fetched_at: '2026-12-02T17:00:11.678797+00:00'
+  fetched_at: '2026-12-02T23:00:12.293570+00:00'
 - uid: 64b7575e21ef469f@waw-calendars
   source: waw4free
   title: Bezpłatna Zumba w Jabłonnie
@@ -8216,7 +7819,7 @@ events:
   categories:
   - sport
   - warsztaty
-  fetched_at: '2026-12-02T17:00:11.684611+00:00'
+  fetched_at: '2026-12-02T23:00:12.300139+00:00'
 - uid: 518b147335ecf30c@waw-calendars
   source: waw4free
   title: Bezpłatne aikido dla dorosłych
@@ -8229,7 +7832,7 @@ events:
   categories:
   - sport
   - warsztaty
-  fetched_at: '2026-12-02T17:00:11.687606+00:00'
+  fetched_at: '2026-12-02T23:00:12.307143+00:00'
 - uid: 9d6015bced1572be@waw-calendars
   source: waw4free
   title: Bezpłatny cross training w Jabłonnie
@@ -8242,7 +7845,7 @@ events:
   categories:
   - sport
   - warsztaty
-  fetched_at: '2026-12-02T17:00:11.687115+00:00'
+  fetched_at: '2026-12-02T23:00:12.305519+00:00'
 - uid: cafc7c67a6462318@waw-calendars
   source: waw4free
   title: BEZPŁATNY KLUB DYSKUSYJNY W JĘZYKU ANGIELSKIM // Discussion Club - We think in English and talk!
@@ -8256,7 +7859,7 @@ events:
   - spotkanie
   - warsztaty
   - inne
-  fetched_at: '2026-12-02T17:00:11.682273+00:00'
+  fetched_at: '2026-12-02T23:00:12.296247+00:00'
 - uid: 4823983ac5d15810@waw-calendars
   source: waw4free
   title: Dance Monday w FOOD TOWN x Salsa Libre
@@ -8270,7 +7873,7 @@ events:
   - impreza
   - warsztaty
   - po angielsku
-  fetched_at: '2026-12-02T17:00:11.688114+00:00'
+  fetched_at: '2026-12-02T23:00:12.307992+00:00'
 - uid: 736c15449a8746df@waw-calendars
   source: waw4free
   title: FITNESS dla osób 60+ [godz. 10:00 i 11:00]
@@ -8283,7 +7886,7 @@ events:
   categories:
   - dla seniorów
   - sport
-  fetched_at: '2026-12-02T17:00:11.677377+00:00'
+  fetched_at: '2026-12-02T23:00:12.291762+00:00'
 - uid: 998e022c98a2fd20@waw-calendars
   source: waw4free
   title: Joga w OSiR Polna
@@ -8296,7 +7899,7 @@ events:
   categories:
   - dla seniorów
   - sport
-  fetched_at: '2026-12-02T17:00:11.676569+00:00'
+  fetched_at: '2026-12-02T23:00:12.291081+00:00'
 - uid: e531d05c7ffad695@waw-calendars
   source: waw4free
   title: Kino Polskie - „Znaki Pana Śliwki”
@@ -8309,7 +7912,7 @@ events:
   categories:
   - film
   - spotkanie
-  fetched_at: '2026-12-02T17:00:11.685085+00:00'
+  fetched_at: '2026-12-02T23:00:12.301247+00:00'
 - uid: d5b7208e7edca36b@waw-calendars
   source: waw4free
   title: Kino znów na Ursynowie - „Róża”, reż. Marcus Schleinzer (Niemcy, 2026)
@@ -8321,7 +7924,19 @@ events:
   description: null
   categories:
   - film
-  fetched_at: '2026-12-02T17:00:11.684149+00:00'
+  fetched_at: '2026-12-02T23:00:12.299081+00:00'
+- uid: 3190f60b30e02dd0@waw-calendars
+  source: waw4free
+  title: Klub Nitkomaniaków w Warszawie. Spotkanie X w roku 2026
+  start: '2026-12-07'
+  end: '2026-12-07'
+  all_day: true
+  location: Mokotów, Warszawa
+  url: https://waw4free.pl/wydarzenie-162790-klub-nitkomaniakow-w-warszawie-spotkanie-x-w-roku-2026
+  description: null
+  categories:
+  - warsztaty
+  fetched_at: '2026-12-02T23:00:12.297711+00:00'
 - uid: 8a3dac62774094bf@waw-calendars
   source: waw4free
   title: Mazowiecki Senior z MOC-ą – „My z innej bajki?”
@@ -8334,7 +7949,7 @@ events:
   categories:
   - dla seniorów
   - warsztaty
-  fetched_at: '2026-12-02T17:00:11.678318+00:00'
+  fetched_at: '2026-12-02T23:00:12.293037+00:00'
 - uid: b2f2e808106d86bf@waw-calendars
   source: waw4free
   title: Mazowiecki Senior z MOC-ą – „Nie dam sobie wejść na głowę!”
@@ -8347,7 +7962,7 @@ events:
   categories:
   - dla seniorów
   - warsztaty
-  fetched_at: '2026-12-02T17:00:11.679255+00:00'
+  fetched_at: '2026-12-02T23:00:12.294203+00:00'
 - uid: da1c9f1bc7d14baa@waw-calendars
   source: waw4free
   title: 'Meet & Speak Monday: English'
@@ -8362,7 +7977,7 @@ events:
   - spotkanie
   - inne
   - po angielsku
-  fetched_at: '2026-12-02T17:00:11.685606+00:00'
+  fetched_at: '2026-12-02T23:00:12.301880+00:00'
 - uid: 72576eee2bccaa77@waw-calendars
   source: waw4free
   title: 'Nowa ksiażka: Nokturn śródziemnomorski Marek Zagańczyk'
@@ -8374,7 +7989,7 @@ events:
   description: null
   categories:
   - spotkanie
-  fetched_at: '2026-12-02T17:00:11.686478+00:00'
+  fetched_at: '2026-12-02T23:00:12.303993+00:00'
 - uid: ff2a793d8dd3ef8e@waw-calendars
   source: waw4free
   title: OM Chanting
@@ -8386,7 +8001,7 @@ events:
   description: null
   categories:
   - inne
-  fetched_at: '2026-12-02T17:00:11.683698+00:00'
+  fetched_at: '2026-12-02T23:00:12.298152+00:00'
 - uid: 925c74cac88ffdeb@waw-calendars
   source: waw4free
   title: Otwarta bezpłatna pracownia krawiecka - Taka Szpilka!
@@ -8398,7 +8013,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:11.677856+00:00'
+  fetched_at: '2026-12-02T23:00:12.292284+00:00'
 - uid: d8ede7327ad0ea79@waw-calendars
   source: waw4free
   title: Poniedziałkowe granie z WGP
@@ -8411,7 +8026,7 @@ events:
   categories:
   - spotkanie
   - inne
-  fetched_at: '2026-12-02T17:00:11.680188+00:00'
+  fetched_at: '2026-12-02T23:00:12.295171+00:00'
 - uid: 6ce9b2242de3aec1@waw-calendars
   source: waw4free
   title: Relaks z medytacją - kurs medytacji
@@ -8423,7 +8038,7 @@ events:
   description: null
   categories:
   - inne
-  fetched_at: '2026-12-02T17:00:11.683261+00:00'
+  fetched_at: '2026-12-02T23:00:12.297262+00:00'
 - uid: b08a643004fba1fc@waw-calendars
   source: waw4free
   title: Spotkanie dla rodziców z dziećmi
@@ -8436,7 +8051,7 @@ events:
   categories:
   - dla dzieci
   - warsztaty
-  fetched_at: '2026-12-02T17:00:11.679716+00:00'
+  fetched_at: '2026-12-02T23:00:12.294694+00:00'
 - uid: c5180ee262526347@waw-calendars
   source: waw4free
   title: Wieczór z poezją Jacka Tomaszewskiego - Włócznia Wysokich Traw
@@ -8449,7 +8064,7 @@ events:
   categories:
   - spotkanie
   - inne
-  fetched_at: '2026-12-02T17:00:11.682828+00:00'
+  fetched_at: '2026-12-02T23:00:12.296819+00:00'
 - uid: e6a38ffb69bafff3@waw-calendars
   source: waw4free
   title: „Fogg-Record. Antologia” – koncert i premiera płyty
@@ -8461,7 +8076,7 @@ events:
   description: null
   categories:
   - koncert
-  fetched_at: '2026-12-02T17:00:11.686044+00:00'
+  fetched_at: '2026-12-02T23:00:12.302399+00:00'
 - uid: 3628560d2e23354a@waw-calendars
   source: waw4free
   title: '„O schizofrenii bez strachu": spotkanie autorskie z Katarzyną Parzuchowską-Tercz'
@@ -8474,7 +8089,7 @@ events:
   categories:
   - spotkanie
   - inne
-  fetched_at: '2026-12-02T17:00:11.681141+00:00'
+  fetched_at: '2026-12-02T23:00:12.295641+00:00'
 - uid: d5b3f9080353fd55@waw-calendars
   source: waw4free
   title: 100 lat warszawskim neonom!
@@ -8487,7 +8102,7 @@ events:
   categories:
   - spotkanie
   - wykład
-  fetched_at: '2026-12-02T17:00:11.914564+00:00'
+  fetched_at: '2026-12-02T23:00:12.490706+00:00'
 - uid: 99eb64d8d470ad58@waw-calendars
   source: waw4free
   title: Alpejski front. Spotkanie autorskie z Jackiem Płonczyńskim
@@ -8499,7 +8114,7 @@ events:
   description: null
   categories:
   - spotkanie
-  fetched_at: '2026-12-02T17:00:11.915950+00:00'
+  fetched_at: '2026-12-02T23:00:12.492544+00:00'
 - uid: 8ec2edc4046a908e@waw-calendars
   source: waw4free
   title: COMEDY TUESDAY @ AMONDO
@@ -8512,7 +8127,7 @@ events:
   categories:
   - stand-up, kabaret, impro
   - po angielsku
-  fetched_at: '2026-12-02T17:00:11.919440+00:00'
+  fetched_at: '2026-12-02T23:00:12.495860+00:00'
 - uid: 7c6dfae26bac4226@waw-calendars
   source: waw4free
   title: Handpanowe wtorki w Restauracji Bliski Wschód!
@@ -8524,7 +8139,7 @@ events:
   description: null
   categories:
   - koncert
-  fetched_at: '2026-12-02T17:00:11.913754+00:00'
+  fetched_at: '2026-12-02T23:00:12.490210+00:00'
 - uid: 753c4ce727dca088@waw-calendars
   source: waw4free
   title: 'Identity Beyond Labels: An Interactive Workshop'
@@ -8538,7 +8153,7 @@ events:
   - warsztaty
   - wykład
   - po angielsku
-  fetched_at: '2026-12-02T17:00:11.905018+00:00'
+  fetched_at: '2026-12-02T23:00:12.481670+00:00'
 - uid: ef01239d27471bd4@waw-calendars
   source: waw4free
   title: II Ogólnopolski Festiwal Mitologiczny. DZIEŃ SZKOLNY w BUW-ie
@@ -8554,7 +8169,7 @@ events:
   - warsztaty
   - wykład
   - wystawa
-  fetched_at: '2026-12-02T17:00:11.908338+00:00'
+  fetched_at: '2026-12-02T23:00:12.484981+00:00'
 - uid: 3cb348476666a326@waw-calendars
   source: waw4free
   title: Jak nie pokłócić się przy świątecznym stole? – warsztaty empatycznej komunikacji
@@ -8566,7 +8181,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:11.911711+00:00'
+  fetched_at: '2026-12-02T23:00:12.488358+00:00'
 - uid: f0b747b51568bcfb@waw-calendars
   source: waw4free
   title: Koncert z okazji 45. rocznicy wprowadzenia stanu wojennego w Polsce
@@ -8578,7 +8193,7 @@ events:
   description: null
   categories:
   - koncert
-  fetched_at: '2026-12-02T17:00:11.916831+00:00'
+  fetched_at: '2026-12-02T23:00:12.493499+00:00'
 - uid: 24f2129c9f5e5216@waw-calendars
   source: waw4free
   title: KOWAL WŁASNEGO LOSU – Akademia Rocka
@@ -8593,7 +8208,7 @@ events:
   - spotkanie
   - warsztaty
   - wykład
-  fetched_at: '2026-12-02T17:00:11.911276+00:00'
+  fetched_at: '2026-12-02T23:00:12.487915+00:00'
 - uid: d757d3c5bb0a7566@waw-calendars
   source: waw4free
   title: Księga (nie)pamięci | live act - Kuba Kwiatkowski
@@ -8605,7 +8220,7 @@ events:
   description: null
   categories:
   - koncert
-  fetched_at: '2026-12-02T17:00:11.918260+00:00'
+  fetched_at: '2026-12-02T23:00:12.494917+00:00'
 - uid: 0ae163adc61ae522@waw-calendars
   source: waw4free
   title: Mazowiecki Senior z MOC-ą – „Prawa seniora, bezpieczeństwo i usługi publiczne”
@@ -8618,7 +8233,7 @@ events:
   categories:
   - dla seniorów
   - warsztaty
-  fetched_at: '2026-12-02T17:00:11.908838+00:00'
+  fetched_at: '2026-12-02T23:00:12.485454+00:00'
 - uid: dc76c8e813154d05@waw-calendars
   source: waw4free
   title: Otwarte rozśpiewanie z Chórem Nowego Teatru
@@ -8631,7 +8246,7 @@ events:
   categories:
   - spotkanie
   - warsztaty
-  fetched_at: '2026-12-02T17:00:11.910258+00:00'
+  fetched_at: '2026-12-02T23:00:12.486889+00:00'
 - uid: 6bb9304c1c0e4a55@waw-calendars
   source: waw4free
   title: PANEL DYSKUSYJNY | Menzel i Matejko – mistrzowie zbiorowych wyobraźni
@@ -8643,7 +8258,7 @@ events:
   description: null
   categories:
   - wykład
-  fetched_at: '2026-12-02T17:00:11.915028+00:00'
+  fetched_at: '2026-12-02T23:00:12.491293+00:00'
 - uid: aa540c26cfab2c05@waw-calendars
   source: waw4free
   title: Pokaz dzieł Olgi Boznańskiej  w MNW
@@ -8655,7 +8270,7 @@ events:
   description: null
   categories:
   - wystawa
-  fetched_at: '2026-12-02T17:00:11.907005+00:00'
+  fetched_at: '2026-12-02T23:00:12.483957+00:00'
 - uid: bff082777cebe6fa@waw-calendars
   source: waw4free
   title: Pokaz filmu "Światło między oceanami"
@@ -8667,7 +8282,7 @@ events:
   description: null
   categories:
   - film
-  fetched_at: '2026-12-02T17:00:11.912151+00:00'
+  fetched_at: '2026-12-02T23:00:12.488807+00:00'
 - uid: 666ec5d5fa477d9f@waw-calendars
   source: waw4free
   title: Public Speaking practice at Poland’s First Toastmasters
@@ -8681,7 +8296,7 @@ events:
   - spotkanie
   - warsztaty
   - po angielsku
-  fetched_at: '2026-12-02T17:00:11.913294+00:00'
+  fetched_at: '2026-12-02T23:00:12.489778+00:00'
 - uid: 3982a7a8434f73de@waw-calendars
   source: waw4free
   title: Rodzinne zajęcia koszykarskie
@@ -8696,7 +8311,7 @@ events:
   - dla młodzieży
   - sport
   - warsztaty
-  fetched_at: '2026-12-02T17:00:11.917828+00:00'
+  fetched_at: '2026-12-02T23:00:12.494475+00:00'
 - uid: 5e9a2777773bb695@waw-calendars
   source: waw4free
   title: Skarby Muzeum Narodowego w Warszawie cz. 2
@@ -8709,7 +8324,7 @@ events:
   categories:
   - spacer lub rower
   - wystawa
-  fetched_at: '2026-12-02T17:00:11.910760+00:00'
+  fetched_at: '2026-12-02T23:00:12.487376+00:00'
 - uid: 4fdc1674e6d9415c@waw-calendars
   source: waw4free
   title: Spotlight Tuesday / ONI
@@ -8722,7 +8337,7 @@ events:
   categories:
   - koncert
   - po angielsku
-  fetched_at: '2026-12-02T17:00:11.918910+00:00'
+  fetched_at: '2026-12-02T23:00:12.495380+00:00'
 - uid: 01b0925897e8ae4e@waw-calendars
   source: waw4free
   title: 'Sztuka Dobrostanu: Wytchnienie'
@@ -8734,7 +8349,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:11.916377+00:00'
+  fetched_at: '2026-12-02T23:00:12.493025+00:00'
 - uid: 763e02462e66250e@waw-calendars
   source: waw4free
   title: Trening Pamięci dla Seniorów
@@ -8747,7 +8362,7 @@ events:
   categories:
   - dla seniorów
   - warsztaty
-  fetched_at: '2026-12-02T17:00:11.909802+00:00'
+  fetched_at: '2026-12-02T23:00:12.486405+00:00'
 - uid: 848f07607cf06299@waw-calendars
   source: waw4free
   title: Warsztaty szydełkowania - wełniane skarpetki
@@ -8759,7 +8374,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:11.907742+00:00'
+  fetched_at: '2026-12-02T23:00:12.484402+00:00'
 - uid: da2e47cd89867f56@waw-calendars
   source: waw4free
   title: Wtorki z jogą na PGE Narodowym
@@ -8772,7 +8387,7 @@ events:
   categories:
   - sport
   - warsztaty
-  fetched_at: '2026-12-02T17:00:11.915504+00:00'
+  fetched_at: '2026-12-02T23:00:12.491789+00:00'
 - uid: dee17ba3bd988a6a@waw-calendars
   source: waw4free
   title: Zdrowy Kręgosłup w Parku Kultury w Powsinie
@@ -8785,7 +8400,7 @@ events:
   categories:
   - sport
   - warsztaty
-  fetched_at: '2026-12-02T17:00:11.909307+00:00'
+  fetched_at: '2026-12-02T23:00:12.485931+00:00'
 - uid: d986f76abf0cc124@waw-calendars
   source: waw4free
   title: „Janion Białoszewskiego” 100-lecie urodzin Marii Janion
@@ -8797,7 +8412,7 @@ events:
   description: null
   categories:
   - teatr
-  fetched_at: '2026-12-02T17:00:11.917268+00:00'
+  fetched_at: '2026-12-02T23:00:12.493943+00:00'
 - uid: fbcdb43fc086e79c@waw-calendars
   source: waw4free
   title: „Rafting na rzece Rio Grande – Colorado” - Marek Mazur
@@ -8810,7 +8425,7 @@ events:
   categories:
   - slajdowisko
   - spotkanie
-  fetched_at: '2026-12-02T17:00:11.912781+00:00'
+  fetched_at: '2026-12-02T23:00:12.489267+00:00'
 - uid: 2e47b51fbd97d972@waw-calendars
   source: waw4free
   title: '"Nieprzetartym szlakiem" - wykład o Antoninie Leśniewskiej poprowadzi Kamila Utrata'
@@ -8822,7 +8437,7 @@ events:
   description: null
   categories:
   - wykład
-  fetched_at: '2026-12-02T17:00:13.142355+00:00'
+  fetched_at: '2026-12-02T23:00:13.313618+00:00'
 - uid: c2b8c07bec120954@waw-calendars
   source: waw4free
   title: '"Rekonstrukcja. Połowa twarzy tonie w mroku" Agnieszka Drotkiewicz i Michał Nogaś'
@@ -8834,7 +8449,7 @@ events:
   description: null
   categories:
   - spotkanie
-  fetched_at: '2026-12-02T17:00:13.153779+00:00'
+  fetched_at: '2026-12-02T23:00:13.322244+00:00'
 - uid: 47cf06d9d05c3746@waw-calendars
   source: waw4free
   title: Cztery strony ciepła - poznaj tajemnice warszawskiego ciepłownictwa
@@ -8846,7 +8461,7 @@ events:
   description: null
   categories:
   - wykład
-  fetched_at: '2026-12-02T17:00:13.141915+00:00'
+  fetched_at: '2026-12-02T23:00:13.313170+00:00'
 - uid: 6ee89f051c4a9ad6@waw-calendars
   source: waw4free
   title: Czytanie książek fotograficznych
@@ -8858,7 +8473,7 @@ events:
   description: null
   categories:
   - spotkanie
-  fetched_at: '2026-12-02T17:00:13.144244+00:00'
+  fetched_at: '2026-12-02T23:00:13.315521+00:00'
 - uid: 7d86c0e178c32df7@waw-calendars
   source: waw4free
   title: 'GORĄCY TYTUŁ: "Rekonstrukcja. Połowa twarzy tonie w mroku" Agnieszka Drotkiewicz i Michał Nogaś'
@@ -8870,7 +8485,7 @@ events:
   description: null
   categories:
   - spotkanie
-  fetched_at: '2026-12-02T17:00:13.155145+00:00'
+  fetched_at: '2026-12-02T23:00:13.323613+00:00'
 - uid: 94260707e5ef5a74@waw-calendars
   source: waw4free
   title: Jan Tarasin. W 100-lecie urodzin
@@ -8894,7 +8509,7 @@ events:
   description: null
   categories:
   - film
-  fetched_at: '2026-12-02T17:00:13.151345+00:00'
+  fetched_at: '2026-12-02T23:00:13.320066+00:00'
 - uid: 7aa1aa8c906864a3@waw-calendars
   source: waw4free
   title: Koncert "Bajkowe Święta" Orkiestry Reprezentacyjnej SGGW
@@ -8906,7 +8521,7 @@ events:
   description: null
   categories:
   - koncert
-  fetched_at: '2026-12-02T17:00:13.152906+00:00'
+  fetched_at: '2026-12-02T23:00:13.321379+00:00'
 - uid: 5dd70a951eb08c3c@waw-calendars
   source: waw4free
   title: 'Koło Gospodyń i Gospodarzy Miejskich: Słomiane ozdoby świąteczne – warsztaty plecionkarskie'
@@ -8918,7 +8533,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:13.146040+00:00'
+  fetched_at: '2026-12-02T23:00:13.317302+00:00'
 - uid: 807bba8218a811ba@waw-calendars
   source: waw4free
   title: Madera – wyspa wiecznej wiosny
@@ -8930,7 +8545,7 @@ events:
   description: null
   categories:
   - slajdowisko
-  fetched_at: '2026-12-02T17:00:13.146482+00:00'
+  fetched_at: '2026-12-02T23:00:13.317767+00:00'
 - uid: dd73f70b57719e34@waw-calendars
   source: waw4free
   title: Oscarowe Środy - „Smashing Machine”
@@ -8942,7 +8557,7 @@ events:
   description: null
   categories:
   - film
-  fetched_at: '2026-12-02T17:00:13.152007+00:00'
+  fetched_at: '2026-12-02T23:00:13.320505+00:00'
 - uid: 45222cac1e06fb3c@waw-calendars
   source: waw4free
   title: Pałac Brühla. Salon rokokowej Warszawy
@@ -8955,7 +8570,7 @@ events:
   categories:
   - spotkanie
   - wykład
-  fetched_at: '2026-12-02T17:00:13.145164+00:00'
+  fetched_at: '2026-12-02T23:00:13.316434+00:00'
 - uid: 355252dfd4ac1b8d@waw-calendars
   source: waw4free
   title: Podróże z antropologią. Meksyk
@@ -8968,7 +8583,7 @@ events:
   categories:
   - spotkanie
   - wykład
-  fetched_at: '2026-12-02T17:00:13.150831+00:00'
+  fetched_at: '2026-12-02T23:00:13.319624+00:00'
 - uid: 06fd9d3149b8ef82@waw-calendars
   source: waw4free
   title: Pokój Izabeli
@@ -8982,7 +8597,7 @@ events:
   - film
   - teatr
   - wykład
-  fetched_at: '2026-12-02T17:00:13.154707+00:00'
+  fetched_at: '2026-12-02T23:00:13.323174+00:00'
 - uid: 6774e042d723d7f1@waw-calendars
   source: waw4free
   title: 'POLSKA PREMIERA: Materia ciał Judith Butler'
@@ -8994,7 +8609,7 @@ events:
   description: null
   categories:
   - spotkanie
-  fetched_at: '2026-12-02T17:00:13.153330+00:00'
+  fetched_at: '2026-12-02T23:00:13.321819+00:00'
 - uid: c8622c69cc845863@waw-calendars
   source: waw4free
   title: Premiera spektaklu "Sprawa spadkowa"
@@ -9006,7 +8621,7 @@ events:
   description: null
   categories:
   - teatr
-  fetched_at: '2026-12-02T17:00:13.152459+00:00'
+  fetched_at: '2026-12-02T23:00:13.320942+00:00'
 - uid: 4cc70261aa0d4a86@waw-calendars
   source: waw4free
   title: Seminarium Literackie w Muzeum Azji i Pacyfiku | Simin Daneszwa
@@ -9019,7 +8634,19 @@ events:
   categories:
   - spotkanie
   - wykład
-  fetched_at: '2026-12-02T17:00:13.146957+00:00'
+  fetched_at: '2026-12-02T23:00:13.318222+00:00'
+- uid: 8e4f3dcc4578b5d0@waw-calendars
+  source: waw4free
+  title: Spektakl Vatzlav
+  start: '2026-12-09'
+  end: '2026-12-09'
+  all_day: true
+  location: Mokotów, Warszawa
+  url: https://waw4free.pl/wydarzenie-162786-spektakl-vatzlav
+  description: null
+  categories:
+  - teatr
+  fetched_at: '2026-12-02T23:00:13.324060+00:00'
 - uid: 138e16d749ff40f2@waw-calendars
   source: waw4free
   title: Spotkanie Przystanek w Podróży - Podróże ze Świętym Mikołajem
@@ -9033,7 +8660,7 @@ events:
   - slajdowisko
   - spotkanie
   - wykład
-  fetched_at: '2026-12-02T17:00:13.142867+00:00'
+  fetched_at: '2026-12-02T23:00:13.314112+00:00'
 - uid: 459de5496baab0e1@waw-calendars
   source: waw4free
   title: Spotkanie RPG - "Odbijamy święta"
@@ -9047,7 +8674,7 @@ events:
   - dla młodzieży
   - spotkanie
   - inne
-  fetched_at: '2026-12-02T17:00:13.143818+00:00'
+  fetched_at: '2026-12-02T23:00:13.315079+00:00'
 - uid: 790aa4e5a68649d9@waw-calendars
   source: waw4free
   title: Sąsiedzkie Smaki Świąt | Wielkie piernikowanie!
@@ -9059,7 +8686,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:13.141465+00:00'
+  fetched_at: '2026-12-02T23:00:13.312738+00:00'
 - uid: 1e3f5e1ff1a79843@waw-calendars
   source: waw4free
   title: 'Twórcze inspiracje na Wolskiej: Dekoracje świąteczne'
@@ -9073,7 +8700,7 @@ events:
   - dla seniorów
   - spotkanie
   - warsztaty
-  fetched_at: '2026-12-02T17:00:13.141021+00:00'
+  fetched_at: '2026-12-02T23:00:13.312274+00:00'
 - uid: 419ffe93ae386da7@waw-calendars
   source: waw4free
   title: WARSZTATY FOTOGRAFICZNE - GUMA DWUCHROMIANOWA
@@ -9086,7 +8713,7 @@ events:
   categories:
   - warsztaty
   - wykład
-  fetched_at: '2026-12-02T17:00:13.148806+00:00'
+  fetched_at: '2026-12-02T23:00:13.318690+00:00'
 - uid: 4d8988b195bd6cb4@waw-calendars
   source: waw4free
   title: Warsztaty Malowania Figurek
@@ -9098,7 +8725,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:13.143294+00:00'
+  fetched_at: '2026-12-02T23:00:13.314564+00:00'
 - uid: e25bcbd6beb72066@waw-calendars
   source: waw4free
   title: Warsztaty Świąteczno-Karteczkowe
@@ -9110,7 +8737,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:13.145601+00:00'
+  fetched_at: '2026-12-02T23:00:13.316876+00:00'
 - uid: 4df63a916e32011f@waw-calendars
   source: waw4free
   title: Wystawa „Warszawa–Werstok” Marii Przyszychowskiej i Olgi Lubacz
@@ -9135,7 +8762,7 @@ events:
   categories:
   - spotkanie
   - warsztaty
-  fetched_at: '2026-12-02T17:00:13.150101+00:00'
+  fetched_at: '2026-12-02T23:00:13.319158+00:00'
 - uid: 3574695c8975369f@waw-calendars
   source: waw4free
   title: Świąteczna Herbatka dla Seniora | Spotkanie z akordeonistką Natalią Kowalską
@@ -9148,7 +8775,7 @@ events:
   categories:
   - dla seniorów
   - spotkanie
-  fetched_at: '2026-12-02T17:00:13.139828+00:00'
+  fetched_at: '2026-12-02T23:00:13.311749+00:00'
 - uid: cf26c5690fb22d39@waw-calendars
   source: waw4free
   title: „Czas miłości w opowieściach Adrianny Godlewskiej – Młynarskiej”
@@ -9160,7 +8787,7 @@ events:
   description: null
   categories:
   - spotkanie
-  fetched_at: '2026-12-02T17:00:13.154206+00:00'
+  fetched_at: '2026-12-02T23:00:13.322679+00:00'
 - uid: 6a4cd76cef885926@waw-calendars
   source: waw4free
   title: „Dziedzictwo kulturowe Zamku Królewskiego w Warszawie”
@@ -9172,7 +8799,7 @@ events:
   description: null
   categories:
   - wykład
-  fetched_at: '2026-12-02T17:00:13.144693+00:00'
+  fetched_at: '2026-12-02T23:00:13.315964+00:00'
 - uid: 3d909a071bf3cd67@waw-calendars
   source: waw4free
   title: 'BIG BOOK CLUB #4 | Rozmawiamy o książce „Yesteryear” Caro Claire Burke'
@@ -9184,7 +8811,7 @@ events:
   description: null
   categories:
   - spotkanie
-  fetched_at: '2026-12-02T17:00:13.856614+00:00'
+  fetched_at: '2026-12-02T23:00:13.740925+00:00'
 - uid: db3cf757c43b2e53@waw-calendars
   source: waw4free
   title: Black & White – Premiera książki Brody’ego Neuenschwandera
@@ -9198,7 +8825,7 @@ events:
   - spotkanie
   - wykład
   - po angielsku
-  fetched_at: '2026-12-02T17:00:13.846162+00:00'
+  fetched_at: '2026-12-02T23:00:13.730254+00:00'
 - uid: e2a7c202fe00afeb@waw-calendars
   source: waw4free
   title: 'Czwartkowe kino w Piwnej Beczce: „Jego dziewczyna Piątek” (1940)'
@@ -9210,7 +8837,7 @@ events:
   description: null
   categories:
   - film
-  fetched_at: '2026-12-02T17:00:13.857058+00:00'
+  fetched_at: '2026-12-02T23:00:13.741363+00:00'
 - uid: aa26643a944c95ce@waw-calendars
   source: waw4free
   title: Czwartkowe seanse filmowe dla seniorów w Wilanowie - "Hotel Marigold"
@@ -9223,7 +8850,7 @@ events:
   categories:
   - dla seniorów
   - film
-  fetched_at: '2026-12-02T17:00:13.847103+00:00'
+  fetched_at: '2026-12-02T23:00:13.731520+00:00'
 - uid: 31e82a37f7e6f5ec@waw-calendars
   source: waw4free
   title: Expat Living in Poland? 5 Tax Things Worth Knowing
@@ -9236,7 +8863,7 @@ events:
   categories:
   - wykład
   - po angielsku
-  fetched_at: '2026-12-02T17:00:13.853941+00:00'
+  fetched_at: '2026-12-02T23:00:13.738163+00:00'
 - uid: e4c068ff0d410e7e@waw-calendars
   source: waw4free
   title: Filmoterapia w Mediatece | „Mała miss” (2006)
@@ -9248,7 +8875,7 @@ events:
   description: null
   categories:
   - film
-  fetched_at: '2026-12-02T17:00:13.847553+00:00'
+  fetched_at: '2026-12-02T23:00:13.732039+00:00'
 - uid: af1f512392383976@waw-calendars
   source: waw4free
   title: Istota ludzka a człowiek symulowany. Dialog bez kompromisów | dr Serge Tisseron | wykład mistrzowski
@@ -9261,7 +8888,7 @@ events:
   categories:
   - spotkanie
   - wykład
-  fetched_at: '2026-12-02T17:00:13.842454+00:00'
+  fetched_at: '2026-12-02T23:00:13.725941+00:00'
 - uid: 9081e4522e916a94@waw-calendars
   source: waw4free
   title: JAK PISAĆ? Warsztaty reporterskie z Mirosławem Wlekłym
@@ -9273,7 +8900,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:13.847995+00:00'
+  fetched_at: '2026-12-02T23:00:13.732494+00:00'
 - uid: dcb0b4c91363996c@waw-calendars
   source: waw4free
   title: Joga kundalini
@@ -9286,7 +8913,7 @@ events:
   categories:
   - sport
   - warsztaty
-  fetched_at: '2026-12-02T17:00:13.851737+00:00'
+  fetched_at: '2026-12-02T23:00:13.735869+00:00'
 - uid: f0c63150f3714828@waw-calendars
   source: waw4free
   title: 'Kino z wielkiej płyty | cykl: KINO W MIEŚCIE. MIASTO W KINIE'
@@ -9299,7 +8926,7 @@ events:
   categories:
   - film
   - spotkanie
-  fetched_at: '2026-12-02T17:00:13.850022+00:00'
+  fetched_at: '2026-12-02T23:00:13.734449+00:00'
 - uid: 82ccb21e8018eb6c@waw-calendars
   source: waw4free
   title: KOBIECY WIECZÓR STAND UP OPEN MIC
@@ -9311,7 +8938,7 @@ events:
   description: null
   categories:
   - stand-up, kabaret, impro
-  fetched_at: '2026-12-02T17:00:13.853449+00:00'
+  fetched_at: '2026-12-02T23:00:13.737695+00:00'
 - uid: 1890e5be1b8071a0@waw-calendars
   source: waw4free
   title: Lepkie obrazy. Lee Miller – kobiece spojrzenie i surrealizm okrucieństwa
@@ -9324,7 +8951,7 @@ events:
   categories:
   - spotkanie
   - wykład
-  fetched_at: '2026-12-02T17:00:13.855714+00:00'
+  fetched_at: '2026-12-02T23:00:13.740023+00:00'
 - uid: 4e3e4b39cfdb3031@waw-calendars
   source: waw4free
   title: Makrama - zawieszki do plecaków
@@ -9336,7 +8963,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:13.848430+00:00'
+  fetched_at: '2026-12-02T23:00:13.732949+00:00'
 - uid: bbfaa55267746374@waw-calendars
   source: waw4free
   title: OZDOBY BOŻONARODZENIOWE - WARSZTAT RĘKODZIELNICZY
@@ -9349,7 +8976,7 @@ events:
   categories:
   - dla seniorów
   - warsztaty
-  fetched_at: '2026-12-02T17:00:13.849082+00:00'
+  fetched_at: '2026-12-02T23:00:13.733418+00:00'
 - uid: b4c64a50d8f73315@waw-calendars
   source: waw4free
   title: Pokaz filmu „Poznaj swojego teścia” | Kultura na wielkim ekranie
@@ -9361,7 +8988,7 @@ events:
   description: null
   categories:
   - film
-  fetched_at: '2026-12-02T17:00:13.856177+00:00'
+  fetched_at: '2026-12-02T23:00:13.740474+00:00'
 - uid: 6e942702ded2b310@waw-calendars
   source: waw4free
   title: Poznajmy Marię Skłodowską-Curie - zwiedzanie Muzeum
@@ -9373,7 +9000,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:13.845173+00:00'
+  fetched_at: '2026-12-02T23:00:13.729162+00:00'
 - uid: 4a0983fdd1104ec6@waw-calendars
   source: waw4free
   title: Premiera spektaklu "Sprawa spadkowa"
@@ -9385,7 +9012,7 @@ events:
   description: null
   categories:
   - teatr
-  fetched_at: '2026-12-02T17:00:13.854826+00:00'
+  fetched_at: '2026-12-02T23:00:13.739057+00:00'
 - uid: c172ad5df67cde72@waw-calendars
   source: waw4free
   title: Premiera spektaklu Teatru Pora na Seniora „Oświadczyny”
@@ -9397,7 +9024,7 @@ events:
   description: null
   categories:
   - teatr
-  fetched_at: '2026-12-02T17:00:13.854372+00:00'
+  fetched_at: '2026-12-02T23:00:13.738609+00:00'
 - uid: 041421945b7e40a7@waw-calendars
   source: waw4free
   title: 'Salonik Historyczny: 45. rocznica wprowadzenia stanu wojennego'
@@ -9410,7 +9037,7 @@ events:
   categories:
   - spotkanie
   - wykład
-  fetched_at: '2026-12-02T17:00:13.851254+00:00'
+  fetched_at: '2026-12-02T23:00:13.735389+00:00'
 - uid: 0538bc9f770c0e50@waw-calendars
   source: waw4free
   title: Spotkanie autorskie z Filipem Cembalą
@@ -9423,7 +9050,7 @@ events:
   categories:
   - dla młodzieży
   - spotkanie
-  fetched_at: '2026-12-02T17:00:13.850780+00:00'
+  fetched_at: '2026-12-02T23:00:13.734926+00:00'
 - uid: 0ac0d9e4f3bae2c1@waw-calendars
   source: waw4free
   title: Spotkanie Menedżerów E-commerce (#70)
@@ -9435,7 +9062,7 @@ events:
   description: null
   categories:
   - spotkanie
-  fetched_at: '2026-12-02T17:00:13.852303+00:00'
+  fetched_at: '2026-12-02T23:00:13.736301+00:00'
 - uid: 4726f161eef950dc@waw-calendars
   source: waw4free
   title: SPOTKANIE | Macierzyństwo i praktyki fotograficzne. Fotografie Teresy Gierzyńskiej
@@ -9447,7 +9074,7 @@ events:
   description: null
   categories:
   - spotkanie
-  fetched_at: '2026-12-02T17:00:13.853003+00:00'
+  fetched_at: '2026-12-02T23:00:13.736768+00:00'
 - uid: 62cdc495250afa42@waw-calendars
   source: waw4free
   title: Wernisaż wystawy fotografii podróżniczej Michała Elwertowskiego „Ludzie, przyroda, sytuacje”
@@ -9459,7 +9086,7 @@ events:
   description: null
   categories:
   - wystawa
-  fetched_at: '2026-12-02T17:00:13.855252+00:00'
+  fetched_at: '2026-12-02T23:00:13.739509+00:00'
 - uid: e1fcf5e921b54ff6@waw-calendars
   source: waw4free
   title: Wymianka Ciuchowa w Gnieździe
@@ -9472,7 +9099,7 @@ events:
   categories:
   - targi, garażówka
   - inne
-  fetched_at: '2026-12-02T17:00:13.849554+00:00'
+  fetched_at: '2026-12-02T23:00:13.733905+00:00'
 - uid: 93e74c954cda022b@waw-calendars
   source: waw4free
   title: Wystawa "Dyscyplina i światło"
@@ -9484,7 +9111,7 @@ events:
   description: null
   categories:
   - wystawa
-  fetched_at: '2026-12-02T17:00:13.844738+00:00'
+  fetched_at: '2026-12-02T23:00:13.728699+00:00'
 - uid: 9060402ddffeab36@waw-calendars
   source: waw4free
   title: Świąteczne Targi w Fabryce Norblina!
@@ -9496,7 +9123,7 @@ events:
   description: null
   categories:
   - targi, garażówka
-  fetched_at: '2026-12-02T17:00:15.160776+00:00'
+  fetched_at: '2026-12-02T23:00:15.103798+00:00'
 - uid: 02a27adfbd88757d@waw-calendars
   source: waw4free
   title: Święta ze słoniem w salonie
@@ -9509,7 +9136,21 @@ events:
   categories:
   - impreza
   - spotkanie
-  fetched_at: '2026-12-02T17:00:13.846627+00:00'
+  fetched_at: '2026-12-02T23:00:13.730756+00:00'
+- uid: 0d1d8141ab320c72@waw-calendars
+  source: waw4free
+  title: „W moim magicznym domu wszystko się może zdarzyć…” | Benefis Magdy Czapińskiej
+  start: '2026-12-10'
+  end: '2026-12-10'
+  all_day: true
+  location: Bielany, Warszawa
+  url: https://waw4free.pl/wydarzenie-162785-w-moim-magicznym-domu-wszystko-sie-moze-zdarzyc-benefis-magdy-czapinskiej
+  description: null
+  categories:
+  - impreza
+  - spotkanie
+  - inne
+  fetched_at: '2026-12-02T23:00:13.737251+00:00'
 - uid: 49b59a510522f1a3@waw-calendars
   source: waw4free
   title: „Współobecność – immersyjna wystawa choreograficzna VR”
@@ -9522,7 +9163,7 @@ events:
   categories:
   - wystawa
   - inne
-  fetched_at: '2026-12-02T17:00:13.845640+00:00'
+  fetched_at: '2026-12-02T23:00:13.729632+00:00'
 - uid: 0674423cc7d6d92a@waw-calendars
   source: waw4free
   title: 99. Myśli Gonitwa w Pół na Puł
@@ -9535,7 +9176,7 @@ events:
   categories:
   - spotkanie
   - inne
-  fetched_at: '2026-12-02T17:00:14.477280+00:00'
+  fetched_at: '2026-12-02T23:00:14.363948+00:00'
 - uid: bac55475422941f7@waw-calendars
   source: waw4free
   title: Bombkowe Święto
@@ -9550,7 +9191,7 @@ events:
   - spotkanie
   - warsztaty
   - inne
-  fetched_at: '2026-12-02T17:00:14.474116+00:00'
+  fetched_at: '2026-12-02T23:00:14.359213+00:00'
 - uid: eb1a785927518d64@waw-calendars
   source: waw4free
   title: Choinka w polskim stroju 1909–1939
@@ -9562,7 +9203,7 @@ events:
   description: null
   categories:
   - wystawa
-  fetched_at: '2026-12-02T17:00:14.476363+00:00'
+  fetched_at: '2026-12-02T23:00:14.361755+00:00'
 - uid: ecc0f1f51eaf4da7@waw-calendars
   source: waw4free
   title: Cozy friday z książkami Fredrika Backmana
@@ -9574,7 +9215,7 @@ events:
   description: null
   categories:
   - spotkanie
-  fetched_at: '2026-12-02T17:00:14.478176+00:00'
+  fetched_at: '2026-12-02T23:00:14.364998+00:00'
 - uid: 24c212560cf498b4@waw-calendars
   source: waw4free
   title: 'Dyskusyjny Klub Teatralny: Lee Miller w wannie Hitlera'
@@ -9587,7 +9228,7 @@ events:
   categories:
   - spotkanie
   - teatr
-  fetched_at: '2026-12-02T17:00:14.479543+00:00'
+  fetched_at: '2026-12-02T23:00:14.366524+00:00'
 - uid: ad9dee5b7264fd65@waw-calendars
   source: waw4free
   title: DZIADEK DO ORZECHÓW - Projekcja baletu w bibliotece
@@ -9600,7 +9241,21 @@ events:
   categories:
   - film
   - teatr
-  fetched_at: '2026-12-02T17:00:14.472187+00:00'
+  fetched_at: '2026-12-02T23:00:14.357304+00:00'
+- uid: b64c2b527919eaf7@waw-calendars
+  source: waw4free
+  title: Historia na nuty rozpisana. Recital Huberta Bojarskiego i rozmowa o prawdzie historycznej w tekstach
+    piosenek
+  start: '2026-12-11'
+  end: '2026-12-11'
+  all_day: true
+  location: null
+  url: https://waw4free.pl/wydarzenie-162767-historia-na-nuty-rozpisana-recital-huberta-bojarskiego-i-rozmowa-o-prawdzie-historycznej-w-tekstach-piosenek
+  description: null
+  categories:
+  - koncert
+  - spotkanie
+  fetched_at: '2026-12-02T23:00:14.362539+00:00'
 - uid: 81cc57b1dac1e2b1@waw-calendars
   source: waw4free
   title: HOUSE BAND / Afrovibes feat. Adeama / DJ Victor Rayo
@@ -9613,7 +9268,7 @@ events:
   categories:
   - koncert
   - po angielsku
-  fetched_at: '2026-12-02T17:00:14.477752+00:00'
+  fetched_at: '2026-12-02T23:00:14.364432+00:00'
 - uid: 79a15ef87304dead@waw-calendars
   source: waw4free
   title: Koncert w Pracovnia Art-Club
@@ -9625,7 +9280,19 @@ events:
   description: null
   categories:
   - koncert
-  fetched_at: '2026-12-02T17:00:14.479084+00:00'
+  fetched_at: '2026-12-02T23:00:14.366044+00:00'
+- uid: a3fcec5d7bbbbb5c@waw-calendars
+  source: waw4free
+  title: Koncert świąteczny!
+  start: '2026-12-11'
+  end: '2026-12-11'
+  all_day: true
+  location: Ochota, Warszawa
+  url: https://waw4free.pl/wydarzenie-162787-koncert-swiateczny
+  description: null
+  categories:
+  - koncert
+  fetched_at: '2026-12-02T23:00:14.363027+00:00'
 - uid: 07a883a8bfb87583@waw-calendars
   source: waw4free
   title: Kreatywny piątek! Świąteczne skrzaty z gliny
@@ -9637,7 +9304,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:14.475007+00:00'
+  fetched_at: '2026-12-02T23:00:14.360091+00:00'
 - uid: b48ae1a6d146ec9f@waw-calendars
   source: waw4free
   title: Mums’ Book Club
@@ -9650,7 +9317,7 @@ events:
   categories:
   - spotkanie
   - po angielsku
-  fetched_at: '2026-12-02T17:00:14.472653+00:00'
+  fetched_at: '2026-12-02T23:00:14.357793+00:00'
 - uid: e614d4214884f73e@waw-calendars
   source: waw4free
   title: 'Otwarte Spotkanie Planszówkowe, gramy w Catan: Żeglarze'
@@ -9663,7 +9330,7 @@ events:
   categories:
   - spotkanie
   - inne
-  fetched_at: '2026-12-02T17:00:14.471258+00:00'
+  fetched_at: '2026-12-02T23:00:14.356392+00:00'
 - uid: 93b590b89f86f618@waw-calendars
   source: waw4free
   title: 'PASJA, POT I ŁZY: O PRACY W MEDIACH | Cykl: NAUKA OBJAŚNIA ŚWIAT. SPOTKANIA Z MONOGRAFIAMI FNP'
@@ -9675,7 +9342,7 @@ events:
   description: null
   categories:
   - spotkanie
-  fetched_at: '2026-12-02T17:00:14.474569+00:00'
+  fetched_at: '2026-12-02T23:00:14.359655+00:00'
 - uid: e57062a69610e8fb@waw-calendars
   source: waw4free
   title: Piątek z Offem - co fascynuje nas w górach?
@@ -9688,7 +9355,7 @@ events:
   categories:
   - film
   - spotkanie
-  fetched_at: '2026-12-02T17:00:14.478643+00:00'
+  fetched_at: '2026-12-02T23:00:14.365479+00:00'
 - uid: 2472875eac0f7b02@waw-calendars
   source: waw4free
   title: Planszownia
@@ -9700,7 +9367,7 @@ events:
   description: null
   categories:
   - inne
-  fetched_at: '2026-12-02T17:00:14.475884+00:00'
+  fetched_at: '2026-12-02T23:00:14.361261+00:00'
 - uid: a2d2974d2cc1129c@waw-calendars
   source: waw4free
   title: Relaksacja w blasku świec
@@ -9712,7 +9379,7 @@ events:
   description: null
   categories:
   - inne
-  fetched_at: '2026-12-02T17:00:14.475445+00:00'
+  fetched_at: '2026-12-02T23:00:14.360816+00:00'
 - uid: cfbd03efc1716c60@waw-calendars
   source: waw4free
   title: Reportaż ze świata - Dionisios Sturis
@@ -9724,7 +9391,7 @@ events:
   description: null
   categories:
   - spotkanie
-  fetched_at: '2026-12-02T17:00:14.476823+00:00'
+  fetched_at: '2026-12-02T23:00:14.363475+00:00'
 - uid: 5e2b3f0aaaaec2eb@waw-calendars
   source: waw4free
   title: Spacer po Krakowskim Przedmieściu w blasku świątecznej iluminacji
@@ -9736,7 +9403,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:14.473099+00:00'
+  fetched_at: '2026-12-02T23:00:14.358235+00:00'
 - uid: a5311f1acb139b93@waw-calendars
   source: waw4free
   title: Spacer po Krakowskim Przedmieściu w blasku świątecznej iluminacji.
@@ -9748,7 +9415,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:14.473573+00:00'
+  fetched_at: '2026-12-02T23:00:14.358686+00:00'
 - uid: 86a34680aa2acc17@waw-calendars
   source: waw4free
   title: Warsztaty Linorytu 2
@@ -9760,7 +9427,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:14.471699+00:00'
+  fetched_at: '2026-12-02T23:00:14.356843+00:00'
 - uid: 6b9b1df29e1ccdc1@waw-calendars
   source: waw4free
   title: Akademia Elfów Świętego Mikołaja. Rodzinna gra miejska na Ursynowie
@@ -9773,7 +9440,7 @@ events:
   categories:
   - dla dzieci
   - inne
-  fetched_at: '2026-12-02T17:00:14.943935+00:00'
+  fetched_at: '2026-12-02T23:00:14.540827+00:00'
 - uid: 2530064284c44013@waw-calendars
   source: waw4free
   title: AKADEMIA RYTMU CZ.2 / WARSZTATY BĘBNIARSKIE (10-100 LAT)
@@ -9785,7 +9452,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:14.945818+00:00'
+  fetched_at: '2026-12-02T23:00:14.543561+00:00'
 - uid: bade223b9f99afae@waw-calendars
   source: waw4free
   title: AKTYWNA Rodzina zajęcia na hali sportowej
@@ -9800,7 +9467,7 @@ events:
   - dla młodzieży
   - dla seniorów
   - sport
-  fetched_at: '2026-12-02T17:00:14.933304+00:00'
+  fetched_at: '2026-12-02T23:00:14.530890+00:00'
 - uid: 5a43339663c3383e@waw-calendars
   source: waw4free
   title: 'BiometriX Community: LLM i Agenci AI w biznesie i nauce'
@@ -9814,7 +9481,7 @@ events:
   - spotkanie
   - warsztaty
   - wykład
-  fetched_at: '2026-12-02T17:00:14.929494+00:00'
+  fetched_at: '2026-12-02T23:00:14.527020+00:00'
 - uid: d546a24457fbce42@waw-calendars
   source: waw4free
   title: Ciało rośliny, ciało obrazu – warsztaty kolażu
@@ -9826,7 +9493,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:14.934236+00:00'
+  fetched_at: '2026-12-02T23:00:14.531849+00:00'
 - uid: 7214d190a483f589@waw-calendars
   source: waw4free
   title: Dzień Retro Gamingu - wyjątkową podróż do świata komputerów i gier z lat 80. i 90.!
@@ -9843,7 +9510,7 @@ events:
   - impreza
   - spotkanie
   - warsztaty
-  fetched_at: '2026-12-02T17:00:14.935824+00:00'
+  fetched_at: '2026-12-02T23:00:14.533922+00:00'
 - uid: 826b99b04e2d71ce@waw-calendars
   source: waw4free
   title: Fakty i fikcje, kadry i migawki. Warsztat do spektaklu Lee Miller w wannie Hitlera
@@ -9856,7 +9523,7 @@ events:
   categories:
   - teatr
   - warsztaty
-  fetched_at: '2026-12-02T17:00:14.940250+00:00'
+  fetched_at: '2026-12-02T23:00:14.537348+00:00'
 - uid: 25f1f815f8d1c463@waw-calendars
   source: waw4free
   title: Festiwal Muzyki Kameralnej na Bielanach | Arcydzieła kameralistyki | OKTETY SMYCZKOWE
@@ -9868,7 +9535,7 @@ events:
   description: null
   categories:
   - koncert
-  fetched_at: '2026-12-02T17:00:14.947167+00:00'
+  fetched_at: '2026-12-02T23:00:14.545662+00:00'
 - uid: f72297ecd4d8f642@waw-calendars
   source: waw4free
   title: Filip’s Quiz Night (PubQuiz in English)
@@ -9881,7 +9548,7 @@ events:
   categories:
   - inne
   - po angielsku
-  fetched_at: '2026-12-02T17:00:14.951827+00:00'
+  fetched_at: '2026-12-02T23:00:14.552714+00:00'
 - uid: 9b43140500e55c76@waw-calendars
   source: waw4free
   title: FINAŁ RODZINKOWANIA 2026
@@ -9899,7 +9566,7 @@ events:
   - sport
   - warsztaty
   - inne
-  fetched_at: '2026-12-02T17:00:14.939775+00:00'
+  fetched_at: '2026-12-02T23:00:14.536852+00:00'
 - uid: 1608eb36a6077b50@waw-calendars
   source: waw4free
   title: Gimnastyka na krześle dla seniorów
@@ -9913,7 +9580,7 @@ events:
   - dla seniorów
   - sport
   - spotkanie
-  fetched_at: '2026-12-02T17:00:14.942448+00:00'
+  fetched_at: '2026-12-02T23:00:14.539309+00:00'
 - uid: 8b99b95897ff475f@waw-calendars
   source: waw4free
   title: Guided Walks in English
@@ -9926,7 +9593,7 @@ events:
   categories:
   - spacer lub rower
   - po angielsku
-  fetched_at: '2026-12-02T17:00:14.932797+00:00'
+  fetched_at: '2026-12-02T23:00:14.530361+00:00'
 - uid: bb94c9fe7f142b07@waw-calendars
   source: waw4free
   title: House Band / Carte Blanche / LayDJ
@@ -9940,7 +9607,7 @@ events:
   - impreza
   - koncert
   - po angielsku
-  fetched_at: '2026-12-02T17:00:14.950974+00:00'
+  fetched_at: '2026-12-02T23:00:14.552234+00:00'
 - uid: 27e8b6d066e3fa82@waw-calendars
   source: waw4free
   title: Hu-hu-ha, zima zła? Świąteczne opowieści, które rozgrzewają zimę
@@ -9953,7 +9620,7 @@ events:
   categories:
   - spotkanie
   - inne
-  fetched_at: '2026-12-02T17:00:14.945375+00:00'
+  fetched_at: '2026-12-02T23:00:14.543049+00:00'
 - uid: 27b144fd75b1bd37@waw-calendars
   source: waw4free
   title: Jarmark Bożonarodzeniowy
@@ -9969,7 +9636,20 @@ events:
   - targi, garażówka
   - warsztaty
   - inne
-  fetched_at: '2026-12-02T17:00:14.943023+00:00'
+  fetched_at: '2026-12-02T23:00:14.539880+00:00'
+- uid: 82991d511302609d@waw-calendars
+  source: waw4free
+  title: Jarmark świąteczny oraz Koncert Zespołu Kurdesz
+  start: '2026-12-12'
+  end: '2026-12-12'
+  all_day: true
+  location: Wola, Warszawa
+  url: https://waw4free.pl/wydarzenie-162793-jarmark-swiateczny-oraz-koncert-zespolu-kurdesz
+  description: null
+  categories:
+  - koncert
+  - targi, garażówka
+  fetched_at: '2026-12-02T23:00:14.545219+00:00'
 - uid: 0cd575feaf45ae5e@waw-calendars
   source: waw4free
   title: 'Jazz dla dzieci | Na początku był blues: harmonijka'
@@ -9983,7 +9663,7 @@ events:
   - dla dzieci
   - koncert
   - warsztaty
-  fetched_at: '2026-12-02T17:00:14.932311+00:00'
+  fetched_at: '2026-12-02T23:00:14.529886+00:00'
 - uid: d3fd6d05753b3a3f@waw-calendars
   source: waw4free
   title: Kolorowe poduszki ze starych ubrań [godz. 12:00 i 14:00]
@@ -9995,7 +9675,31 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:14.941214+00:00'
+  fetched_at: '2026-12-02T23:00:14.538346+00:00'
+- uid: a514b054c3218812@waw-calendars
+  source: waw4free
+  title: Koncert chóralny | Chór Kameralny SIRENES
+  start: '2026-12-12'
+  end: '2026-12-12'
+  all_day: true
+  location: Bielany, Warszawa
+  url: https://waw4free.pl/wydarzenie-162782-koncert-choralny-chor-kameralny-sirenes
+  description: null
+  categories:
+  - koncert
+  fetched_at: '2026-12-02T23:00:14.550596+00:00'
+- uid: d908f07774a8434d@waw-calendars
+  source: waw4free
+  title: Koncert Kolęd z Viva La Musica
+  start: '2026-12-12'
+  end: '2026-12-12'
+  all_day: true
+  location: Bielany, Warszawa
+  url: https://waw4free.pl/wydarzenie-162781-koncert-koled-z-viva-la-musica
+  description: null
+  categories:
+  - koncert
+  fetched_at: '2026-12-02T23:00:14.549975+00:00'
 - uid: 44347ee27eeba8e3@waw-calendars
   source: waw4free
   title: Koncert na finał warsztatów - Nie bój się improwizować!
@@ -10007,7 +9711,7 @@ events:
   description: null
   categories:
   - koncert
-  fetched_at: '2026-12-02T17:00:14.943462+00:00'
+  fetched_at: '2026-12-02T23:00:14.540352+00:00'
 - uid: 09d7baca20ecfed2@waw-calendars
   source: waw4free
   title: Misy Tybetańskie
@@ -10019,7 +9723,7 @@ events:
   description: null
   categories:
   - inne
-  fetched_at: '2026-12-02T17:00:14.946277+00:00'
+  fetched_at: '2026-12-02T23:00:14.544258+00:00'
 - uid: 2e45864dc91e94c7@waw-calendars
   source: waw4free
   title: Mozaika z podróży. Śladami Jerzego Jelińskiego - warsztaty tworzenia mozaiki w Bibliotece w Starej
@@ -10032,7 +9736,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:14.931832+00:00'
+  fetched_at: '2026-12-02T23:00:14.529386+00:00'
 - uid: 4af4243dbf8c4fcd@waw-calendars
   source: waw4free
   title: Na początku był blues | HARMONIJKA | Jazz dla dzieci w OKO
@@ -10045,7 +9749,7 @@ events:
   categories:
   - dla dzieci
   - koncert
-  fetched_at: '2026-12-02T17:00:14.941901+00:00'
+  fetched_at: '2026-12-02T23:00:14.538819+00:00'
 - uid: dd12ce1e1376d9e4@waw-calendars
   source: waw4free
   title: Nordic walking -wspólny spacer dla seniorów
@@ -10059,7 +9763,7 @@ events:
   - dla seniorów
   - spacer lub rower
   - sport
-  fetched_at: '2026-12-02T17:00:14.930955+00:00'
+  fetched_at: '2026-12-02T23:00:14.528501+00:00'
 - uid: b517aed7e2eb0971@waw-calendars
   source: waw4free
   title: Opowieści świątecznej treści. Szlakiem warszawskich tradycji bożonarodzeniowych po Krakowskim
@@ -10072,7 +9776,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:14.946743+00:00'
+  fetched_at: '2026-12-02T23:00:14.544755+00:00'
 - uid: c5b7dc329e1151c3@waw-calendars
   source: waw4free
   title: Prago, tu jesień! Spotkania edukacyjno-warsztatowe
@@ -10085,7 +9789,7 @@ events:
   categories:
   - warsztaty
   - wykład
-  fetched_at: '2026-12-02T17:00:14.930442+00:00'
+  fetched_at: '2026-12-02T23:00:14.527998+00:00'
 - uid: 075d3d6eb6545ad5@waw-calendars
   source: waw4free
   title: Próba Kwiatu / Study Of A Flower – wystawa w Fundacji Edwarda Dwurnika
@@ -10110,7 +9814,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:14.928994+00:00'
+  fetched_at: '2026-12-02T23:00:14.526512+00:00'
 - uid: 3e884476fda270a8@waw-calendars
   source: waw4free
   title: Rembertowskie Mikołajki z Teatrem Andersena. Spektakl „Idziemy po skarb” [godz. 12:00 i 15:00]
@@ -10123,7 +9827,7 @@ events:
   categories:
   - dla dzieci
   - teatr
-  fetched_at: '2026-12-02T17:00:14.938945+00:00'
+  fetched_at: '2026-12-02T23:00:14.535893+00:00'
 - uid: fe0f4911b887d0e7@waw-calendars
   source: waw4free
   title: Rodzinne warsztaty świąteczne
@@ -10136,7 +9840,7 @@ events:
   categories:
   - dla dzieci
   - warsztaty
-  fetched_at: '2026-12-02T17:00:14.944921+00:00'
+  fetched_at: '2026-12-02T23:00:14.542090+00:00'
 - uid: a0631834dcf4f97d@waw-calendars
   source: waw4free
   title: 'Spektakl: Kolędnicy'
@@ -10148,7 +9852,7 @@ events:
   description: null
   categories:
   - teatr
-  fetched_at: '2026-12-02T17:00:14.948472+00:00'
+  fetched_at: '2026-12-02T23:00:14.547648+00:00'
 - uid: b1e942a2aa742263@waw-calendars
   source: waw4free
   title: Spotkanie i Warsztaty dla dzieci z autorką „Hotelu dla Uczuć” Lidią Branković, oraz oprowadzanie
@@ -10163,7 +9867,7 @@ events:
   - dla dzieci
   - spotkanie
   - warsztaty
-  fetched_at: '2026-12-02T17:00:14.926239+00:00'
+  fetched_at: '2026-12-02T23:00:14.523281+00:00'
 - uid: af1e047c0fc04eb3@waw-calendars
   source: waw4free
   title: 'Spotkanie z zespołem: Lee Miller w wannie Hitlera'
@@ -10176,7 +9880,7 @@ events:
   categories:
   - spotkanie
   - teatr
-  fetched_at: '2026-12-02T17:00:14.952320+00:00'
+  fetched_at: '2026-12-02T23:00:14.553191+00:00'
 - uid: 4c3304859d27c99b@waw-calendars
   source: waw4free
   title: Szkółka Morsowa Dzielnicy Wisła 2026
@@ -10189,7 +9893,7 @@ events:
   categories:
   - sport
   - warsztaty
-  fetched_at: '2026-12-02T17:00:15.161307+00:00'
+  fetched_at: '2026-12-02T23:00:15.104325+00:00'
 - uid: 7c2c1bc795af08b4@waw-calendars
   source: waw4free
   title: Tai-chi dla zdrowia - wspólne ćwiczenia dla seniorów
@@ -10202,7 +9906,7 @@ events:
   categories:
   - dla seniorów
   - sport
-  fetched_at: '2026-12-02T17:00:14.929957+00:00'
+  fetched_at: '2026-12-02T23:00:14.527511+00:00'
 - uid: 17a414786d50536c@waw-calendars
   source: waw4free
   title: 'Tajemnice i zakamarki Wawra z kotem Czarnym Wąsem:  "O Zwierzętach wawerskiego lasu"'
@@ -10216,7 +9920,21 @@ events:
   - dla dzieci
   - spotkanie
   - warsztaty
-  fetched_at: '2026-12-02T17:00:14.937056+00:00'
+  fetched_at: '2026-12-02T23:00:14.534873+00:00'
+- uid: 814ccc00e71a7850@waw-calendars
+  source: waw4free
+  title: Trening piłki nożnej w ramach programu Aktywnej Rodziny
+  start: '2026-12-12'
+  end: '2026-12-12'
+  all_day: true
+  location: Śródmieście, Warszawa
+  url: https://waw4free.pl/wydarzenie-162765-trening-pilki-noznej-w-ramach-programu-aktywnej-rodziny
+  description: null
+  categories:
+  - dla dzieci
+  - dla młodzieży
+  - sport
+  fetched_at: '2026-12-02T23:00:14.533333+00:00'
 - uid: 2239a9511da4556a@waw-calendars
   source: waw4free
   title: V Warszawski Hackathon TECHGENERATION
@@ -10229,7 +9947,7 @@ events:
   categories:
   - dla młodzieży
   - inne
-  fetched_at: '2026-12-02T17:00:14.928557+00:00'
+  fetched_at: '2026-12-02T23:00:14.526061+00:00'
 - uid: bf979f5e8ea70a73@waw-calendars
   source: waw4free
   title: W rytmie świąt! Świąteczna parada w Galerii Łomianki [godz. 11:00, 12:30, 14:30 i 16:00]
@@ -10242,7 +9960,7 @@ events:
   categories:
   - dla dzieci
   - inne
-  fetched_at: '2026-12-02T17:00:14.935156+00:00'
+  fetched_at: '2026-12-02T23:00:14.532827+00:00'
 - uid: 579ad68f860c577d@waw-calendars
   source: waw4free
   title: Wiedźmin
@@ -10254,7 +9972,7 @@ events:
   description: null
   categories:
   - film
-  fetched_at: '2026-12-02T17:00:14.948915+00:00'
+  fetched_at: '2026-12-02T23:00:14.548756+00:00'
 - uid: 591edfe02380eafb@waw-calendars
   source: waw4free
   title: Winter Mantra Party
@@ -10266,7 +9984,7 @@ events:
   description: null
   categories:
   - inne
-  fetched_at: '2026-12-02T17:00:14.948040+00:00'
+  fetched_at: '2026-12-02T23:00:14.546618+00:00'
 - uid: 3ed572b914f59c5b@waw-calendars
   source: waw4free
   title: Wioska Świętego Mikołaja w Urzędzie Dzielnicy Ursynów. Bezpłatne animacje dla dzieci
@@ -10281,7 +9999,7 @@ events:
   - spotkanie
   - warsztaty
   - inne
-  fetched_at: '2026-12-02T17:00:14.944457+00:00'
+  fetched_at: '2026-12-02T23:00:14.541591+00:00'
 - uid: 628aef8901c5d136@waw-calendars
   source: waw4free
   title: Wystawa - Dół porośnięty trawą
@@ -10293,7 +10011,7 @@ events:
   description: null
   categories:
   - wystawa
-  fetched_at: '2026-12-02T17:00:14.949503+00:00'
+  fetched_at: '2026-12-02T23:00:14.551234+00:00'
 - uid: 4b73bc8712053786@waw-calendars
   source: waw4free
   title: Zaginiony świat Dynasów i Sewerynowa. Od magnackich pałaców do ruin cyklistów.
@@ -10305,7 +10023,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:14.936292+00:00'
+  fetched_at: '2026-12-02T23:00:14.534375+00:00'
 - uid: 28b8909986baa13d@waw-calendars
   source: waw4free
   title: ŚWIĄTECZNA FRANKÓWKA - O KOGUTKU, CO UMIAŁ DZIAŁAĆ DO SKUTKU
@@ -10318,7 +10036,7 @@ events:
   categories:
   - dla dzieci
   - teatr
-  fetched_at: '2026-12-02T17:00:14.934697+00:00'
+  fetched_at: '2026-12-02T23:00:14.532301+00:00'
 - uid: 7e03fa702ee5aa44@waw-calendars
   source: waw4free
   title: Świąteczna Kraina na Targówku
@@ -10333,7 +10051,7 @@ events:
   - koncert
   - teatr
   - warsztaty
-  fetched_at: '2026-12-02T17:00:14.940787+00:00'
+  fetched_at: '2026-12-02T23:00:14.537899+00:00'
 - uid: 95ae7a3bd6174f62@waw-calendars
   source: waw4free
   title: Świąteczne Spotkanie Mieszkańców Żoliborza
@@ -10349,7 +10067,7 @@ events:
   - koncert
   - spotkanie
   - warsztaty
-  fetched_at: '2026-12-02T17:00:14.938183+00:00'
+  fetched_at: '2026-12-02T23:00:14.535426+00:00'
 - uid: 29a50dd78904ea95@waw-calendars
   source: waw4free
   title: Świąteczne Targi Emocji
@@ -10361,7 +10079,7 @@ events:
   description: null
   categories:
   - targi, garażówka
-  fetched_at: '2026-12-02T17:00:14.931382+00:00'
+  fetched_at: '2026-12-02T23:00:14.528948+00:00'
 - uid: 5c33ee885f215cee@waw-calendars
   source: waw4free
   title: Świąteczne wieczory w Green Caffè Nero
@@ -10373,7 +10091,7 @@ events:
   description: null
   categories:
   - koncert
-  fetched_at: '2026-12-02T17:00:14.950089+00:00'
+  fetched_at: '2026-12-02T23:00:14.551688+00:00'
 - uid: f955869b27530065@waw-calendars
   source: waw4free
   title: „ZBYRCOK HYĆKA GRA KOLĘDY I PASTORAŁKI Z GÓR” / GÓRALSKIE KOLĘDOWANIE
@@ -10385,7 +10103,7 @@ events:
   description: null
   categories:
   - koncert
-  fetched_at: '2026-12-02T17:00:14.947596+00:00'
+  fetched_at: '2026-12-02T23:00:14.546149+00:00'
 - uid: da3af1849d8e9206@waw-calendars
   source: waw4free
   title: '"LATA 80. PATRZĄ NA NAS" | Oprowadzanie kuratorskie po wystawie'
@@ -10398,7 +10116,7 @@ events:
   categories:
   - wykład
   - wystawa
-  fetched_at: '2026-12-02T17:00:15.167048+00:00'
+  fetched_at: '2026-12-02T23:00:15.110885+00:00'
 - uid: b1f75047d9668cc7@waw-calendars
   source: waw4free
   title: 13 niezwykłych historii. Spacer po Saskiej Kępie
@@ -10410,7 +10128,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:15.164670+00:00'
+  fetched_at: '2026-12-02T23:00:15.108435+00:00'
 - uid: 7c17a438b899b4ce@waw-calendars
   source: waw4free
   title: 'Abidjan-Nice : chasing a spirit that never lulled to sleep'
@@ -10423,7 +10141,7 @@ events:
   categories:
   - slajdowisko
   - po angielsku
-  fetched_at: '2026-12-02T17:00:15.170000+00:00'
+  fetched_at: '2026-12-02T23:00:15.114898+00:00'
 - uid: 664acfa406a814e4@waw-calendars
   source: waw4free
   title: Chanuka. Święto Świateł – warsztaty rodzinne
@@ -10437,7 +10155,7 @@ events:
   - dla dzieci
   - koncert
   - warsztaty
-  fetched_at: '2026-12-02T17:00:15.158986+00:00'
+  fetched_at: '2026-12-02T23:00:15.101931+00:00'
 - uid: bfde2adc7bc7b25a@waw-calendars
   source: waw4free
   title: CIEPŁA NIEDZIELA | Naświetlanie | Odpoczywanie | Czytanie | Spacerowanie | Bycie offline
@@ -10452,7 +10170,7 @@ events:
   - spacer lub rower
   - spotkanie
   - inne
-  fetched_at: '2026-12-02T17:00:15.162775+00:00'
+  fetched_at: '2026-12-02T23:00:15.106407+00:00'
 - uid: 4f8256ad96231d2e@waw-calendars
   source: waw4free
   title: Czego oczy [na ogół] nie widzą. Spacer po Krakowskim Przedmieściu
@@ -10464,7 +10182,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:15.163700+00:00'
+  fetched_at: '2026-12-02T23:00:15.107398+00:00'
 - uid: cec8eb291fe26fac@waw-calendars
   source: waw4free
   title: Falenicka Giełda Staroci
@@ -10476,7 +10194,7 @@ events:
   description: null
   categories:
   - targi, garażówka
-  fetched_at: '2026-12-02T17:00:15.161769+00:00'
+  fetched_at: '2026-12-02T23:00:15.104785+00:00'
 - uid: f773402158acb940@waw-calendars
   source: waw4free
   title: LAS Christmas – rodzinne kolędowanie
@@ -10491,7 +10209,7 @@ events:
   - dla młodzieży
   - impreza
   - spotkanie
-  fetched_at: '2026-12-02T17:00:15.167566+00:00'
+  fetched_at: '2026-12-02T23:00:15.111417+00:00'
 - uid: e7660468102387e5@waw-calendars
   source: waw4free
   title: Legendy Warszawskie. Spacer rodzinny z prezentami dla dzieci
@@ -10504,7 +10222,7 @@ events:
   categories:
   - dla dzieci
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:15.166118+00:00'
+  fetched_at: '2026-12-02T23:00:15.109921+00:00'
 - uid: 82bb6c8d94112220@waw-calendars
   source: waw4free
   title: Migamy o… sztuce z Dominiką Kozłowską. Jeden tekst – wiele emocji – warsztaty teatralne w PJM
@@ -10516,7 +10234,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:15.165109+00:00'
+  fetched_at: '2026-12-02T23:00:15.108905+00:00'
 - uid: 08d526d1012de426@waw-calendars
   source: waw4free
   title: Niedzielne Bajeczki – Opowieść Wigilijna
@@ -10529,7 +10247,7 @@ events:
   categories:
   - dla dzieci
   - teatr
-  fetched_at: '2026-12-02T17:00:15.166586+00:00'
+  fetched_at: '2026-12-02T23:00:15.110407+00:00'
 - uid: 020fffdf8435f889@waw-calendars
   source: waw4free
   title: Nowe przygody dzieci z Bullerbyn
@@ -10543,7 +10261,7 @@ events:
   - dla dzieci
   - dla młodzieży
   - film
-  fetched_at: '2026-12-02T17:00:15.169029+00:00'
+  fetched_at: '2026-12-02T23:00:15.113418+00:00'
 - uid: 39fbf80dc8419532@waw-calendars
   source: waw4free
   title: Pewnego razu w Lodowej Krainie – spektakl dla dzieci 4+ [godz. 10:00 i 12:00]
@@ -10556,7 +10274,7 @@ events:
   categories:
   - dla dzieci
   - teatr
-  fetched_at: '2026-12-02T17:00:15.162234+00:00'
+  fetched_at: '2026-12-02T23:00:15.105673+00:00'
 - uid: 06593078cb44f027@waw-calendars
   source: waw4free
   title: RODZINNA NIEDZIELA | ŚWIAT GIGA KLOCKÓW
@@ -10571,7 +10289,7 @@ events:
   - impreza
   - sport
   - inne
-  fetched_at: '2026-12-02T17:00:15.165625+00:00'
+  fetched_at: '2026-12-02T23:00:15.109437+00:00'
 - uid: ef532b4d76b3a9a8@waw-calendars
   source: waw4free
   title: Straszny spacer po Starówce
@@ -10583,7 +10301,7 @@ events:
   description: null
   categories:
   - spacer lub rower
-  fetched_at: '2026-12-02T17:00:15.168519+00:00'
+  fetched_at: '2026-12-02T23:00:15.112872+00:00'
 - uid: ad9659be87037fae@waw-calendars
   source: waw4free
   title: Ursynowskie Mikołajki w Arenie Ursynów
@@ -10598,7 +10316,7 @@ events:
   - impreza
   - teatr
   - warsztaty
-  fetched_at: '2026-12-02T17:00:15.164225+00:00'
+  fetched_at: '2026-12-02T23:00:15.107968+00:00'
 - uid: 4d35cc85e1aaadf8@waw-calendars
   source: waw4free
   title: Who belongs here? Forum Theatre MARGO
@@ -10612,7 +10330,7 @@ events:
   - teatr
   - inne
   - po angielsku
-  fetched_at: '2026-12-02T17:00:15.169519+00:00'
+  fetched_at: '2026-12-02T23:00:15.113958+00:00'
 - uid: 3d227e0160ec7ee8@waw-calendars
   source: waw4free
   title: Wigilijna Herbatka Sąsiedzka vol.3
@@ -10626,7 +10344,20 @@ events:
   - impreza
   - spotkanie
   - inne
-  fetched_at: '2026-12-02T17:00:15.168077+00:00'
+  fetched_at: '2026-12-02T23:00:15.111917+00:00'
+- uid: dd42c10a846a3a6c@waw-calendars
+  source: waw4free
+  title: Wnętrza pałacyku Biernackich i kościoła redemptorystów oraz PDT, pałacyk Michla i kolonia Wawelberga
+    [spacer Praskiej Ferajny]
+  start: '2026-12-13'
+  end: '2026-12-13'
+  all_day: true
+  location: Wola, Warszawa
+  url: https://waw4free.pl/wydarzenie-162777-wnetrza-palacyku-biernackich-i-kosciola-redemptorystow-oraz-pdt-palacyk-michla-i-kolonia-wawelberga-spacer-praskiej-ferajny
+  description: null
+  categories:
+  - spacer lub rower
+  fetched_at: '2026-12-02T23:00:15.114417+00:00'
 - uid: 8dcd0d30261feac5@waw-calendars
   source: waw4free
   title: Świąteczny Kiermasz Rękodzieła
@@ -10639,7 +10370,7 @@ events:
   categories:
   - targi, garażówka
   - warsztaty
-  fetched_at: '2026-12-02T17:00:15.163233+00:00'
+  fetched_at: '2026-12-02T23:00:15.106932+00:00'
 - uid: 603e7b9b0ec8b58d@waw-calendars
   source: waw4free
   title: '"Ciało, którego nie chcemy widzieć" | Spotkanie Tomasza Raczka z Dorotą Sumińską'
@@ -10651,7 +10382,7 @@ events:
   description: null
   categories:
   - spotkanie
-  fetched_at: '2026-12-02T17:00:18.502010+00:00'
+  fetched_at: '2026-12-02T23:00:16.057276+00:00'
 - uid: 4e9a62db042b7f82@waw-calendars
   source: waw4free
   title: Bezpiecznie w ciele – joga somatyczna
@@ -10664,7 +10395,7 @@ events:
   categories:
   - sport
   - warsztaty
-  fetched_at: '2026-12-02T17:00:18.499171+00:00'
+  fetched_at: '2026-12-02T23:00:16.055049+00:00'
 - uid: bdce27d5a41311d7@waw-calendars
   source: waw4free
   title: Cyberbezpieczeństwo - wykład
@@ -10677,7 +10408,7 @@ events:
   categories:
   - dla seniorów
   - wykład
-  fetched_at: '2026-12-02T17:00:18.500848+00:00'
+  fetched_at: '2026-12-02T23:00:16.056352+00:00'
 - uid: 03e5f36888d7a3ea@waw-calendars
   source: waw4free
   title: 'Jak zacząć z dzieckiem na nartach: bezpłatne warsztaty dla rodziców'
@@ -10690,7 +10421,7 @@ events:
   categories:
   - sport
   - warsztaty
-  fetched_at: '2026-12-02T17:00:18.501306+00:00'
+  fetched_at: '2026-12-02T23:00:16.056831+00:00'
 - uid: d4f185b7d445783a@waw-calendars
   source: waw4free
   title: 'Kolażowa Antologia Poezji: Wiersze (nie)wybrane'
@@ -10705,7 +10436,7 @@ events:
   - spotkanie
   - warsztaty
   - inne
-  fetched_at: '2026-12-02T17:00:18.500356+00:00'
+  fetched_at: '2026-12-02T23:00:16.055873+00:00'
 - uid: 675c0e1d82235cd2@waw-calendars
   source: waw4free
   title: Koncert "Gospel na święta"
@@ -10717,7 +10448,7 @@ events:
   description: null
   categories:
   - koncert
-  fetched_at: '2026-12-02T17:00:18.502683+00:00'
+  fetched_at: '2026-12-02T23:00:16.057735+00:00'
 - uid: 3942332a67088524@waw-calendars
   source: waw4free
   title: Stand Up Open Mic w Arcade Bee Hala Koszyki x Wydarzenia Komediowe
@@ -10729,7 +10460,7 @@ events:
   description: null
   categories:
   - stand-up, kabaret, impro
-  fetched_at: '2026-12-02T17:00:18.503642+00:00'
+  fetched_at: '2026-12-02T23:00:16.058174+00:00'
 - uid: 1eba83fe7b5da8b8@waw-calendars
   source: waw4free
   title: STED. ŻYCIE TO NIE TEATR
@@ -10753,7 +10484,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:18.998294+00:00'
+  fetched_at: '2026-12-02T23:00:16.685196+00:00'
 - uid: c922669551de3587@waw-calendars
   source: waw4free
   title: 'Klub literacki "Po sąsiedzku": Walerian Pidmohylny "Maleńki dramat"'
@@ -10765,7 +10496,7 @@ events:
   description: null
   categories:
   - spotkanie
-  fetched_at: '2026-12-02T17:00:18.999184+00:00'
+  fetched_at: '2026-12-02T23:00:16.686100+00:00'
 - uid: 462e7e4895c928f9@waw-calendars
   source: waw4free
   title: Od sąsiada do sąsiada – sąsiedzka kolacja międzykulturowa
@@ -10777,7 +10508,7 @@ events:
   description: null
   categories:
   - spotkanie
-  fetched_at: '2026-12-02T17:00:18.997869+00:00'
+  fetched_at: '2026-12-02T23:00:16.684767+00:00'
 - uid: 93c9a760398a8fc7@waw-calendars
   source: waw4free
   title: Oddech od smartfona - Warsztaty Kaligraficzne
@@ -10789,7 +10520,7 @@ events:
   description: null
   categories:
   - warsztaty
-  fetched_at: '2026-12-02T17:00:18.997432+00:00'
+  fetched_at: '2026-12-02T23:00:16.684285+00:00'
 - uid: 42426a32edf5f8f3@waw-calendars
   source: waw4free
   title: Pokaz immersyjny z Polski do miliona światów
@@ -10820,7 +10551,7 @@ events:
   - spotkanie
   - teatr
   - inne
-  fetched_at: '2026-12-02T17:00:18.996488+00:00'
+  fetched_at: '2026-12-02T23:00:16.683357+00:00'
 - uid: d65c1e7c1e89a325@waw-calendars
   source: waw4free
   title: Rodzinne zajęcia koszykarskie
@@ -10835,7 +10566,7 @@ events:
   - dla młodzieży
   - sport
   - warsztaty
-  fetched_at: '2026-12-02T17:00:18.999698+00:00'
+  fetched_at: '2026-12-02T23:00:16.686635+00:00'
 - uid: 23c1131955afef6f@waw-calendars
   source: waw4free
   title: Spektakl „Blamaż klimatyczny. Historia inspirowana Opowieścią Wigilijną" [godz. 9:30, 11:00 i
@@ -10850,7 +10581,7 @@ events:
   - dla dzieci
   - dla młodzieży
   - teatr
-  fetched_at: '2026-12-02T17:00:18.995550+00:00'
+  fetched_at: '2026-12-02T23:00:16.682426+00:00'
 - uid: a8186ecd48986094@waw-calendars
   source: waw4free
   title: Spotkania grupy warszawskich dziewiarek
@@ -10863,7 +10594,7 @@ events:
   categories:
   - spotkanie
   - inne
-  fetched_at: '2026-12-02T17:00:18.996993+00:00'
+  fetched_at: '2026-12-02T23:00:16.683842+00:00'
 - uid: 6b16307ddaa69cd7@waw-calendars
   source: waw4free
   title: Spotlight Tuesday / ONI
@@ -10876,7 +10607,7 @@ events:
   categories:
   - koncert
   - po angielsku
-  fetched_at: '2026-12-02T17:00:19.000161+00:00'
+  fetched_at: '2026-12-02T23:00:16.687105+00:00'
 - uid: 877f77c6c6c35cba@waw-calendars
   source: waw4free
   title: Stand Up Open Mic | Uwaga! Żarty! vol. 31 | New Vegas Ursynów
@@ -10888,7 +10619,168 @@ events:
   description: null
   categories:
   - stand-up, kabaret, impro
-  fetched_at: '2026-12-02T17:00:18.998755+00:00'
+  fetched_at: '2026-12-02T23:00:16.685640+00:00'
+- uid: 9551fd2c1c8447a5@waw-calendars
+  source: waw4free
+  title: Bezpłatne warsztaty z Gimnastyki Umysłu dla dorosłych
+  start: '2026-12-16'
+  end: '2026-12-16'
+  all_day: true
+  location: Ursynów, Warszawa
+  url: https://waw4free.pl/wydarzenie-161575-bezplatne-warsztaty-z-gimnastyki-umyslu-dla-doroslych
+  description: null
+  categories:
+  - warsztaty
+  fetched_at: '2026-12-02T23:00:17.605502+00:00'
+- uid: e779fcbe41848e65@waw-calendars
+  source: waw4free
+  title: 'Dyskusyjny Klub Książki: Toshikazu Kawaguchi - „Zanim wystygnie kawa"'
+  start: '2026-12-16'
+  end: '2026-12-16'
+  all_day: true
+  location: Wola, Warszawa
+  url: https://waw4free.pl/wydarzenie-162353-dyskusyjny-klub-ksiazki-toshikazu-kawaguchi-zanim-wystygnie-kawa
+  description: null
+  categories:
+  - dla seniorów
+  - spotkanie
+  - inne
+  fetched_at: '2026-12-02T23:00:17.603670+00:00'
+- uid: 7c858f7bd08d40c7@waw-calendars
+  source: waw4free
+  title: Konferencja podsumowująca program "Przedsiębiorczy Targówek"
+  start: '2026-12-16'
+  end: '2026-12-16'
+  all_day: true
+  location: Targówek, Warszawa
+  url: https://waw4free.pl/wydarzenie-162731-konferencja-podsumowujaca-program-przedsiebiorczy-targowek
+  description: null
+  categories:
+  - spotkanie
+  - wykład
+  fetched_at: '2026-12-02T23:00:17.602689+00:00'
+- uid: 5cd62459d938af5e@waw-calendars
+  source: waw4free
+  title: 'Literacki Podwieczorek z Tradycją: Świąteczny Makowiec'
+  start: '2026-12-16'
+  end: '2026-12-16'
+  all_day: true
+  location: Wawer, Warszawa
+  url: https://waw4free.pl/wydarzenie-162377-literacki-podwieczorek-z-tradycja-swiateczny-makowiec
+  description: null
+  categories:
+  - spotkanie
+  - warsztaty
+  - inne
+  fetched_at: '2026-12-02T23:00:17.601281+00:00'
+- uid: ec16713a2a1e56f6@waw-calendars
+  source: waw4free
+  title: Mama i Bobas w Murowance
+  start: '2026-12-16'
+  end: '2026-12-16'
+  all_day: true
+  location: Wawer, Warszawa
+  url: https://waw4free.pl/wydarzenie-162371-mama-i-bobas-w-murowance
+  description: null
+  categories:
+  - dla dzieci
+  - spotkanie
+  - inne
+  fetched_at: '2026-12-02T23:00:17.600784+00:00'
+- uid: bc12c0e98f71fe30@waw-calendars
+  source: waw4free
+  title: Spektakl „Blamaż klimatyczny. Historia inspirowana Opowieścią Wigilijną" [godz. 9:30, 11:00 i
+    12:30]
+  start: '2026-12-16'
+  end: '2026-12-16'
+  all_day: true
+  location: Bielany, Warszawa
+  url: https://waw4free.pl/wydarzenie-159847-spektakl-blamaz-klimatyczny-historia-inspirowana-opowiescia-wigilijna-godz-9-30-11-00-i-12-30
+  description: null
+  categories:
+  - dla dzieci
+  - dla młodzieży
+  - teatr
+  fetched_at: '2026-12-02T23:00:17.600000+00:00'
+- uid: 15c09e9053223f50@waw-calendars
+  source: waw4free
+  title: Spotkanie wokół książki „Wyprawa do krainy dziadków”
+  start: '2026-12-16'
+  end: '2026-12-16'
+  all_day: true
+  location: Śródmieście, Warszawa
+  url: https://waw4free.pl/wydarzenie-162103-spotkanie-wokol-ksiazki-wyprawa-do-krainy-dziadkow
+  description: null
+  categories:
+  - spotkanie
+  - warsztaty
+  fetched_at: '2026-12-02T23:00:17.603157+00:00'
+- uid: bfd3a62a60dfbb30@waw-calendars
+  source: waw4free
+  title: Sąsiedzkie Smaki Świąt | Sąsiedzkie lepienie pierogów
+  start: '2026-12-16'
+  end: '2026-12-16'
+  all_day: true
+  location: Wola, Warszawa
+  url: https://waw4free.pl/wydarzenie-162521-sasiedzkie-smaki-swiat-sasiedzkie-lepienie-pierogow
+  description: null
+  categories:
+  - warsztaty
+  fetched_at: '2026-12-02T23:00:17.601715+00:00'
+- uid: c0898e1c5221c9f1@waw-calendars
+  source: waw4free
+  title: 'W poszukiwaniu domu: migracja, prawa i życie w wielokulturowym społeczeństwie // У пошуках дому:
+    міграція, права та життя в багатокультурному суспільстві'
+  start: '2026-12-16'
+  end: '2026-12-16'
+  all_day: true
+  location: Śródmieście, Warszawa
+  url: https://waw4free.pl/wydarzenie-162505-w-poszukiwaniu-domu-migracja-prawa-i-zycie-w-wielokulturowym-spoleczenstwie
+  description: null
+  categories:
+  - wykład
+  - wystawa
+  - po ukraińsku
+  fetched_at: '2026-12-02T23:00:17.602210+00:00'
+- uid: c0d6e31883812e34@waw-calendars
+  source: waw4free
+  title: WARSZTATY FOTOGRAFICZNE - GUMA DWUCHROMIANOWA
+  start: '2026-12-16'
+  end: '2026-12-16'
+  all_day: true
+  location: Śródmieście, Warszawa
+  url: https://waw4free.pl/wydarzenie-162694-warsztaty-fotograficzne-guma-dwuchromianowa
+  description: null
+  categories:
+  - warsztaty
+  - wykład
+  fetched_at: '2026-12-02T23:00:17.605072+00:00'
+- uid: bb82c0912c11caa8@waw-calendars
+  source: waw4free
+  title: Wielokulturowa Gwiazdka Sąsiedzka
+  start: '2026-12-16'
+  end: '2026-12-16'
+  all_day: true
+  location: Ochota, Warszawa
+  url: https://waw4free.pl/wydarzenie-162728-wielokulturowa-gwiazdka-sasiedzka
+  description: null
+  categories:
+  - impreza
+  - spotkanie
+  - po angielsku
+  fetched_at: '2026-12-02T23:00:17.604169+00:00'
+- uid: ef227f6eab3a0766@waw-calendars
+  source: waw4free
+  title: Zatańczmy Razem - wieczorny taniec dla kobiet
+  start: '2026-12-16'
+  end: '2026-12-16'
+  all_day: true
+  location: Wola, Warszawa
+  url: https://waw4free.pl/wydarzenie-162591-zatanczmy-razem-wieczorny-taniec-dla-kobiet
+  description: null
+  categories:
+  - warsztaty
+  fetched_at: '2026-12-02T23:00:17.604604+00:00'
 - uid: 85826c47de357fce@waw-calendars
   source: waw4free
   title: Urzecze. Wzory zakorzenione
@@ -11553,6 +11445,20 @@ events:
   categories:
   - stand-up, kabaret, impro
   fetched_at: '2026-10-30T17:00:06.945194+00:00'
+- uid: 5e758ab636106a4d@waw-calendars
+  source: waw4free
+  title: '"Ptaszanki, czyli ptasie rymowanki" - spotkanie dla dzieci z Marią Mazińską i Piotrem Tomaszewskim'
+  start: null
+  end: null
+  all_day: true
+  location: null
+  url: https://waw4free.pl/wydarzenie-162179-ptaszanki-czyli-ptasie-rymowanki-spotkanie-dla-dzieci-z-maria-mazinska-i-piotrem-tomaszewskim
+  description: null
+  categories:
+  - dla dzieci
+  - dla młodzieży
+  - spotkanie
+  fetched_at: '2026-12-02T23:00:10.087187+00:00'
 - uid: d9d951557ca4915a@waw-calendars
   source: waw4free
   title: '"Revolting Rhymes & Dirty Beasts" - muzyka do poezji Roalda Dahla'
@@ -12971,6 +12877,18 @@ events:
   categories:
   - koncert
   fetched_at: '2026-10-18T16:00:07.549546+00:00'
+- uid: 6431e6ea8ccfd820@waw-calendars
+  source: waw4free
+  title: A miało być, miało się zdarzyć, niemalże przepadło
+  start: null
+  end: null
+  all_day: true
+  location: Śródmieście, Warszawa
+  url: https://waw4free.pl/wydarzenie-162512-a-mialo-byc-mialo-sie-zdarzyc-niemalze-przepadlo
+  description: null
+  categories:
+  - wystawa
+  fetched_at: '2026-12-02T23:00:10.094596+00:00'
 - uid: f72b876bb99b6a6e@waw-calendars
   source: waw4free
   title: ABC sztuki przetrwania – warsztaty z budowania schronień
@@ -13033,6 +12951,19 @@ events:
   categories:
   - spacer lub rower
   fetched_at: '2026-10-04T16:00:07.285138+00:00'
+- uid: cac813287bccbb9f@waw-calendars
+  source: waw4free
+  title: Adaptacja w przedszkolu/żłobku
+  start: null
+  end: null
+  all_day: true
+  location: Targówek, Warszawa
+  url: https://waw4free.pl/wydarzenie-162442-adaptacja-w-przedszkolu-zlobku
+  description: null
+  categories:
+  - warsztaty
+  - wykład
+  fetched_at: '2026-12-02T23:00:10.070854+00:00'
 - uid: c57c94fc14591785@waw-calendars
   source: waw4free
   title: Adaptacja w przedszkolu/żłobku
@@ -14183,6 +14114,19 @@ events:
   categories:
   - spacer lub rower
   fetched_at: '2026-09-26T16:00:08.355932+00:00'
+- uid: bdf07b020b7b518f@waw-calendars
+  source: waw4free
+  title: 'ARCHIWUM PODWÓREK | WYDARZENIA: Włóczęga po bazarach, podwórkach i zaułkach. Warszawa ukryta'
+  start: null
+  end: null
+  all_day: true
+  location: Śródmieście, Warszawa
+  url: https://waw4free.pl/wydarzenie-162465-archiwum-podworek-wydarzenia-wloczega-po-bazarach-podworkach-i-zaulkach-warszawa-ukryta
+  description: null
+  categories:
+  - spotkanie
+  - wykład
+  fetched_at: '2026-12-02T23:00:10.093614+00:00'
 - uid: 807d192d7727a93c@waw-calendars
   source: waw4free
   title: Archiwyprawa po świecie, Europie i Polsce. Spotkanie z Robertem Koniecznym i Tomaszem Malkowskim
@@ -14798,6 +14742,18 @@ events:
   categories:
   - koncert
   fetched_at: '2026-08-27T16:00:08.964688+00:00'
+- uid: 613b4c181cb84e25@waw-calendars
+  source: waw4free
+  title: Bardzo Kulturalny Czwartek – koncert „Melodie pachnące świętami”
+  start: null
+  end: null
+  all_day: true
+  location: Wola, Warszawa
+  url: https://waw4free.pl/wydarzenie-161799-bardzo-kulturalny-czwartek-koncert-melodie-pachnace-swietami
+  description: null
+  categories:
+  - koncert
+  fetched_at: '2026-12-02T23:00:10.089911+00:00'
 - uid: af5ca77e21df2895@waw-calendars
   source: waw4free
   title: 'Bardzo Kulturalny Czwartek: koncert „Cztery żywioły”'
@@ -15869,6 +15825,20 @@ events:
   - sport
   - warsztaty
   fetched_at: '2026-09-27T16:00:07.221641+00:00'
+- uid: 09bb9fb9b2af0ebc@waw-calendars
+  source: waw4free
+  title: Bezpłatne zajęcia z badmintona dla mieszkańców Bemowa
+  start: null
+  end: null
+  all_day: true
+  location: Bemowo, Warszawa
+  url: https://waw4free.pl/wydarzenie-162016-bezplatne-zajecia-z-badmintona-dla-mieszkancow-bemowa
+  description: null
+  categories:
+  - dla dzieci
+  - dla młodzieży
+  - warsztaty
+  fetched_at: '2026-12-02T23:00:10.097842+00:00'
 - uid: 22281004826c3cbd@waw-calendars
   source: waw4free
   title: Bezpłatne zajęcia z samoobrony dla kobiet
@@ -16003,6 +15973,18 @@ events:
   - sport
   - warsztaty
   fetched_at: '2026-08-27T16:00:08.974280+00:00'
+- uid: 08245ef0d2552a71@waw-calendars
+  source: waw4free
+  title: Bezpłatny kurs medytacji Sahadźa Joga
+  start: null
+  end: null
+  all_day: true
+  location: Ochota, Warszawa
+  url: https://waw4free.pl/wydarzenie-152923-bezplatny-kurs-medytacji-sahadza-joga
+  description: null
+  categories:
+  - inne
+  fetched_at: '2026-12-02T23:00:10.088101+00:00'
 - uid: 25f7f50972c2d5bf@waw-calendars
   source: waw4free
   title: Bezpłatny kurs obsługi smartfonów dla seniorów 60+
@@ -19034,6 +19016,31 @@ events:
   categories:
   - wystawa
   fetched_at: '2026-10-29T17:00:07.748426+00:00'
+- uid: b9733ad230657e62@waw-calendars
+  source: waw4free
+  title: Czwartkowe oprowadzania po aktualnych wystawach Zachęty [godz. 12:15 i 17:30]
+  start: null
+  end: null
+  all_day: true
+  location: Śródmieście, Warszawa
+  url: https://waw4free.pl/wydarzenie-138452-czwartkowe-oprowadzania-po-aktualnych-wystawach-zachety-godz-12-15-i-17-30
+  description: null
+  categories:
+  - wystawa
+  fetched_at: '2026-12-02T23:00:10.076659+00:00'
+- uid: 042c5e48026cad6f@waw-calendars
+  source: waw4free
+  title: Czwartkowe seanse filmowe dla seniorów w Wilanowie - "Amadeusz"
+  start: null
+  end: null
+  all_day: true
+  location: Wilanów, Warszawa
+  url: https://waw4free.pl/wydarzenie-160709-czwartkowe-seanse-filmowe-dla-seniorow-w-wilanowie-amadeusz
+  description: null
+  categories:
+  - dla seniorów
+  - film
+  fetched_at: '2026-12-02T23:00:10.078505+00:00'
 - uid: cdf6ee843dcc3c0a@waw-calendars
   source: waw4free
   title: Czwartkowe seanse filmowe dla seniorów w Wilanowie - "Dwaj zgryźliwi tetrycy"
@@ -19661,7 +19668,7 @@ events:
   url: https://waw4free.pl/informacja-1325-darmowe-lodowiska-w-warszawie
   description: null
   categories: []
-  fetched_at: '2026-12-02T17:00:19.002215+00:00'
+  fetched_at: '2026-12-02T23:00:17.607561+00:00'
 - uid: 59404a78cf8e838f@waw-calendars
   source: waw4free
   title: DARMOWE OTWARTE WARSZTATY DJ-SKIE by WSDJ Studio
@@ -19735,7 +19742,7 @@ events:
   url: https://waw4free.pl/informacja-1095-darmowy-coworking-w-warszawie
   description: null
   categories: []
-  fetched_at: '2026-12-02T17:00:19.002546+00:00'
+  fetched_at: '2026-12-02T23:00:17.607824+00:00'
 - uid: 06fd71df077d3657@waw-calendars
   source: waw4free
   title: Darmowy dyżur krawcowej
@@ -20226,6 +20233,20 @@ events:
   - dla młodzieży
   - sport
   fetched_at: '2026-10-25T17:00:16.678308+00:00'
+- uid: a7f8cbb8e27cec3d@waw-calendars
+  source: waw4free
+  title: DNI OTWARTE musicalu - BEZPŁATNE ZAJĘCIA DLA DZIECI I MŁODZIEŻY W WIEKU 6-17 LAT
+  start: null
+  end: null
+  all_day: true
+  location: Mokotów, Warszawa
+  url: https://waw4free.pl/wydarzenie-162372-dni-otwarte-musicalu-bezplatne-zajecia-dla-dzieci-i-mlodziezy-w-wieku-6-17-lat
+  description: null
+  categories:
+  - dla dzieci
+  - dla młodzieży
+  - warsztaty
+  fetched_at: '2026-12-02T23:00:10.077629+00:00'
 - uid: 010de96826ab06d4@waw-calendars
   source: waw4free
   title: Dni Profilaktyki Nowotworów Jamy Ustnej
@@ -21059,6 +21080,18 @@ events:
   - spotkanie
   - inne
   fetched_at: '2026-11-05T17:00:06.691840+00:00'
+- uid: d8009983aa0f2f78@waw-calendars
+  source: waw4free
+  title: Dyskusja DLACZĘGO UCZUCIA WYGASAJĄ? JAK BÓG ZAPLANOWAŁ RELACJĘ?
+  start: null
+  end: null
+  all_day: true
+  location: Śródmieście, Warszawa
+  url: https://waw4free.pl/wydarzenie-162729-dyskusja-dlaczego-uczucia-wygasaja-jak-bog-zaplanowal-relacje
+  description: null
+  categories:
+  - inne
+  fetched_at: '2026-12-02T23:00:10.100205+00:00'
 - uid: 0d9ad486aeb894d2@waw-calendars
   source: waw4free
   title: Dyskusja o dziedzictwie alkoholizmu i nałogach | Nie czynię tego, co chcę, ale to, czego nienawidzę
@@ -22150,7 +22183,7 @@ events:
   url: https://waw4free.pl/w-warszawie-za-darmo-dzisiaj
   description: null
   categories: []
-  fetched_at: '2026-12-02T17:00:19.000937+00:00'
+  fetched_at: '2026-12-02T23:00:17.606266+00:00'
 - uid: 5c174a200bf3a525@waw-calendars
   source: waw4free
   title: Dzięcioł (z prelekcją)
@@ -24039,6 +24072,20 @@ events:
   categories:
   - warsztaty
   fetched_at: '2026-11-20T17:00:09.761381+00:00'
+- uid: 0b649978e3d9ba2d@waw-calendars
+  source: waw4free
+  title: Forge cafe
+  start: null
+  end: null
+  all_day: true
+  location: Praga-Południe, Warszawa
+  url: https://waw4free.pl/wydarzenie-162550-forge-cafe
+  description: null
+  categories:
+  - dla młodzieży
+  - spotkanie
+  - inne
+  fetched_at: '2026-12-02T23:00:10.083150+00:00'
 - uid: 4a5968f5051a7c27@waw-calendars
   source: waw4free
   title: Forge cafe
@@ -24949,6 +24996,19 @@ events:
   - sport
   - spotkanie
   fetched_at: '2026-11-28T17:00:06.719506+00:00'
+- uid: 2706ee6bdddef188@waw-calendars
+  source: waw4free
+  title: Gimnastyka usprawniająca stawy i kręgosłup, rozciągająca, modelująca sylwetkę
+  start: null
+  end: null
+  all_day: true
+  location: Praga-Południe, Warszawa
+  url: https://waw4free.pl/wydarzenie-151243-gimnastyka-usprawniajaca-stawy-i-kregoslup-rozciagajaca-modelujaca-sylwetke
+  description: null
+  categories:
+  - dla seniorów
+  - sport
+  fetched_at: '2026-12-02T23:00:10.075642+00:00'
 - uid: 7fd5411be96f9085@waw-calendars
   source: waw4free
   title: Gmach! Wokół Pałacu Kultury i Nauki. Spacer z przewodnikiem
@@ -26622,6 +26682,18 @@ events:
   categories:
   - reklama
   fetched_at: '2026-09-27T16:00:07.210216+00:00'
+- uid: e4b0af480da2aa87@waw-calendars
+  source: waw4free
+  title: IMPREZOWE CZWARTKI Z DJ-EM
+  start: null
+  end: null
+  all_day: true
+  location: Praga-Północ, Warszawa
+  url: https://waw4free.pl/wydarzenie-157667-imprezowe-czwartki-z-dj-em
+  description: null
+  categories:
+  - impreza
+  fetched_at: '2026-12-02T23:00:10.100639+00:00'
 - uid: f3cc042ec119c426@waw-calendars
   source: waw4free
   title: Impro BEZ - Otwarty Teatr Improwizowany w Radio Telewizja
@@ -26784,7 +26856,7 @@ events:
   url: https://waw4free.pl/informacje
   description: null
   categories: []
-  fetched_at: '2026-12-02T17:00:19.001187+00:00'
+  fetched_at: '2026-12-02T23:00:17.606528+00:00'
 - uid: fbe5cf3c21673583@waw-calendars
   source: waw4free
   title: INNE STRONY & MISZKA - wspólne czytanie książek i dj set
@@ -29143,7 +29215,7 @@ events:
   url: https://m.me/j/AbaeNYWhNzCEDoJm/
   description: null
   categories: []
-  fetched_at: '2026-12-02T17:00:19.001963+00:00'
+  fetched_at: '2026-12-02T23:00:17.607301+00:00'
 - uid: 2c17ddb613734582@waw-calendars
   source: waw4free
   title: KAPELANI POWSTANIA WARSZAWSKIEGO. HISTORIA O. JÓZEFA WARSZAWSKIEGO SI
@@ -29346,6 +29418,21 @@ events:
   categories:
   - impreza
   fetched_at: '2026-08-22T16:00:08.905642+00:00'
+- uid: 2dd28b40841e7486@waw-calendars
+  source: waw4free
+  title: Kid Book Club
+  start: null
+  end: null
+  all_day: true
+  location: Praga-Południe, Warszawa
+  url: https://waw4free.pl/wydarzenie-159387-kid-book-club
+  description: null
+  categories:
+  - dla dzieci
+  - dla młodzieży
+  - spotkanie
+  - po angielsku
+  fetched_at: '2026-12-02T23:00:10.086664+00:00'
 - uid: 039e8e4604c91bf8@waw-calendars
   source: waw4free
   title: Kid Book Club
@@ -30432,6 +30519,19 @@ events:
   - spotkanie
   - inne
   fetched_at: '2026-08-26T16:00:09.187894+00:00'
+- uid: d997488e18fdd8aa@waw-calendars
+  source: waw4free
+  title: Klub Podróżnika "W 80 dni dookoła..." - Z Polski do Japonii – 27 miesięcy kamperem przez Azję
+  start: null
+  end: null
+  all_day: true
+  location: null
+  url: https://waw4free.pl/wydarzenie-162295-klub-podroznika-w-80-dni-dookola-z-polski-do-japonii-27-miesiecy-kamperem-przez-azje
+  description: null
+  categories:
+  - slajdowisko
+  - wykład
+  fetched_at: '2026-12-02T23:00:10.099279+00:00'
 - uid: 405b7e1ee252b265@waw-calendars
   source: waw4free
   title: Klub Podróżnika - Kambodża
@@ -31979,6 +32079,18 @@ events:
   - dla młodzieży
   - koncert
   fetched_at: '2026-09-05T16:00:08.130911+00:00'
+- uid: e8532821f86ed057@waw-calendars
+  source: waw4free
+  title: Koncert serdeczny
+  start: null
+  end: null
+  all_day: true
+  location: Praga-Południe, Warszawa
+  url: https://waw4free.pl/wydarzenie-162568-koncert-serdeczny
+  description: null
+  categories:
+  - koncert
+  fetched_at: '2026-12-02T23:00:10.095986+00:00'
 - uid: 7327cf70f7188da0@waw-calendars
   source: waw4free
   title: KONCERT SHALOM - ,,ŚPIEWAMY DLA AFRYKI"
@@ -36702,7 +36814,7 @@ events:
   url: https://waw4free.pl/miejsca
   description: null
   categories: []
-  fetched_at: '2026-12-02T17:00:19.001448+00:00'
+  fetched_at: '2026-12-02T23:00:17.606794+00:00'
 - uid: b637c2a9ec31adda@waw-calendars
   source: waw4free
   title: Mieszkać tanio i wspólnie - rozwój spółdzielczości lokatorskiej w Polsce
@@ -37178,6 +37290,23 @@ events:
   - warsztaty
   - inne
   fetched_at: '2026-09-20T16:00:07.771192+00:00'
+- uid: 6629149cd98adfbe@waw-calendars
+  source: waw4free
+  title: Międzypokoleniowa Sielecka Gwiazdka w Teatrze BAZA
+  start: null
+  end: null
+  all_day: true
+  location: Mokotów, Warszawa
+  url: https://waw4free.pl/wydarzenie-162224-miedzypokoleniowa-sielecka-gwiazdka-w-teatrze-baza
+  description: null
+  categories:
+  - dla dzieci
+  - dla młodzieży
+  - dla seniorów
+  - impreza
+  - spotkanie
+  - teatr
+  fetched_at: '2026-12-02T23:00:10.080456+00:00'
 - uid: 7e8bdbf231b39b5d@waw-calendars
   source: waw4free
   title: Międzypokoleniowe warsztaty quillingu
@@ -38060,7 +38189,7 @@ events:
   fetched_at: '2026-11-17T17:00:09.844631+00:00'
 - uid: b4c14530ae15478c@waw-calendars
   source: waw4free
-  title: Muzea ze wstępem wolnym we wtorki
+  title: Muzea ze wstępem wolnym we środy
   start: null
   end: null
   all_day: true
@@ -38068,7 +38197,7 @@ events:
   url: https://waw4free.pl/wstep-wolny
   description: null
   categories: []
-  fetched_at: '2026-12-02T17:00:19.000425+00:00'
+  fetched_at: '2026-12-02T23:00:17.605764+00:00'
 - uid: 68fe06086f11d036@waw-calendars
   source: waw4free
   title: Muzeum Bielan - warsztaty z mieszkańcami
@@ -39574,7 +39703,7 @@ events:
   url: https://waw4free.pl/newsletter
   description: null
   categories: []
-  fetched_at: '2026-12-02T17:00:19.001701+00:00'
+  fetched_at: '2026-12-02T23:00:17.607048+00:00'
 - uid: 7661cfde476224ce@waw-calendars
   source: waw4free
   title: Nicponie - koncert warszawskiej kapeli podwórkowej
@@ -41863,6 +41992,22 @@ events:
   categories:
   - spacer lub rower
   fetched_at: '2026-10-18T16:00:07.551305+00:00'
+- uid: 429521c323fc9eb8@waw-calendars
+  source: waw4free
+  title: Ogólnopolska Scena Prezentacji Artystycznych Realizacji OSPAR 2026
+  start: null
+  end: null
+  all_day: true
+  location: Ochota, Warszawa
+  url: https://waw4free.pl/wydarzenie-162554-ogolnopolska-scena-prezentacji-artystycznych-realizacji-ospar-2026
+  description: null
+  categories:
+  - impreza
+  - koncert
+  - targi, garażówka
+  - teatr
+  - inne
+  fetched_at: '2026-12-02T23:00:10.073667+00:00'
 - uid: efd67a2ec639f9b1@waw-calendars
   source: waw4free
   title: Ogólnopolskie Spotkanie Dzieci w Niepokalanowie
@@ -51458,6 +51603,19 @@ events:
   - dla dzieci
   - warsztaty
   fetched_at: '2026-10-24T16:00:09.129355+00:00'
+- uid: 81638b991cca3b8e@waw-calendars
+  source: waw4free
+  title: Samoregulacja - jak wspierać dziecko w przeżywaniu złości
+  start: null
+  end: null
+  all_day: true
+  location: Targówek, Warszawa
+  url: https://waw4free.pl/wydarzenie-162686-samoregulacja-jak-wspierac-dziecko-w-przezywaniu-zlosci
+  description: null
+  categories:
+  - warsztaty
+  - wykład
+  fetched_at: '2026-12-02T23:00:10.084004+00:00'
 - uid: ba6d4dbce75bf346@waw-calendars
   source: waw4free
   title: Samoregulacja i rozwój emocjonalny nastolatka – warsztaty dla rodziców
@@ -51678,6 +51836,18 @@ events:
   categories:
   - reklama
   fetched_at: '2026-11-24T17:00:09.984780+00:00'
+- uid: e854108972401448@waw-calendars
+  source: waw4free
+  title: Seans dostępny | „Ewa chce spać”
+  start: null
+  end: null
+  all_day: true
+  location: Mokotów, Warszawa
+  url: https://waw4free.pl/wydarzenie-162537-seans-dostepny-ewa-chce-spac
+  description: null
+  categories:
+  - film
+  fetched_at: '2026-12-02T23:00:10.095086+00:00'
 - uid: 747e1af24c4edaf8@waw-calendars
   source: waw4free
   title: Seans filmowy „Lalka” dla seniorów z Bemowa
@@ -55208,6 +55378,19 @@ events:
   categories:
   - spacer lub rower
   fetched_at: '2026-08-29T16:00:08.970337+00:00'
+- uid: 621fc10c2dcb39f1@waw-calendars
+  source: waw4free
+  title: Spacery sensoryczne po Mokotowie
+  start: null
+  end: null
+  all_day: true
+  location: Mokotów, Warszawa
+  url: https://waw4free.pl/wydarzenie-161483-spacery-sensoryczne-po-mokotowie
+  description: null
+  categories:
+  - dla seniorów
+  - spacer lub rower
+  fetched_at: '2026-12-02T23:00:10.074541+00:00'
 - uid: 3a4aad833bd18bba@waw-calendars
   source: waw4free
   title: Spacery Varsavianistycze I Kultura na Pradze Południe
@@ -56375,6 +56558,18 @@ events:
   - spotkanie
   - inne
   fetched_at: '2026-09-22T16:00:07.725998+00:00'
+- uid: bbea46e09f09a6fc@waw-calendars
+  source: waw4free
+  title: Spotkania pasjonatów szydełka i drutów - MAL
+  start: null
+  end: null
+  all_day: true
+  location: Praga-Południe, Warszawa
+  url: https://waw4free.pl/wydarzenie-155780-spotkania-pasjonatow-szydelka-i-drutow-mal
+  description: null
+  categories:
+  - spotkanie
+  fetched_at: '2026-12-02T23:00:10.085792+00:00'
 - uid: b3fd735bc4125585@waw-calendars
   source: waw4free
   title: SPOTKANIA RODZICIELSKIE
@@ -57011,6 +57206,19 @@ events:
   categories:
   - spotkanie
   fetched_at: '2026-11-21T17:00:07.539524+00:00'
+- uid: a470a02ce28b23a5@waw-calendars
+  source: waw4free
+  title: Spotkanie autorskie z Sonią Bohosiewicz
+  start: null
+  end: null
+  all_day: true
+  location: Wola, Warszawa
+  url: https://waw4free.pl/wydarzenie-162368-spotkanie-autorskie-z-sonia-bohosiewicz
+  description: null
+  categories:
+  - spotkanie
+  - stand-up, kabaret, impro
+  fetched_at: '2026-12-02T23:00:10.092217+00:00'
 - uid: ad0ab1ed394faf2c@waw-calendars
   source: waw4free
   title: Spotkanie autorskie z Thomasem Melle
@@ -57320,6 +57528,18 @@ events:
   categories:
   - stand-up, kabaret, impro
   fetched_at: '2026-08-28T16:00:10.230016+00:00'
+- uid: e01a1c842bb25943@waw-calendars
+  source: waw4free
+  title: 'Spotkanie podróżnicze: Krakowie kochany, już trochę poznany'
+  start: null
+  end: null
+  all_day: true
+  location: Mokotów, Warszawa
+  url: https://waw4free.pl/wydarzenie-162618-spotkanie-podroznicze-krakowie-kochany-juz-troche-poznany
+  description: null
+  categories:
+  - slajdowisko
+  fetched_at: '2026-12-02T23:00:10.096898+00:00'
 - uid: 8b9cdd898c4062d9@waw-calendars
   source: waw4free
   title: 'Spotkanie podróżnicze: Michał Szulim: Wśród plemion Etiopii'
@@ -60018,6 +60238,19 @@ events:
   categories:
   - warsztaty
   fetched_at: '2026-11-27T17:00:07.949281+00:00'
+- uid: 49585b1a18df1516@waw-calendars
+  source: waw4free
+  title: Sztuka Wspólnoty
+  start: null
+  end: null
+  all_day: true
+  location: Śródmieście, Warszawa
+  url: https://waw4free.pl/wydarzenie-162607-sztuka-wspolnoty
+  description: null
+  categories:
+  - spotkanie
+  - inne
+  fetched_at: '2026-12-02T23:00:10.096457+00:00'
 - uid: 7b77978c7a6db058@waw-calendars
   source: waw4free
   title: Sztuka Wspólnoty
@@ -60233,6 +60466,18 @@ events:
   categories:
   - spotkanie
   fetched_at: '2026-08-20T16:00:09.938750+00:00'
+- uid: 9f52465906707d9f@waw-calendars
+  source: waw4free
+  title: SĄSIEDZKI KLUB FILMOWY
+  start: null
+  end: null
+  all_day: true
+  location: Wawer, Warszawa
+  url: https://waw4free.pl/wydarzenie-162370-sasiedzki-klub-filmowy
+  description: null
+  categories:
+  - film
+  fetched_at: '2026-12-02T23:00:10.092982+00:00'
 - uid: fa74482c1298e874@waw-calendars
   source: waw4free
   title: Sąsiedzki Klub Filmowy - pokaz filmu niespodzianki
@@ -61931,6 +62176,18 @@ events:
   - spacer lub rower
   - inne
   fetched_at: '2026-09-26T16:00:08.338647+00:00'
+- uid: 37ee78b6dc0c0529@waw-calendars
+  source: waw4free
+  title: TeTryki & Gwardyja – koncert w Piwnej Beczce
+  start: null
+  end: null
+  all_day: true
+  location: Mokotów, Warszawa
+  url: https://waw4free.pl/wydarzenie-162604-tetryki-gwardyja-koncert-w-piwnej-beczce
+  description: null
+  categories:
+  - koncert
+  fetched_at: '2026-12-02T23:00:10.101075+00:00'
 - uid: 3f4a8ef219dc0bba@waw-calendars
   source: waw4free
   title: The Dating Show
@@ -62188,6 +62445,19 @@ events:
   - film
   - spotkanie
   fetched_at: '2026-11-21T17:00:07.543639+00:00'
+- uid: 9ff95ecca0b5977f@waw-calendars
+  source: waw4free
+  title: Towarzyski Quiz Podróżniczy
+  start: null
+  end: null
+  all_day: true
+  location: Śródmieście, Warszawa
+  url: https://waw4free.pl/wydarzenie-161379-towarzyski-quiz-podrozniczy
+  description: null
+  categories:
+  - spotkanie
+  - inne
+  fetched_at: '2026-12-02T23:00:10.098804+00:00'
 - uid: f01ab3246e967fe8@waw-calendars
   source: waw4free
   title: Towarzyski Quiz Podróżniczy
@@ -65813,6 +66083,19 @@ events:
   - dla młodzieży
   - warsztaty
   fetched_at: '2026-11-18T17:00:11.425645+00:00'
+- uid: b5767af3f9fb781f@waw-calendars
+  source: waw4free
+  title: Warsztat BleachArt 2-edycja
+  start: null
+  end: null
+  all_day: true
+  location: Praga-Południe, Warszawa
+  url: https://waw4free.pl/wydarzenie-161976-warsztat-bleachart-2-edycja
+  description: null
+  categories:
+  - dla młodzieży
+  - warsztaty
+  fetched_at: '2026-12-02T23:00:10.079382+00:00'
 - uid: 99618e5eafd9bf69@waw-calendars
   source: waw4free
   title: Warsztat Bransoletki z Muliny
@@ -67368,6 +67651,19 @@ events:
   categories:
   - warsztaty
   fetched_at: '2026-11-20T17:00:09.762280+00:00'
+- uid: fdb16c3e69a2b293@waw-calendars
+  source: waw4free
+  title: Warsztaty rękodzielnicze I Warszawska Akademia Seniora
+  start: null
+  end: null
+  all_day: true
+  location: Mokotów, Warszawa
+  url: https://waw4free.pl/wydarzenie-161216-warsztaty-rekodzielnicze-i-warszawska-akademia-seniora
+  description: null
+  categories:
+  - dla seniorów
+  - warsztaty
+  fetched_at: '2026-12-02T23:00:10.089045+00:00'
 - uid: e177f54474ba1531@waw-calendars
   source: waw4free
   title: Warsztaty Rękodzielnicze w Pół na Puł
@@ -68705,7 +69001,7 @@ events:
   url: https://waw4free.pl/wesprzyj
   description: null
   categories: []
-  fetched_at: '2026-12-02T17:00:19.002867+00:00'
+  fetched_at: '2026-12-02T23:00:17.608076+00:00'
 - uid: 76af8f593945b047@waw-calendars
   source: waw4free
   title: Westfield Summer Festival | Aktywacje dla dzieci z Fikołkami
@@ -71008,6 +71304,20 @@ events:
   - wykład
   - wystawa
   fetched_at: '2026-09-30T16:00:06.877529+00:00'
+- uid: 2302baf53ae3ba3f@waw-calendars
+  source: waw4free
+  title: Wykład "Tysiące kilometrów od wojny. Historia dzieci Pahiatua" oraz koncert zdolnych dzieci ze
+    szkoły muzycznej
+  start: null
+  end: null
+  all_day: true
+  location: Śródmieście, Warszawa
+  url: https://waw4free.pl/wydarzenie-162282-wyklad-tysiace-kilometrow-od-wojny-historia-dzieci-pahiatua-oraz-koncert-zdolnych-dzieci-ze-szkoly-muzycznej
+  description: null
+  categories:
+  - koncert
+  - wykład
+  fetched_at: '2026-12-02T23:00:10.091647+00:00'
 - uid: 387dd0814b57db0a@waw-calendars
   source: waw4free
   title: Wykład ABS – nowe spojrzenie na agresję sowiecką 1939 roku [godz. 11:00 i 13:00]
@@ -71105,6 +71415,18 @@ events:
   categories:
   - wykład
   fetched_at: '2026-11-14T17:00:06.640138+00:00'
+- uid: 67a2d5a1a3832780@waw-calendars
+  source: waw4free
+  title: WYKŁAD OTWARTY „Między świątecznym stołem a wielką historią, rzecz o dziejach śledzia”
+  start: null
+  end: null
+  all_day: true
+  location: Żoliborz, Warszawa
+  url: https://waw4free.pl/wydarzenie-162551-wyklad-otwarty-miedzy-swiatecznym-stolem-a-wielka-historia-rzecz-o-dziejach-sledzia
+  description: null
+  categories:
+  - wykład
+  fetched_at: '2026-12-02T23:00:10.095536+00:00'
 - uid: 4837f3e3b974b256@waw-calendars
   source: waw4free
   title: 'Wykład otwarty: Między Listą Przebojów „Trójki” a Jarocinem. Polski rock lat 80.'
@@ -71760,7 +72082,7 @@ events:
   url: https://waw4free.pl/?wydarzenia=10.12.2026&kategoria14=wystawy
   description: null
   categories: []
-  fetched_at: '2026-12-02T17:00:13.857578+00:00'
+  fetched_at: '2026-12-02T23:00:13.741924+00:00'
 - uid: abda0835e55db658@waw-calendars
   source: waw4free
   title: Wystawy czasowe trwające w czwartek, 10 września
@@ -71903,7 +72225,7 @@ events:
   url: https://waw4free.pl/?wydarzenia=03.12.2026&kategoria14=wystawy
   description: null
   categories: []
-  fetched_at: '2026-12-02T17:00:08.269023+00:00'
+  fetched_at: '2026-12-02T23:00:10.102104+00:00'
 - uid: efc23db886449800@waw-calendars
   source: waw4free
   title: Wystawy czasowe trwające w czwartek, 3 września
@@ -71969,7 +72291,7 @@ events:
   url: https://waw4free.pl/?wydarzenia=13.12.2026&kategoria14=wystawy
   description: null
   categories: []
-  fetched_at: '2026-12-02T17:00:15.170524+00:00'
+  fetched_at: '2026-12-02T23:00:15.115430+00:00'
 - uid: 45bda32f751c3df5@waw-calendars
   source: waw4free
   title: Wystawy czasowe trwające w niedzielę, 13 września
@@ -72112,7 +72434,7 @@ events:
   url: https://waw4free.pl/?wydarzenia=06.12.2026&kategoria14=wystawy
   description: null
   categories: []
-  fetched_at: '2026-12-02T17:00:10.206378+00:00'
+  fetched_at: '2026-12-02T23:00:11.611586+00:00'
 - uid: 39fb7854baa0379b@waw-calendars
   source: waw4free
   title: Wystawy czasowe trwające w niedzielę, 6 września
@@ -72156,7 +72478,7 @@ events:
   url: https://waw4free.pl/?wydarzenia=11.12.2026&kategoria14=wystawy
   description: null
   categories: []
-  fetched_at: '2026-12-02T17:00:14.480060+00:00'
+  fetched_at: '2026-12-02T23:00:14.367092+00:00'
 - uid: ed7db8cfdfe9dc0e@waw-calendars
   source: waw4free
   title: Wystawy czasowe trwające w piątek, 11 września
@@ -72310,7 +72632,7 @@ events:
   url: https://waw4free.pl/?wydarzenia=04.12.2026&kategoria14=wystawy
   description: null
   categories: []
-  fetched_at: '2026-12-02T17:00:08.823717+00:00'
+  fetched_at: '2026-12-02T23:00:10.608056+00:00'
 - uid: fd3b03be31da40e7@waw-calendars
   source: waw4free
   title: Wystawy czasowe trwające w piątek, 4 września
@@ -72376,7 +72698,7 @@ events:
   url: https://waw4free.pl/?wydarzenia=14.12.2026&kategoria14=wystawy
   description: null
   categories: []
-  fetched_at: '2026-12-02T17:00:18.504253+00:00'
+  fetched_at: '2026-12-02T23:00:16.058692+00:00'
 - uid: 8f239e44d929162d@waw-calendars
   source: waw4free
   title: Wystawy czasowe trwające w poniedziałek, 14 września
@@ -72530,7 +72852,7 @@ events:
   url: https://waw4free.pl/?wydarzenia=07.12.2026&kategoria14=wystawy
   description: null
   categories: []
-  fetched_at: '2026-12-02T17:00:11.688635+00:00'
+  fetched_at: '2026-12-02T23:00:12.308553+00:00'
 - uid: 37a8daa8e419fe31@waw-calendars
   source: waw4free
   title: Wystawy czasowe trwające w poniedziałek, 7 września
@@ -72574,7 +72896,7 @@ events:
   url: https://waw4free.pl/?wydarzenia=12.12.2026&kategoria14=wystawy
   description: null
   categories: []
-  fetched_at: '2026-12-02T17:00:14.952860+00:00'
+  fetched_at: '2026-12-02T23:00:14.553736+00:00'
 - uid: 4f21b38dd2a63508@waw-calendars
   source: waw4free
   title: Wystawy czasowe trwające w sobotę, 12 września
@@ -72728,7 +73050,7 @@ events:
   url: https://waw4free.pl/?wydarzenia=05.12.2026&kategoria14=wystawy
   description: null
   categories: []
-  fetched_at: '2026-12-02T17:00:09.561987+00:00'
+  fetched_at: '2026-12-02T23:00:11.124522+00:00'
 - uid: 5db1d87c6cc65772@waw-calendars
   source: waw4free
   title: Wystawy czasowe trwające w sobotę, 5 września
@@ -72784,6 +73106,17 @@ events:
   description: null
   categories: []
   fetched_at: '2026-10-14T16:00:06.848651+00:00'
+- uid: 5d74063fe554a8da@waw-calendars
+  source: waw4free
+  title: Wystawy czasowe trwające w środę, 16 grudnia
+  start: null
+  end: null
+  all_day: true
+  location: null
+  url: https://waw4free.pl/?wydarzenia=16.12.2026&kategoria14=wystawy
+  description: null
+  categories: []
+  fetched_at: '2026-12-02T23:00:17.606016+00:00'
 - uid: ba8903b4fe5d91be@waw-calendars
   source: waw4free
   title: Wystawy czasowe trwające w środę, 16 września
@@ -72937,7 +73270,7 @@ events:
   url: https://waw4free.pl/?wydarzenia=09.12.2026&kategoria14=wystawy
   description: null
   categories: []
-  fetched_at: '2026-12-02T17:00:13.155945+00:00'
+  fetched_at: '2026-12-02T23:00:13.324580+00:00'
 - uid: 0ee51126735e7040@waw-calendars
   source: waw4free
   title: Wystawy czasowe trwające w środę, 9 września
@@ -73014,7 +73347,7 @@ events:
   url: https://waw4free.pl/?wydarzenia=15.12.2026&kategoria14=wystawy
   description: null
   categories: []
-  fetched_at: '2026-12-02T17:00:19.000678+00:00'
+  fetched_at: '2026-12-02T23:00:16.687623+00:00'
 - uid: 4c5a0367236ccdf2@waw-calendars
   source: waw4free
   title: Wystawy czasowe trwające we wtorek, 15 września
@@ -73146,7 +73479,7 @@ events:
   url: https://waw4free.pl/?wydarzenia=08.12.2026&kategoria14=wystawy
   description: null
   categories: []
-  fetched_at: '2026-12-02T17:00:11.920133+00:00'
+  fetched_at: '2026-12-02T23:00:12.496381+00:00'
 - uid: 555996709eb695d5@waw-calendars
   source: waw4free
   title: Wystawy czasowe trwające we wtorek, 8 września
@@ -73180,7 +73513,7 @@ events:
   url: https://waw4free.pl/szukaj
   description: null
   categories: []
-  fetched_at: '2026-12-02T17:00:08.038633+00:00'
+  fetched_at: '2026-12-02T23:00:10.102499+00:00'
 - uid: f3f2b4544f5aaddd@waw-calendars
   source: waw4free
   title: Wyszywamy i Tańczymy Urzecze - warsztaty haftu (wyszywamy chusty)
@@ -74985,6 +75318,19 @@ events:
   categories:
   - wykład
   fetched_at: '2026-10-18T16:00:07.555388+00:00'
+- uid: df5ff0bb7665cf3f@waw-calendars
+  source: waw4free
+  title: Zielnik. Portret z wosku | Warsztaty rzeźbiarskie dla dzieci w wieku 7-12
+  start: null
+  end: null
+  all_day: true
+  location: Śródmieście, Warszawa
+  url: https://waw4free.pl/wydarzenie-162402-zielnik-portret-z-wosku-warsztaty-rzezbiarskie-dla-dzieci-w-wieku-7-12
+  description: null
+  categories:
+  - dla dzieci
+  - warsztaty
+  fetched_at: '2026-12-02T23:00:10.081334+00:00'
 - uid: 85ecf1a0635ec5c7@waw-calendars
   source: waw4free
   title: Zielny Piątek
@@ -75263,6 +75609,19 @@ events:
   - dla młodzieży
   - warsztaty
   fetched_at: '2026-10-07T16:00:09.132092+00:00'
+- uid: 995f8d63ae20bd14@waw-calendars
+  source: waw4free
+  title: ZUMBA dla osób 60+ [godz. 10:00 i 11:00]
+  start: null
+  end: null
+  all_day: true
+  location: Mokotów, Warszawa
+  url: https://waw4free.pl/wydarzenie-157564-zumba-dla-osob-60-godz-10-00-i-11-00
+  description: null
+  categories:
+  - dla seniorów
+  - sport
+  fetched_at: '2026-12-02T23:00:10.071743+00:00'
 - uid: 159bfa5abfe2c074@waw-calendars
   source: waw4free
   title: Zumba w OSiR Polna
@@ -75456,6 +75815,18 @@ events:
   categories:
   - koncert
   fetched_at: '2026-08-23T16:00:09.751361+00:00'
+- uid: 3c773f75ebb6786f@waw-calendars
+  source: waw4free
+  title: Złoto, srebro i drogie kamienie… – złotnictwo i jubilerstwo wczoraj i dziś
+  start: null
+  end: null
+  all_day: true
+  location: Śródmieście, Warszawa
+  url: https://waw4free.pl/wydarzenie-162160-zloto-srebro-i-drogie-kamienie-zlotnictwo-i-jubilerstwo-wczoraj-i-dzis
+  description: null
+  categories:
+  - wykład
+  fetched_at: '2026-12-02T23:00:10.069957+00:00'
 - uid: 690d658b95562e20@waw-calendars
   source: waw4free
   title: Złość rodzica - warsztat
@@ -76268,6 +76639,19 @@ events:
   categories:
   - warsztaty
   fetched_at: '2026-10-12T16:00:07.863038+00:00'
+- uid: 4794d410aa37555a@waw-calendars
+  source: waw4free
+  title: 'ŚMIECH NA HALI: DAJ SE - PANI AGATKA DO PANI MARTYNKI - spektakl improwizowany'
+  start: null
+  end: null
+  all_day: true
+  location: Śródmieście, Warszawa
+  url: https://waw4free.pl/wydarzenie-162417-smiech-na-hali-daj-se-pani-agatka-do-pani-martynki-spektakl-improwizowany
+  description: null
+  categories:
+  - stand-up, kabaret, impro
+  - teatr
+  fetched_at: '2026-12-02T23:00:10.099778+00:00'
 - uid: f146d6602cfac805@waw-calendars
   source: waw4free
   title: 'ŚMIECH NA HALI: Historia Polski z miłą parą - spektakl improwizowany'
@@ -76721,6 +77105,20 @@ events:
   categories:
   - warsztaty
   fetched_at: '2026-10-30T17:00:06.941361+00:00'
+- uid: f723064ed2694b10@waw-calendars
+  source: waw4free
+  title: Świąteczna Aktywność na Alei Sportów Miejskich
+  start: null
+  end: null
+  all_day: true
+  location: Bemowo, Warszawa
+  url: https://waw4free.pl/wydarzenie-162784-swiateczna-aktywnosc-na-alei-sportow-miejskich
+  description: null
+  categories:
+  - dla dzieci
+  - dla młodzieży
+  - warsztaty
+  fetched_at: '2026-12-02T23:00:10.084988+00:00'
 - uid: 7e8edd4e5b89deba@waw-calendars
   source: waw4free
   title: Świąteczna gra interaktywna w G City Promenada
@@ -77915,6 +78313,19 @@ events:
   categories:
   - spotkanie
   fetched_at: '2026-11-24T17:00:09.982535+00:00'
+- uid: aeb556d09bc9a865@waw-calendars
+  source: waw4free
+  title: „Mieliśmy w sobie płomień”. Dąbrowszczacy na Pradze – spotkanie z Jeremim Galdamezem Muñozem
+    i Rolandem San Sebastianem
+  start: null
+  end: null
+  all_day: true
+  location: Praga-Północ, Warszawa
+  url: https://waw4free.pl/wydarzenie-162466-mielismy-w-sobie-plomien-dabrowszczacy-na-pradze-spotkanie-z-jeremim-galdamezem-mu-ozem-i-rolandem-san-sebastianem
+  description: null
+  categories:
+  - spotkanie
+  fetched_at: '2026-12-02T23:00:10.094133+00:00'
 - uid: e724d9c4076d25e9@waw-calendars
   source: waw4free
   title: „Ministranci” – bezpłatny pokaz filmu | IV Festiwal Filmowy PRZE(Z)ŻYCIE
@@ -77984,6 +78395,18 @@ events:
   - warsztaty
   - wystawa
   fetched_at: '2026-10-17T16:00:09.684650+00:00'
+- uid: 692bb6a519fdbbe4@waw-calendars
+  source: waw4free
+  title: „Moja historia" / spektakl taneczny Teatru tańca AFERA
+  start: null
+  end: null
+  all_day: true
+  location: Mokotów, Warszawa
+  url: https://waw4free.pl/wydarzenie-162619-moja-historia-spektakl-taneczny-teatru-tanca-afera
+  description: null
+  categories:
+  - teatr
+  fetched_at: '2026-12-02T23:00:10.101507+00:00'
 - uid: cab35bf9577ecd8e@waw-calendars
   source: waw4free
   title: „MOJE DOMY na trzy głosy” na podstawie poezji Ewy Lipskiej
@@ -78428,6 +78851,18 @@ events:
   - spotkanie
   - inne
   fetched_at: '2026-08-12T16:00:07.587071+00:00'
+- uid: 190c805da958c69e@waw-calendars
+  source: waw4free
+  title: „Rana. Głosy wypędzonych z powstańczej Warszawy” – spotkanie autorskie w Centrum im. Jana Nowaka-Jeziorańskiego
+  start: null
+  end: null
+  all_day: true
+  location: Śródmieście, Warszawa
+  url: https://waw4free.pl/wydarzenie-162766-rana-glosy-wypedzonych-z-powstanczej-warszawy-spotkanie-autorskie-w-centrum-im-jana-nowaka-jezioranskiego
+  description: null
+  categories:
+  - spotkanie
+  fetched_at: '2026-12-02T23:00:10.097342+00:00'
 - uid: 1e27aaeea9bccd8e@waw-calendars
   source: waw4free
   title: „Rewolucja, która się odbyła… 21 lat Teatru 21”
@@ -78858,6 +79293,18 @@ events:
   - warsztaty
   - wykład
   fetched_at: '2026-09-18T16:00:07.867567+00:00'
+- uid: 4ada91f6f507c08b@waw-calendars
+  source: waw4free
+  title: „Studia nad zwierzętami. Poza urojoną bezstronność" - premiera książki Dariusza Gzyry
+  start: null
+  end: null
+  all_day: true
+  location: Wola, Warszawa
+  url: https://waw4free.pl/wydarzenie-162291-studia-nad-zwierzetami-poza-urojona-bezstronnosc-premiera-ksiazki-dariusza-gzyry
+  description: null
+  categories:
+  - spotkanie
+  fetched_at: '2026-12-02T23:00:10.090963+00:00'
 - uid: 53d9cd13dea9c7ab@waw-calendars
   source: waw4free
   title: „Talenciaki” na Bemowie – Remigiusz Kuźmiński
