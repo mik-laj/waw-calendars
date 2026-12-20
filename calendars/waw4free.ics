@@ -4,23 +4,10 @@ PRODID:-//waw-calendars//PL
 X-WR-CALNAME:waw4free — darmowe wydarzenia w Warszawie
 X-WR-TIMEZONE:Europe/Warsaw
 BEGIN:VEVENT
-SUMMARY:Bezpłatna sauna w Parku Żerańskim 2026
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261221
-DTSTAMP:20261220T170038Z
-UID:df9ff7c257373fc4@waw-calendars
-CATEGORIES:inne
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-161661-bezplatna-sau
- na-w-parku-zeranskim-2026
-LOCATION:Białołęka\, Warszawa
-URL:https://waw4free.pl/wydarzenie-161661-bezplatna-sauna-w-parku-zeranski
- m-2026
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Jarmark Warszawski II edycja
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20270107
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:b70fdf736347b512@waw-calendars
 CATEGORIES:targi\, garażówka
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-160981-jarmark-warsz
@@ -33,7 +20,7 @@ SUMMARY:Małe skarby\, wielka przyjemność. Jarmark Bożonarodzeniowy w B
  lue City
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:a3e1690e900728c5@waw-calendars
 CATEGORIES:targi\, garażówka
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163013-male-skarby-w
@@ -46,7 +33,7 @@ BEGIN:VEVENT
 SUMMARY:JARMARK SMAKÓW W PÓŁNOCNEJ
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:c49f496774068cc7@waw-calendars
 CATEGORIES:targi\, garażówka
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162923-jarmark-smako
@@ -58,7 +45,7 @@ BEGIN:VEVENT
 SUMMARY:Wystawa "Ślask w walce o wolną Polskę"
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:5eb36040b96174d0@waw-calendars
 CATEGORIES:spotkanie,wystawa
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163067-wystawa-slask
@@ -71,7 +58,7 @@ BEGIN:VEVENT
 SUMMARY:Targi Hello Fashion
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:20c263f2b2fbcdbd@waw-calendars
 CATEGORIES:targi\, garażówka
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162924-targi-hello-f
@@ -80,226 +67,10 @@ LOCATION:Białołęka\, Warszawa
 URL:https://waw4free.pl/wydarzenie-162924-targi-hello-fashion
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Winter WOWderland - zimowy instaspot
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261221
-DTSTAMP:20261220T170038Z
-UID:b0b6a6f637434a1e@waw-calendars
-CATEGORIES:inne
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162450-winter-wowder
- land-zimowy-instaspot
-LOCATION:Wola\, Warszawa
-URL:https://waw4free.pl/wydarzenie-162450-winter-wowderland-zimowy-instasp
- ot
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Świąteczne Targi w Fabryce Norblina!
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261221
-DTSTAMP:20261220T170038Z
-UID:29796fbd0821394d@waw-calendars
-CATEGORIES:targi\, garażówka
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162253-swiateczne-ta
- rgi-w-fabryce-norblina
-LOCATION:Wola\, Warszawa
-URL:https://waw4free.pl/wydarzenie-162253-swiateczne-targi-w-fabryce-norbl
- ina
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Warszawska Piernikowa Kraina
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261221
-DTSTAMP:20261220T170038Z
-UID:101a417e17645f1b@waw-calendars
-CATEGORIES:dla dzieci,warsztaty
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162702-warszawska-pi
- ernikowa-kraina
-LOCATION:Śródmieście\, Warszawa
-URL:https://waw4free.pl/wydarzenie-162702-warszawska-piernikowa-kraina
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Zimowa iluminacja w Multimedialnym Parku Fontann w Warszawie - pok
- azy świateł z muzyką
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261221
-DTSTAMP:20261220T170038Z
-UID:515da76fcdaf7ffd@waw-calendars
-CATEGORIES:inne
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162701-zimowa-ilumin
- acja-w-multimedialnym-parku-fontann-w-warszawie-pokazy-swiatel-z-muzyka
-LOCATION:Śródmieście\, Warszawa
-URL:https://waw4free.pl/wydarzenie-162701-zimowa-iluminacja-w-multimedialn
- ym-parku-fontann-w-warszawie-pokazy-swiatel-z-muzyka
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Darmowe zawieszki świąteczne
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261221
-DTSTAMP:20261220T170038Z
-UID:e8f3c03dbde48854@waw-calendars
-CATEGORIES:inne
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162820-darmowe-zawie
- szki-swiateczne
-LOCATION:Śródmieście\, Warszawa
-URL:https://waw4free.pl/wydarzenie-162820-darmowe-zawieszki-swiateczne
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Duży Mikołaj – lokalne targi świąteczne na Mokotowie
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261221
-DTSTAMP:20261220T170038Z
-UID:4ae6681a5807b784@waw-calendars
-CATEGORIES:targi\, garażówka
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163124-duzy-mikolaj-
- lokalne-targi-swiateczne-na-mokotowie
-LOCATION:Mokotów\, Warszawa
-URL:https://waw4free.pl/wydarzenie-163124-duzy-mikolaj-lokalne-targi-swiat
- eczne-na-mokotowie
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Kiermasz charytatywny na rzecz kotów ProFelis
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261221
-DTSTAMP:20261220T170038Z
-UID:e900c20712a42d97@waw-calendars
-CATEGORIES:targi\, garażówka
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163288-kiermasz-char
- ytatywny-na-rzecz-kotow-profelis
-LOCATION:Mokotów\, Warszawa
-URL:https://waw4free.pl/wydarzenie-163288-kiermasz-charytatywny-na-rzecz-k
- otow-profelis
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Koncerty Świąteczne i teatry uliczne
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261221
-DTSTAMP:20261220T170038Z
-UID:7e52a129e7728751@waw-calendars
-CATEGORIES:koncert,teatr,inne
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163083-koncerty-swia
- teczne-i-teatry-uliczne
-LOCATION:Śródmieście\, Warszawa
-URL:https://waw4free.pl/wydarzenie-163083-koncerty-swiateczne-i-teatry-uli
- czne
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Szkółka Morsowa Dzielnicy Wisła 2026
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261221
-DTSTAMP:20261220T170038Z
-UID:4f191bd9caf1073d@waw-calendars
-CATEGORIES:sport,warsztaty
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162530-szkolka-morso
- wa-dzielnicy-wisla-2026
-LOCATION:Praga-Południe\, Warszawa
-URL:https://waw4free.pl/wydarzenie-162530-szkolka-morsowa-dzielnicy-wisla-
- 2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Targ Vintage & Garażówka
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261221
-DTSTAMP:20261220T170038Z
-UID:78f0b186827c260e@waw-calendars
-CATEGORIES:targi\, garażówka
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163260-targ-vintage-
- garazowka
-LOCATION:Śródmieście\, Warszawa
-URL:https://waw4free.pl/wydarzenie-163260-targ-vintage-garazowka
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ŚWIĄTECZNE ZAMIESZANIE - PODNIEBNA OPOWIEŚĆ DLA CAŁEJ RODZINY
-  [godz. 16:00\, 17:00 i 18:00]
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261221
-DTSTAMP:20261220T170038Z
-UID:4d71c24bd1df8263@waw-calendars
-CATEGORIES:spotkanie,inne
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163073-swiateczne-za
- mieszanie-podniebna-opowiesc-dla-calej-rodziny-godz-16-00-17-00-i-18-00
-LOCATION:Wola\, Warszawa
-URL:https://waw4free.pl/wydarzenie-163073-swiateczne-zamieszanie-podniebna
- -opowiesc-dla-calej-rodziny-godz-16-00-17-00-i-18-00
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Świąteczne Targi Wzory w Pałacu Kultury
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261221
-DTSTAMP:20261220T170038Z
-UID:bcc31da5e64dbc53@waw-calendars
-CATEGORIES:targi\, garażówka
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163183-swiateczne-ta
- rgi-wzory-w-palacu-kultury
-LOCATION:Śródmieście\, Warszawa
-URL:https://waw4free.pl/wydarzenie-163183-swiateczne-targi-wzory-w-palacu-
- kultury
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bezpłatna Zumba w Jabłonnie
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-DTSTAMP:20261220T170038Z
-UID:64b7575e21ef469f@waw-calendars
-CATEGORIES:sport,warsztaty
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-84528-bezplatna-zumb
- a-w-jablonnie
-URL:https://waw4free.pl/wydarzenie-84528-bezplatna-zumba-w-jablonnie
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bezpłatne aikido dla dorosłych
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-DTSTAMP:20261220T170038Z
-UID:518b147335ecf30c@waw-calendars
-CATEGORIES:sport,warsztaty
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-147215-bezplatne-aik
- ido-dla-doroslych
-LOCATION:Praga-Północ\, Warszawa
-URL:https://waw4free.pl/wydarzenie-147215-bezplatne-aikido-dla-doroslych
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bezpłatny cross training w Jabłonnie
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-DTSTAMP:20261220T170038Z
-UID:9d6015bced1572be@waw-calendars
-CATEGORIES:sport,warsztaty
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-115547-bezplatny-cro
- ss-training-w-jablonnie
-URL:https://waw4free.pl/wydarzenie-115547-bezplatny-cross-training-w-jablo
- nnie
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dance Monday w FOOD TOWN x Salsa Libre
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-DTSTAMP:20261220T170038Z
-UID:4823983ac5d15810@waw-calendars
-CATEGORIES:impreza,warsztaty,po angielsku
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162536-dance-monday-
- w-food-town-x-salsa-libre
-LOCATION:Wola\, Warszawa
-URL:https://waw4free.pl/wydarzenie-162536-dance-monday-w-food-town-x-salsa
- -libre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Edukacyjny Klub Filmowy | Warszawska Akademia Seniora
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-DTSTAMP:20261220T170038Z
-UID:0eb81206ae05e41b@waw-calendars
-CATEGORIES:dla seniorów,film,wykład
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-161215-edukacyjny-kl
- ub-filmowy-warszawska-akademia-seniora
-LOCATION:Mokotów\, Warszawa
-URL:https://waw4free.pl/wydarzenie-161215-edukacyjny-klub-filmowy-warszaws
- ka-akademia-seniora
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Immersyjna wystawa Świadectwo poMOCY
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:b623c400b20a911a@waw-calendars
 CATEGORIES:wystawa
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-160815-immersyjna-wy
@@ -309,154 +80,10 @@ URL:https://waw4free.pl/wydarzenie-160815-immersyjna-wystawa-swiadectwo-po
  mocy
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:KARPIE I HARPIE PRZY RODZINNYM STOLE - czyli o świętach\, które
-  nie zawsze są takie jak w reklamach
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-DTSTAMP:20261220T170038Z
-UID:918b8bc1f0cb78a6@waw-calendars
-CATEGORIES:wykład
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163202-karpie-i-harp
- ie-przy-rodzinnym-stole-czyli-o-swietach-ktore-nie-zawsze-sa-takie-jak-w-r
- eklamach
-URL:https://waw4free.pl/wydarzenie-163202-karpie-i-harpie-przy-rodzinnym-s
- tole-czyli-o-swietach-ktore-nie-zawsze-sa-takie-jak-w-reklamach
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Meet & Speak Monday: English
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-DTSTAMP:20261220T170038Z
-UID:da1c9f1bc7d14baa@waw-calendars
-CATEGORIES:impreza,spotkanie,inne,po angielsku
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-161378-meet-speak-mo
- nday-english
-LOCATION:Śródmieście\, Warszawa
-URL:https://waw4free.pl/wydarzenie-161378-meet-speak-monday-english
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Muranowski Krąg Kobiet
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-DTSTAMP:20261220T170038Z
-UID:3152728d11bd9fb7@waw-calendars
-CATEGORIES:spotkanie
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162736-muranowski-kr
- ag-kobiet
-LOCATION:Śródmieście\, Warszawa
-URL:https://waw4free.pl/wydarzenie-162736-muranowski-krag-kobiet
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:OM Chanting
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-DTSTAMP:20261220T170038Z
-UID:ff2a793d8dd3ef8e@waw-calendars
-CATEGORIES:inne
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-92592-om-chanting
-LOCATION:Wola\, Warszawa
-URL:https://waw4free.pl/wydarzenie-92592-om-chanting
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Olga Szomańska – Koncert Świąteczny BCEK Bielany
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-DTSTAMP:20261220T170038Z
-UID:f98fc1dec010e817@waw-calendars
-CATEGORIES:koncert
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162792-olga-szomansk
- a-koncert-swiateczny-bcek-bielany
-LOCATION:Bielany\, Warszawa
-URL:https://waw4free.pl/wydarzenie-162792-olga-szomanska-koncert-swiateczn
- y-bcek-bielany
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Otwarta bezpłatna pracownia krawiecka - Taka Szpilka!
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-DTSTAMP:20261220T170038Z
-UID:925c74cac88ffdeb@waw-calendars
-CATEGORIES:warsztaty
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-157819-otwarta-bezpl
- atna-pracownia-krawiecka-taka-szpilka
-LOCATION:Ursynów\, Warszawa
-URL:https://waw4free.pl/wydarzenie-157819-otwarta-bezplatna-pracownia-kraw
- iecka-taka-szpilka
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Poniedziałkowe granie z WGP
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-DTSTAMP:20261220T170038Z
-UID:d8ede7327ad0ea79@waw-calendars
-CATEGORIES:spotkanie,inne
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-125219-poniedzialkow
- e-granie-z-wgp
-LOCATION:Wola\, Warszawa
-URL:https://waw4free.pl/wydarzenie-125219-poniedzialkowe-granie-z-wgp
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Premiera książki „Zasady społeczne projektowania osiedli mies
- zkaniowych" Barbary Brukalskiej
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-DTSTAMP:20261220T170038Z
-UID:b11c26e408f1bd5e@waw-calendars
-CATEGORIES:spotkanie
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162939-premiera-ksia
- zki-zasady-spoleczne-projektowania-osiedli-mieszkaniowych-barbary-brukalsk
- iej
-LOCATION:Żoliborz\, Warszawa
-URL:https://waw4free.pl/wydarzenie-162939-premiera-ksiazki-zasady-spoleczn
- e-projektowania-osiedli-mieszkaniowych-barbary-brukalskiej
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Spotkanie „Sowieckie czy polskie wojsko. Udział Ludowego Wojska
-  Polskiego w tłumieniu buntów społecznych 1956-1989\, cz.2” z cyklu 
- „Tajemnice bezpieki”
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-DTSTAMP:20261220T170038Z
-UID:0c69aca5ba80e6bd@waw-calendars
-CATEGORIES:spotkanie,wykład,inne
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163194-spotkanie-sow
- ieckie-czy-polskie-wojsko-udzial-ludowego-wojska-polskiego-w-tlumieniu-bun
- tow-spolecznych-1956-1989-cz-2-z-cyklu-tajemnice-bezpieki
-LOCATION:Śródmieście\, Warszawa
-URL:https://waw4free.pl/wydarzenie-163194-spotkanie-sowieckie-czy-polskie-
- wojsko-udzial-ludowego-wojska-polskiego-w-tlumieniu-buntow-spolecznych-195
- 6-1989-cz-2-z-cyklu-tajemnice-bezpieki
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Warsztaty Dietetyczne
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-DTSTAMP:20261220T170038Z
-UID:20fc502f7e72df22@waw-calendars
-CATEGORIES:dla dzieci,warsztaty,wykład
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163265-warsztaty-die
- tetyczne
-LOCATION:Targówek\, Warszawa
-URL:https://waw4free.pl/wydarzenie-163265-warsztaty-dietetyczne
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Zrób z nami wegańskie kanapki dla Fundacji Daj Herbatę!
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-DTSTAMP:20261220T170038Z
-UID:bb86c2252198c7d8@waw-calendars
-CATEGORIES:spotkanie,inne
-DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-152098-zrob-z-nami-w
- eganskie-kanapki-dla-fundacji-daj-herbate
-LOCATION:Śródmieście\, Warszawa
-URL:https://waw4free.pl/wydarzenie-152098-zrob-z-nami-weganskie-kanapki-dl
- a-fundacji-daj-herbate
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Bezpłatny kurs medytacji Sahadźa Joga
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:08245ef0d2552a71@waw-calendars
 CATEGORIES:inne
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-152923-bezplatny-kur
@@ -470,7 +97,7 @@ SUMMARY:Bezpłatny spacer dla samotnych / samodzielnych mam z Mokotowa - K
  rólikarnia
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:430e1ce1317d1e15@waw-calendars
 CATEGORIES:spacer lub rower
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-161972-bezplatny-spa
@@ -483,7 +110,7 @@ BEGIN:VEVENT
 SUMMARY:DAHAB ZMIENIŁ JEJ ŻYCIE! Spotkanie podróżnicze z Anią Ceballo
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:337b80715a845f2f@waw-calendars
 CATEGORIES:slajdowisko,spotkanie,inne
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163149-dahab-zmienil
@@ -496,7 +123,7 @@ BEGIN:VEVENT
 SUMMARY:Handpanowe wtorki w Restauracji Bliski Wschód!
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:7c6dfae26bac4226@waw-calendars
 CATEGORIES:koncert
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-141055-handpanowe-wt
@@ -509,7 +136,7 @@ BEGIN:VEVENT
 SUMMARY:Muzeum Narodowe - starożytność
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:46651220338ff787@waw-calendars
 CATEGORIES:dla seniorów,wystawa
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163031-muzeum-narodo
@@ -521,7 +148,7 @@ BEGIN:VEVENT
 SUMMARY:Pokaz dzieł Olgi Boznańskiej  w MNW
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:aa540c26cfab2c05@waw-calendars
 CATEGORIES:wystawa
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-141796-pokaz-dziel-o
@@ -534,7 +161,7 @@ BEGIN:VEVENT
 SUMMARY:Public Speaking practice at Poland’s First Toastmasters
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:666ec5d5fa477d9f@waw-calendars
 CATEGORIES:spotkanie,warsztaty,po angielsku
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-156673-public-speaki
@@ -547,7 +174,7 @@ BEGIN:VEVENT
 SUMMARY:Skarby Muzeum Narodowego w Warszawie cz. 2
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:336af7774d2ece3c@waw-calendars
 CATEGORIES:spacer lub rower,wystawa
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163214-skarby-muzeum
@@ -561,7 +188,7 @@ SUMMARY:Spotkanie z cyklu „Resort Zbrodni. Urząd i Służba Bezpieczeń
  stwa w PRL” - „Zwalczanie i profilaktyka – działania bezpieki”
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:0d23f42f3e0fa272@waw-calendars
 CATEGORIES:spotkanie,wykład,inne
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163191-spotkanie-z-c
@@ -576,7 +203,7 @@ BEGIN:VEVENT
 SUMMARY:Spotlight Tuesday / Daria Salamon / Acoustic Groove Night
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:5ea65ed259e474a6@waw-calendars
 CATEGORIES:koncert,po angielsku
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162925-spotlight-tue
@@ -589,7 +216,7 @@ BEGIN:VEVENT
 SUMMARY:Symulacja Parlamentu Europejskiego I Edycja
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:f7d3c66a0400b493@waw-calendars
 CATEGORIES:dla młodzieży,warsztaty
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162933-symulacja-par
@@ -602,7 +229,7 @@ BEGIN:VEVENT
 SUMMARY:Teresa Drozda przypomina: Rok bez Magdy
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:51604407b8225bdb@waw-calendars
 CATEGORIES:spotkanie,wykład
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162579-teresa-drozda
@@ -615,7 +242,7 @@ BEGIN:VEVENT
 SUMMARY:WYKŁAD | Czas na sztukę! | Smaki sztuki\, część 1
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:88a4cd5d0d232f56@waw-calendars
 CATEGORIES:wykład
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163287-wyklad-czas-n
@@ -628,7 +255,7 @@ BEGIN:VEVENT
 SUMMARY:Wtorki z jogą na PGE Narodowym
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:da2e47cd89867f56@waw-calendars
 CATEGORIES:sport,warsztaty
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-142974-wtorki-z-joga
@@ -641,7 +268,7 @@ SUMMARY:Świąteczna ciężarówka Coca-Cola - przystanek finałowy w Wars
  zawie
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:00e562e59c7f55c9@waw-calendars
 CATEGORIES:inne
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163219-swiateczna-ci
@@ -654,7 +281,7 @@ BEGIN:VEVENT
 SUMMARY:Chojnacka//Chojnacki | Jam Session "Scena Młodych"
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:87bd130df5b3e8ae@waw-calendars
 CATEGORIES:koncert,po angielsku
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-161941-chojnacka-cho
@@ -667,7 +294,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas Chronicles
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:34cb8545556f3c8c@waw-calendars
 CATEGORIES:film,spotkanie
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163205-christmas-chr
@@ -679,7 +306,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke dla ludzi bez wstydu i granic CO ŚRODĘ W Oparach Absurdu
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:c83491279d87b849@waw-calendars
 CATEGORIES:impreza,inne
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-158592-karaoke-dla-l
@@ -692,7 +319,7 @@ BEGIN:VEVENT
 SUMMARY:Otwarte treningi korfballu
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:5189267b03046e52@waw-calendars
 CATEGORIES:dla młodzieży,sport,warsztaty
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-161413-otwarte-treni
@@ -704,7 +331,7 @@ BEGIN:VEVENT
 SUMMARY:Rzeźnickie Karaoke w Piwnej Beczce
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:fd2c85206952bff7@waw-calendars
 CATEGORIES:impreza
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163137-rzeznickie-ka
@@ -717,7 +344,7 @@ BEGIN:VEVENT
 SUMMARY:Trening Redukcji Stresu
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:802b1baca7bc0cb4@waw-calendars
 CATEGORIES:inne
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-160514-trening-reduk
@@ -730,7 +357,7 @@ SUMMARY:Trzy poziomy wrażliwości. Magdalena Kępka\, Barbara Kieca i Ani
  ta Zofia Siuda
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:518ceefd755bf406@waw-calendars
 CATEGORIES:wystawa
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162904-trzy-poziomy-
@@ -743,7 +370,7 @@ BEGIN:VEVENT
 SUMMARY:WARSZTATY KREATYWNEGO PISANIA
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:aeff67e565c4e337@waw-calendars
 CATEGORIES:warsztaty
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-160550-warsztaty-kre
@@ -755,7 +382,7 @@ BEGIN:VEVENT
 SUMMARY:Wigilia dla osób starszych i samotnych
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:c59d79a66f827a2c@waw-calendars
 CATEGORIES:dla seniorów,spotkanie,inne
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163148-wigilia-dla-o
@@ -768,7 +395,7 @@ BEGIN:VEVENT
 SUMMARY:WSPÓLNA WIGILIA
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:20a66b90aff0f7c3@waw-calendars
 CATEGORIES:spotkanie,inne
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162549-wspolna-wigil
@@ -780,7 +407,7 @@ BEGIN:VEVENT
 SUMMARY:Warszawska Wigilia bez Samotności 2026
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:dbdc9ca88a83d49e@waw-calendars
 CATEGORIES:spotkanie,inne
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162549-warszawska-wi
@@ -793,7 +420,7 @@ BEGIN:VEVENT
 SUMMARY:Wigilia dla Samotnych
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:99b67efa59e47563@waw-calendars
 CATEGORIES:spotkanie,inne
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163267-wigilia-dla-s
@@ -805,7 +432,7 @@ BEGIN:VEVENT
 SUMMARY:DJ Victor Rayo feat. Aelin LIVE ACT
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:0e69c9f7a41e72c1@waw-calendars
 CATEGORIES:impreza,po angielsku
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162673-dj-victor-ray
@@ -819,7 +446,7 @@ SUMMARY:Koncert Bożonarodzeniowy na Ursynowie | Gwiazda wieczoru - Piotr
  Cugowski
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:e2989ff60fa85c0f@waw-calendars
 CATEGORIES:koncert
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163250-koncert-bozon
@@ -833,7 +460,7 @@ SUMMARY:Śladami niesamowitych wydarzeń. Spacer po Krakowskim Przedmieśc
  iu
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:2a89695825461561@waw-calendars
 CATEGORIES:spacer lub rower
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163193-sladami-niesa
@@ -847,7 +474,7 @@ SUMMARY:„Na całej połaci śnieg” – koncert kolęd z Joanną Trzepi
  ecińską
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:36d0372fa6609801@waw-calendars
 CATEGORIES:koncert
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162913-na-calej-pola
@@ -860,7 +487,7 @@ BEGIN:VEVENT
 SUMMARY:Legendy Warszawskie. Spacer rodzinny z prezentami dla dzieci
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:afca819637cb491c@waw-calendars
 CATEGORIES:dla dzieci,spacer lub rower
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162852-legendy-warsz
@@ -873,7 +500,7 @@ BEGIN:VEVENT
 SUMMARY:RODZINNA NIEDZIELA | MARATON JUST DANCE
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:ead973f79adec176@waw-calendars
 CATEGORIES:dla dzieci,sport,inne
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162481-rodzinna-nied
@@ -886,7 +513,7 @@ BEGIN:VEVENT
 SUMMARY:Sadyba: szlakiem latarni gazowych [spacer z przewodnikiem PTTK]
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:71a5385ab98bf472@waw-calendars
 CATEGORIES:spacer lub rower
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163118-sadyba-szlaki
@@ -899,7 +526,7 @@ BEGIN:VEVENT
 SUMMARY:Spacer z adrenaliną po Łazienkach Królewskich
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:f39c3984b442f50f@waw-calendars
 CATEGORIES:spacer lub rower
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162703-spacer-z-adre
@@ -912,7 +539,7 @@ BEGIN:VEVENT
 SUMMARY:Warsaw 2.0 Comedy Show
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:49f21711f9e06f14@waw-calendars
 CATEGORIES:stand-up\, kabaret\, impro,po angielsku
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163147-warsaw-2-0-co
@@ -924,7 +551,7 @@ BEGIN:VEVENT
 SUMMARY:Łukasz Zagrobelny – koncert kolęd
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:8b06fbb2a3cf7a01@waw-calendars
 CATEGORIES:koncert
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162917-lukasz-zagrob
@@ -936,7 +563,7 @@ BEGIN:VEVENT
 SUMMARY:Śródmiejskie Kolędowanie 2026
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:991e89115274a1a8@waw-calendars
 CATEGORIES:koncert
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163108-srodmiejskie-
@@ -948,7 +575,7 @@ BEGIN:VEVENT
 SUMMARY:Świąteczno-wieczorny spacer po Krakowskiem Przedmieściu
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:4e48e33f9484a0a8@waw-calendars
 CATEGORIES:spacer lub rower
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163217-swiateczno-wi
@@ -961,7 +588,7 @@ BEGIN:VEVENT
 SUMMARY:Wspólne Wigilijne Kolędowanie na Ochocie
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:7e72b61cf93cf2f1@waw-calendars
 CATEGORIES:koncert
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163272-wspolne-wigil
@@ -975,7 +602,7 @@ SUMMARY:Pierogi na śniadanie\, impro na kolację – wieczór komedii z g
  rupą Więcej drzew
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:20456e9c3153302f@waw-calendars
 CATEGORIES:stand-up\, kabaret\, impro
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163245-pierogi-na-sn
@@ -988,7 +615,7 @@ BEGIN:VEVENT
 SUMMARY:Skarby Muzeum Narodowego w Warszawie cz. 1
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:4d3104464df0c320@waw-calendars
 CATEGORIES:spacer lub rower,wystawa
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163215-skarby-muzeum
@@ -1001,7 +628,7 @@ BEGIN:VEVENT
 SUMMARY:Spotlight Tuesday / ONI
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:b6c0cbfe71aad1ba@waw-calendars
 CATEGORIES:koncert,po angielsku
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162670-spotlight-tue
@@ -1013,7 +640,7 @@ BEGIN:VEVENT
 SUMMARY:Wystawa dwujęzyczna: ROŚLINY W POEZJI LUISA VAZ de CAMOESA
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:a9077c433c8830e5@waw-calendars
 CATEGORIES:wystawa
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162965-wystawa-dwuje
@@ -1026,7 +653,7 @@ BEGIN:VEVENT
 SUMMARY:BS-Riot | Jam Session "Scena Młodych"
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:6acb742c11e2fc2b@waw-calendars
 CATEGORIES:koncert,po angielsku
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-161942-bs-riot-jam-s
@@ -1039,7 +666,7 @@ BEGIN:VEVENT
 SUMMARY:Meet & Speak Español - Make Friends in Spanish!
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:ab12f0a83441eba9@waw-calendars
 CATEGORIES:spotkanie,inne,po angielsku
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162281-meet-speak-es
@@ -1052,7 +679,7 @@ BEGIN:VEVENT
 SUMMARY:Rzeźnickie Karaoke w Piwnej Beczce
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:bbdc883ffc5139af@waw-calendars
 CATEGORIES:impreza
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163138-rzeznickie-ka
@@ -1065,7 +692,7 @@ BEGIN:VEVENT
 SUMMARY:World Pub Quiz + Social Meetup
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:91d2c1516329492b@waw-calendars
 CATEGORIES:spotkanie,inne,po angielsku
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-161388-world-pub-qui
@@ -1077,7 +704,7 @@ BEGIN:VEVENT
 SUMMARY:SYLWESTROWA NOC | INICJATYWA MUZYCZNA MARYNARZA
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:38059706bb31fbda@waw-calendars
 CATEGORIES:impreza
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162883-sylwestrowa-n
@@ -1090,7 +717,7 @@ BEGIN:VEVENT
 SUMMARY:Sylwester w Piwnej Beczce: Winylowa Prywatka
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:2996ece940c0389a@waw-calendars
 CATEGORIES:impreza
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163139-sylwester-w-p
@@ -1103,7 +730,7 @@ BEGIN:VEVENT
 SUMMARY:Sylwestrowy straszny spacer po Starówce
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:f6f4d5092bc8e2f0@waw-calendars
 CATEGORIES:spacer lub rower
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-160415-sylwestrowy-s
@@ -1116,7 +743,7 @@ BEGIN:VEVENT
 SUMMARY:Ukryte piękno chat – wystawa Anny Szcześniak
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:ce12d432fd6f8f22@waw-calendars
 CATEGORIES:wystawa
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-160875-ukryte-piekno
@@ -1126,10 +753,61 @@ URL:https://waw4free.pl/wydarzenie-160875-ukryte-piekno-chat-wystawa-anny-
  szczesniak
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:1317 kilometrów o własnych siłach przez Nową Zelandię
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+DTSTAMP:20261220T230040Z
+UID:878b9be0ce1c962f@waw-calendars
+CATEGORIES:slajdowisko
+DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162807-1317-kilometr
+ ow-o-wlasnych-silach-przez-nowa-zelandie
+LOCATION:Śródmieście\, Warszawa
+URL:https://waw4free.pl/wydarzenie-162807-1317-kilometrow-o-wlasnych-silac
+ h-przez-nowa-zelandie
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Legendy Warszawskie. Spacer rodzinny z prezentami dla dzieci
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+DTSTAMP:20261220T230040Z
+UID:cc28a85b187193e3@waw-calendars
+CATEGORIES:dla dzieci,spacer lub rower
+DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163234-legendy-warsz
+ awskie-spacer-rodzinny-z-prezentami-dla-dzieci
+LOCATION:Śródmieście\, Warszawa
+URL:https://waw4free.pl/wydarzenie-163234-legendy-warszawskie-spacer-rodzi
+ nny-z-prezentami-dla-dzieci
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Straszny spacer po Starówce
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+DTSTAMP:20261220T230040Z
+UID:4c20cfa5bba8bfb8@waw-calendars
+CATEGORIES:spacer lub rower
+DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163143-straszny-spac
+ er-po-starowce
+LOCATION:Śródmieście\, Warszawa
+URL:https://waw4free.pl/wydarzenie-163143-straszny-spacer-po-starowce
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Najlepsze Karaoke w Mieście // The Best Karaoke in Town
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+DTSTAMP:20261220T230040Z
+UID:c8b4f52f1831bdde@waw-calendars
+CATEGORIES:impreza,po angielsku
+DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-163164-sunday-najlep
+ sze-karaoke-w-miescie-the-best-karaoke-in-town
+LOCATION:Wola\, Warszawa
+URL:https://waw4free.pl/wydarzenie-163164-sunday-najlepsze-karaoke-w-miesc
+ ie-the-best-karaoke-in-town
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Wystawa fotograficzna #wKamieniu | Tuż za rogiem
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261220T170038Z
+DTSTAMP:20261220T230040Z
 UID:758a49f1ba9568ed@waw-calendars
 CATEGORIES:wystawa
 DESCRIPTION:Źródło: https://waw4free.pl/wydarzenie-162955-wystawa-fotog
