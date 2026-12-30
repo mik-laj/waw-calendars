@@ -7,7 +7,7 @@ BEGIN:VEVENT
 SUMMARY:Retro potańcówka u Hipolita
 DTSTART;TZID="UTC+01:00":20270109T180000
 DTEND;TZID="UTC+01:00":20270109T210000
-DTSTAMP:20261230T110044Z
+DTSTAMP:20261230T170046Z
 UID:8faa46302436b400@waw-calendars
 CATEGORIES:Wola
 DESCRIPTION:null Retro potańcówka u Hipolita Pobierz jako plik PDF Druku
@@ -25,5 +25,28 @@ DESCRIPTION:null Retro potańcówka u Hipolita Pobierz jako plik PDF Druku
  o-potancowka-u-hipolita
 LOCATION:Otwarta Kolonia WCK\, Warszawa
 URL:https://wola.um.warszawa.pl/-/retro-potancowka-u-hipolita
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Herbatka dla seniora – poznajmy się bliżej!
+DTSTART;TZID="UTC+01:00":20270113T130000
+DTEND;TZID="UTC+01:00":20270113T160000
+DTSTAMP:20261230T170046Z
+UID:707b5f3b54907868@waw-calendars
+CATEGORIES:Wola
+DESCRIPTION:null Herbatka dla seniora – poznajmy się bliżej! Pobierz j
+ ako plik PDF Drukuj Link otwiera się w nowej karcie Link otwiera się w n
+ owej karcie Facebook Link otwiera się w nowej karcie LinkedIn Link otwier
+ a się w nowej karcie Twitter Link otwiera się w nowej karcie Dodaj do ka
+ lendarza - Link otwiera się w nowej karcie Dodaj do kalendarza Google - L
+ ink otwiera się w nowej karcie Dodaj do kalendarza Outlook - Link otwiera
+  się w nowej karcie Pobierz plik wydarzenia (.ics) i dodaj do kalendarza 
+ - Link otwiera się w nowej karcie 13.01.2027 13:00 - 13.01.2027 16:00 Wol
+ skie Centrum Kultury\, ul. Działdowska 6 Cykliczne spotkanie w sąsiedzki
+ ej atmosferze. Okazja\, by wspólnie spędzić czas\, porozmawiać\, pozn
+ ać nowych ludzi i wymienić się informacjami o wydarzeniach oraz inicja
+ tywach na Woli. Spotkania …\n\nŹródło: https://wola.um.warszawa.pl/-/
+ herbatka-dla-seniora
+LOCATION:Wolskie Centrum Kultury\, Warszawa
+URL:https://wola.um.warszawa.pl/-/herbatka-dla-seniora
 END:VEVENT
 END:VCALENDAR
