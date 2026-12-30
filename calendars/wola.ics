@@ -3,4 +3,27 @@ VERSION:2.0
 PRODID:-//waw-calendars//PL
 X-WR-CALNAME:Wydarzenia — Dzielnica Wola
 X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Retro potańcówka u Hipolita
+DTSTART;TZID="UTC+01:00":20270109T180000
+DTEND;TZID="UTC+01:00":20270109T210000
+DTSTAMP:20261230T110044Z
+UID:8faa46302436b400@waw-calendars
+CATEGORIES:Wola
+DESCRIPTION:null Retro potańcówka u Hipolita Pobierz jako plik PDF Druku
+ j Link otwiera się w nowej karcie Link otwiera się w nowej karcie Facebo
+ ok Link otwiera się w nowej karcie LinkedIn Link otwiera się w nowej kar
+ cie Twitter Link otwiera się w nowej karcie Dodaj do kalendarza - Link ot
+ wiera się w nowej karcie Dodaj do kalendarza Google - Link otwiera się w
+  nowej karcie Dodaj do kalendarza Outlook - Link otwiera się w nowej karc
+ ie Pobierz plik wydarzenia (.ics) i dodaj do kalendarza - Link otwiera si
+ ę w nowej karcie 09.01.2027 18:00 - 09.01.2027 21:00 Otwarta Kolonia WCK
+ \, ul. Górczewska 15 wolskie centrum kultury otwarta kolonia potańcówka
+  zdjęcie ilustracyjne | Autor: UD Wola Klimatyczne spotkanie taneczne w r
+ ytmie starych tang\, charlestonów\, sentymentalnych walczyków. Nie zabra
+ knie swinga i rock’n…\n\nŹródło: https://wola.um.warszawa.pl/-/retr
+ o-potancowka-u-hipolita
+LOCATION:Otwarta Kolonia WCK\, Warszawa
+URL:https://wola.um.warszawa.pl/-/retro-potancowka-u-hipolita
+END:VEVENT
 END:VCALENDAR
