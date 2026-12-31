@@ -1,5 +1,5 @@
 source: wola
-count: 64
+count: 68
 events:
 - uid: c7ac99cc0246ce26@waw-calendars
   source: wola
@@ -1180,6 +1180,45 @@ events:
   categories:
   - Wola
   fetched_at: '2026-12-10T17:00:28.960531+00:00'
+- uid: a5e47d07793c978f@waw-calendars
+  source: wola
+  title: poMOC książek - Spotkanie z sensem
+  start: '2027-01-05T10:00:00+01:00'
+  end: '2027-01-05T11:30:00+01:00'
+  all_day: false
+  location: Biblioteka z Historią, Warszawa
+  url: https://wola.um.warszawa.pl/-/po-moc-ksiazek-spotkanie-z-sensem
+  description: null poMOC książek - Spotkanie z sensem Pobierz jako plik PDF Drukuj Link otwiera się w
+    nowej karcie Link otwiera się w nowej karcie Facebook Link otwiera się w nowej karcie LinkedIn Link
+    otwiera się w nowej karcie Twitter Link otwiera się w nowej karcie Dodaj do kalendarza - Link otwiera
+    się w nowej karcie Dodaj do kalendarza Google - Link otwiera się w nowej karcie Dodaj do kalendarza
+    Outlook - Link otwiera się w nowej karcie Pobierz plik wydarzenia (.ics) i dodaj do kalendarza - Link
+    otwiera się w nowej karcie 05.01.2027 10:00 - 05.01.2027 11:30 Biblioteka z Historią, ul. Chłodna
+    11 biblioteka na woli Cykl spotkań o sposobach i drogach życia inspirowanych książkami. W styczniu
+    – spotkanie inspirowane książką „Dar” autorstwa Edith Eger. Nie trzeba znać lektury - rozmowa wszystkich,
+    którz…
+  categories:
+  - Wola
+  fetched_at: '2026-12-31T17:00:26.973180+00:00'
+- uid: 2f5e8d28385e1e02@waw-calendars
+  source: wola
+  title: Seanse filmowe Dyskusyjnego Klubu Książki
+  start: '2027-01-07T17:30:00+01:00'
+  end: '2027-01-07T19:00:00+01:00'
+  all_day: false
+  location: Biblioteka „Odolanka”, Warszawa
+  url: https://wola.um.warszawa.pl/-/seanse-filmowe-dyskusyjnego-klubu-ksiazki
+  description: null Seanse filmowe Dyskusyjnego Klubu Książki Pobierz jako plik PDF Drukuj Link otwiera
+    się w nowej karcie Link otwiera się w nowej karcie Facebook Link otwiera się w nowej karcie LinkedIn
+    Link otwiera się w nowej karcie Twitter Link otwiera się w nowej karcie Dodaj do kalendarza - Link
+    otwiera się w nowej karcie Dodaj do kalendarza Google - Link otwiera się w nowej karcie Dodaj do kalendarza
+    Outlook - Link otwiera się w nowej karcie Pobierz plik wydarzenia (.ics) i dodaj do kalendarza - Link
+    otwiera się w nowej karcie 07.01.2027 17:30 - 07.01.2027 19:00 Biblioteka „Odolanka”, J.K. Ordona
+    12 F biblioteka na woli Cykl spotkań dla wszystkich, którzy lubią czytać, oglądać i rozmawiać. Tematyka
+    seansów filmowych nawiązuje do książki miesiąca Dyskusyjnego Klubu Książki w „Odolance” . To okazja…
+  categories:
+  - Wola
+  fetched_at: '2026-12-31T17:00:27.203967+00:00'
 - uid: 8faa46302436b400@waw-calendars
   source: wola
   title: Retro potańcówka u Hipolita
@@ -1198,7 +1237,7 @@ events:
     taneczne w rytmie starych tang, charlestonów, sentymentalnych walczyków. Nie zabraknie swinga i rock’n…'
   categories:
   - Wola
-  fetched_at: '2026-12-31T11:00:36.039857+00:00'
+  fetched_at: '2026-12-31T17:00:28.047180+00:00'
 - uid: 707b5f3b54907868@waw-calendars
   source: wola
   title: Herbatka dla seniora – poznajmy się bliżej!
@@ -1217,7 +1256,7 @@ events:
     nowych ludzi i wymienić się informacjami o wydarzeniach oraz inicjatywach na Woli. Spotkania …
   categories:
   - Wola
-  fetched_at: '2026-12-31T11:00:36.450087+00:00'
+  fetched_at: '2026-12-31T17:00:29.052991+00:00'
 - uid: b6cad883fba448f6@waw-calendars
   source: wola
   title: Potańcówka na Obozowej
@@ -1237,7 +1276,7 @@ events:
     Wol…
   categories:
   - Wola
-  fetched_at: '2026-12-31T11:00:36.902208+00:00'
+  fetched_at: '2026-12-31T17:00:29.910706+00:00'
 - uid: 7afec68e99feff59@waw-calendars
   source: wola
   title: 'Jestem z Woli na żywo: Zima na Woli – rozgrzejmy się wspomnieniami'
@@ -1257,4 +1296,42 @@ events:
     …'
   categories:
   - Wola
-  fetched_at: '2026-12-31T11:00:37.548571+00:00'
+  fetched_at: '2026-12-31T17:00:30.422162+00:00'
+- uid: 052a55077672c350@waw-calendars
+  source: wola
+  title: Otwarte spotkania fotograficzne
+  start: null
+  end: null
+  all_day: true
+  location: Wolska Mozaika – Wolskie Centrum Kultury, Warszawa
+  url: https://wola.um.warszawa.pl/-/otwarte-spotkania-fotograficzne
+  description: 'null Otwarte spotkania fotograficzne Pobierz jako plik PDF Drukuj Link otwiera się w nowej
+    karcie Link otwiera się w nowej karcie Facebook Link otwiera się w nowej karcie LinkedIn Link otwiera
+    się w nowej karcie Twitter Link otwiera się w nowej karcie Dodaj do kalendarza - Link otwiera się
+    w nowej karcie Dodaj do kalendarza Google - Link otwiera się w nowej karcie Dodaj do kalendarza Outlook
+    - Link otwiera się w nowej karcie Pobierz plik wydarzenia (.ics) i dodaj do kalendarza - Link otwiera
+    się w nowej karcie 13.01.2027 18:30 - 13.01.2027 20:00 Pokaż pozostałe daty wydarzenia Następne wydarzenia:
+    10.02.2027 18:30 - 10.02.2027 20:00 Wolska Mozaika – Wolskie Centrum Kultury, Wolska 46/48 wolskie
+    centrum kultury Spotkania dla osób interesujących się fotografią. Znawcy fotografii objaśniają m…'
+  categories:
+  - Wola
+  fetched_at: '2026-12-31T17:00:29.377466+00:00'
+- uid: 2e73197535649bfe@waw-calendars
+  source: wola
+  title: 'Punkt Cyfrowego Wsparcia Seniorów: Redutowa'
+  start: null
+  end: null
+  all_day: true
+  location: Biblioteka na Redutowej, Warszawa
+  url: https://wola.um.warszawa.pl/-/punkt-cyfrowego-wsparcia-seniora-7
+  description: 'null Punkt Cyfrowego Wsparcia Seniorów: Redutowa Pobierz jako plik PDF Drukuj Link otwiera
+    się w nowej karcie Link otwiera się w nowej karcie Facebook Link otwiera się w nowej karcie LinkedIn
+    Link otwiera się w nowej karcie Twitter Link otwiera się w nowej karcie Dodaj do kalendarza - Link
+    otwiera się w nowej karcie Dodaj do kalendarza Google - Link otwiera się w nowej karcie Dodaj do kalendarza
+    Outlook - Link otwiera się w nowej karcie Pobierz plik wydarzenia (.ics) i dodaj do kalendarza - Link
+    otwiera się w nowej karcie 12.01.2027 09:00 - 12.01.2027 14:00 Pokaż pozostałe daty wydarzenia Następne
+    wydarzenia: 19.01.2027 09:00 - 19.01.2027 14:00 26.01.2027 09:00 - 26.01.2027 14:00 Biblioteka na
+    Redutowej, ul. Redutowa 48 seniorzy punkt cyfrowego wsparcia seniora wola dla seniora biblioteka …'
+  categories:
+  - Wola
+  fetched_at: '2026-12-31T17:00:28.420032+00:00'
